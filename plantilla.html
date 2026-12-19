@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#004DFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Termómetro Cba">
+<title>Termómetro político | Córdoba</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --azul:#004DFF; --azul-osc:#0032FF; --tinta:#1A1A1A; --gris:#6B7A82; --gris-claro:#BDCCD4; --fondo:#F2F2F2; --blanco:#fff; --linea:#E3E8EC;
+  --c-cordobesismo:#D9730D; --c-lla:#6B3FA0; --c-ucr:#C62828; --c-kirchnerismo:#1587C2; --c-otros:#8A94A6; --c-ink:#1A1A1A;
+  --tab-h:62px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font-family:Roboto,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.4;padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom))}
+h1,h2,h3,h4,.cond{font-family:"Roboto Condensed",Roboto,system-ui,sans-serif}
+a{color:var(--azul-osc)}
+.top{background:var(--azul);color:#fff;padding:calc(12px + env(safe-area-inset-top)) 16px 12px;position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.top h1{font-size:19px;margin:0;font-weight:700;letter-spacing:.01em;line-height:1.15}
+.top .sub{font-size:12px;opacity:.9;margin-top:2px}
+.top button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:7px 12px;font:500 13px Roboto,sans-serif;cursor:pointer;white-space:nowrap}
+main{max-width:600px;margin:0 auto;padding:12px 12px 8px}
+.screen{display:none}.screen.on{display:block}
+.card{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:14px 14px 12px;margin:0 0 12px}
+.card h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--azul-osc);margin:0 0 4px;font-weight:700}
+.card h3{font-size:18px;line-height:1.25;margin:0 0 4px;font-weight:700}
+.card h4{font-size:15px;margin:14px 0 6px;font-weight:700;color:var(--tinta)}
+.card h4:first-of-type{margin-top:8px}
+.sub{font-size:13px;color:var(--gris);margin:0 0 10px;line-height:1.4}
+.src{font-size:12px;color:var(--gris);margin:8px 0 0;line-height:1.4}
+.src a{color:var(--gris)}
+.seg{display:flex;background:#E9EEF3;border-radius:10px;padding:3px;margin:0 0 12px;gap:3px}
+.seg button{flex:1;border:0;background:transparent;border-radius:8px;padding:8px 6px;font:500 14px Roboto,sans-serif;color:var(--gris);cursor:pointer}
+.seg button.on{background:#fff;color:var(--tinta);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 0 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:0 0 auto;border:1px solid var(--linea);background:#fff;border-radius:999px;padding:7px 12px;font:500 13px Roboto,sans-serif;color:var(--tinta);cursor:pointer}
+.chips button.on{background:var(--azul);border-color:var(--azul);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--gris);margin:0 0 8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.legend i.hollow{background:#fff!important;border:2px solid var(--tinta);width:8px;height:8px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:Roboto,system-ui,sans-serif}
+.tip{position:fixed;z-index:50;pointer-events:none;background:var(--tinta);color:#fff;font-size:12px;line-height:1.35;padding:7px 9px;border-radius:8px;max-width:240px;opacity:0;transition:opacity .12s;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.tip.on{opacity:1}
+.tip b{font-weight:600}
+/* barras horizontales en HTML */
+.hb{margin:6px 0 0}
+.hb-row{display:grid;grid-template-columns:minmax(96px,34%) 1fr;align-items:center;gap:8px;padding:3px 0;font-size:13px}
+.hb-row .n{color:var(--tinta);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hb-row .n.nn{color:var(--gris)}
+.hb-bar{position:relative;height:16px}
+.hb-bar i{position:absolute;left:0;top:2px;height:12px;border-radius:0 4px 4px 0;background:var(--c-otros)}
+.hb-bar b{position:absolute;top:0;font-weight:500;font-size:12px;line-height:16px;color:var(--tinta);white-space:nowrap}
+.hb-bar .ref{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--tinta);opacity:.35}
+.ctitle{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:12px 0 2px}
+.ctitle:first-child{margin-top:0}
+.ctitle .c{font-weight:700;font-size:14px}
+.ctitle .d{font-size:12px;color:var(--gris);white-space:nowrap}
+.esc{font-size:12px;color:var(--gris);margin:0 0 2px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:380px){.row2{grid-template-columns:1fr}}
+/* dumbbell */
+.db-row{display:grid;grid-template-columns:minmax(96px,34%) 1fr;gap:8px;align-items:center;padding:4px 0;font-size:13px}
+.db{position:relative;height:18px;margin-right:66px}
+.db .ln{position:absolute;top:8px;height:2px;background:var(--gris-claro)}
+.db .pt{position:absolute;top:3px;width:12px;height:12px;border-radius:50%;background:var(--tinta);border:2px solid #fff;box-shadow:0 0 0 1px var(--tinta)}
+.db .pt.h{background:#fff}
+.db .v{position:absolute;top:0;font-size:11px;line-height:18px;color:var(--gris);white-space:nowrap}
+/* tabla */
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:right;padding:6px 4px;border-bottom:1px solid var(--linea);font-variant-numeric:tabular-nums}
+th{font-weight:500;color:var(--gris);font-size:12px}
+th:first-child,td:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}
+/* agenda */
+.ag{list-style:none;margin:0;padding:0}
+.ag li{display:grid;grid-template-columns:54px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--linea)}
+.ag li:last-child{border-bottom:0}
+.ag .f{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:15px;line-height:1.1;color:var(--azul-osc)}
+.ag .f small{display:block;font-weight:500;font-size:11px;color:var(--gris);text-transform:uppercase;letter-spacing:.04em}
+.ag .t{font-weight:500;font-size:14px}
+.ag .d{font-size:12.5px;color:var(--gris);margin-top:2px}
+/* actores */
+details{border-top:1px solid var(--linea);padding:9px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary .nm{font-weight:500;font-size:14.5px}
+summary .cg{font-size:12px;color:var(--gris);display:block;margin-top:1px}
+summary .pm{color:var(--gris);font-size:18px;line-height:1}
+details[open] .pm{transform:rotate(45deg);display:inline-block}
+details p{font-size:13.5px;margin:8px 0 0;line-height:1.45}
+.esp{font-family:"Roboto Condensed",sans-serif;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--gris);margin:14px 0 2px}
+.esp:first-child{margin-top:0}
+/* ficha */
+.ficha{border-top:1px solid var(--linea);padding:10px 0}
+.ficha:first-of-type{border-top:0}
+.ficha .c{font-weight:700;font-size:14.5px}
+.ficha .m{font-size:13px;color:var(--gris);margin-top:2px;line-height:1.45}
+.ficha .m a{display:inline-block;margin-right:10px}
+.lim{margin:0;padding-left:18px;font-size:13.5px;line-height:1.45}
+.lim li{margin:4px 0}
+/* resumen del día */
+.res{border-left:4px solid var(--azul)}
+.res-list{list-style:none;margin:4px 0 0;padding:0}
+.res-list li{padding:10px 0;border-bottom:1px solid var(--linea)}
+.res-list li:last-child{border-bottom:0;padding-bottom:4px}
+.res-list .t{font-weight:700;font-size:15px;line-height:1.3}
+.res-list .q{font-size:13.5px;margin-top:3px;line-height:1.45}
+.res-list .p{font-size:13px;color:var(--gris);margin-top:3px;line-height:1.45}
+.res-none{font-size:14px;margin:4px 0 2px;line-height:1.45}
+.hist{margin-top:8px}
+.hist summary{font-size:13px;color:var(--azul-osc);font-weight:500}
+.hist .dia{margin:8px 0 0;font-size:13px}
+.hist .dia b{display:block;font-family:"Roboto Condensed",sans-serif;font-size:13.5px}
+.hist .dia span{display:block;color:var(--gris);margin-top:1px}
+/* prensa */
+.prensa{list-style:none;margin:0;padding:0}
+.prensa li{padding:8px 0;border-bottom:1px solid var(--linea);font-size:13.5px;line-height:1.4}
+.prensa li:last-child{border-bottom:0}
+.prensa a{color:var(--tinta);text-decoration:none}
+.prensa .m{display:block;font-size:12px;color:var(--gris);margin-top:1px}
+/* tabs */
+.tabs{position:fixed;left:0;right:0;bottom:0;height:calc(var(--tab-h) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:#fff;border-top:1px solid var(--linea);display:flex;z-index:30}
+.tabs a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;color:var(--gris);font-size:11px;font-weight:500;letter-spacing:.01em}
+.tabs a svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tabs a.on{color:var(--azul-osc)}
+.foot{font-size:12px;color:var(--gris);text-align:center;padding:4px 10px 10px;line-height:1.5}
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Termómetro político · Córdoba</h1>
+    <div class="sub" id="fecha"></div>
+  </div>
+  <button type="button" data-go="fuentes">Fuentes</button>
+</header>
+
+<main>
+  <section class="screen" id="s-pulso"></section>
+  <section class="screen" id="s-2027"></section>
+  <section class="screen" id="s-nacion"></section>
+  <section class="screen" id="s-historia"></section>
+  <section class="screen" id="s-mapa"></section>
+  <section class="screen" id="s-fuentes"></section>
+  <p class="foot">Uso interno. Las encuestas miden un momento y tienen márgenes de error; cada consultora se muestra por separado y no se promedian. Para tenerlo a mano: menú del navegador → «Agregar a pantalla de inicio».</p>
+</main>
+
+<nav class="tabs" aria-label="Secciones">
+  <a href="#pulso" data-tab="pulso"><svg viewBox="0 0 24 24"><path d="M3 13h4l3-8 4 16 3-8h4"/></svg>Pulso</a>
+  <a href="#2027" data-tab="2027"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>2027</a>
+  <a href="#nacion" data-tab="nacion"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Nación</a>
+  <a href="#historia" data-tab="historia"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Historia</a>
+  <a href="#mapa" data-tab="mapa"><svg viewBox="0 0 24 24"><path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2zM9 4v14M15 6v14"/></svg>Mapa</a>
+</nav>
+<div class="tip" id="tip"></div>
+
+<script>
+const D = /*__DATOS__*/null;
+</script>
+<script>
+(function(){
+'use strict';
+const $ = s => document.querySelector(s);
+const C = D.colores;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const col = n => C[D.espacio_de[n] || 'otros'] || C.otros;
+const neutro = n => /^(No sabe|Sin respuesta|Indecisos|Blanco|Otro|Ninguno|En blanco)/i.test(n);
+const f1 = v => (Math.round(v*10)/10).toLocaleString('es-AR', {minimumFractionDigits: 0, maximumFractionDigits: 1});
+const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const fmtFecha = iso => { const [y,m,d] = iso.split('-').map(Number); return `${d} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m-1]} de ${y}`; };
+const ULT = [D.actualizado, D.resumen && D.resumen.fecha, D.economia && D.economia.actualizado, D.prensa && D.prensa.actualizado].filter(Boolean).sort().pop();
+$('#fecha').textContent = 'Actualizado el ' + fmtFecha(ULT);
+
+/* ---------- tooltip ---------- */
+const tip = $('#tip');
+function showTip(html, x, y){ tip.innerHTML = html; tip.classList.add('on'); const r = tip.getBoundingClientRect(); let L = x + 12, T = y - r.height - 12; if (L + r.width > innerWidth - 8) L = innerWidth - r.width - 8; if (T < 8) T = y + 16; tip.style.left = L+'px'; tip.style.top = T+'px'; }
+function hideTip(){ tip.classList.remove('on'); }
+document.addEventListener('pointerover', e => { const t = e.target.closest('[data-tip]'); if (t) showTip(t.getAttribute('data-tip'), e.clientX, e.clientY); });
+document.addEventListener('pointermove', e => { const t = e.target.closest('[data-tip]'); if (t) showTip(t.getAttribute('data-tip'), e.clientX, e.clientY); else hideTip(); });
+document.addEventListener('pointerdown', e => { const t = e.target.closest('[data-tip]'); if (t) { showTip(t.getAttribute('data-tip'), e.clientX, e.clientY); setTimeout(hideTip, 2500); } else hideTip(); });
+document.addEventListener('scroll', hideTip, true);
+
+/* ---------- componentes ---------- */
+function barras(filas, opts = {}){
+  // filas: [[nombre, valor], ...]; opts.max, opts.ref (valor de referencia), opts.colorDe
+  const max = opts.max || Math.max(50, ...filas.map(f => f[1]));
+  const rows = filas.map(([n, v, extra]) => {
+    const c = opts.colorDe ? opts.colorDe(n) : (neutro(n) ? C.otros : col(n));
+    const w = Math.max(0, Math.min(100, v / max * 100));
+    const tipTxt = `<b>${esc(n)}</b><br>${f1(v)}%` + (extra ? `<br>${esc(extra)}` : '');
+    return `<div class="hb-row" data-tip="${esc(tipTxt)}"><div class="n${neutro(n)?' nn':''}">${esc(n)}</div><div class="hb-bar"><i style="width:${w}%;background:${c}"></i><b style="left:calc(${w}% + 6px)">${f1(v)}</b>${opts.ref != null ? `<span class="ref" style="left:${opts.ref/max*100}%" title="Promedio provincial"></span>` : ''}</div></div>`;
+  }).join('');
+  return `<div class="hb">${rows}</div>`;
+}
+
+function dumbbell(filas, opts){
+  // filas: [{n, a, b, tipA, tipB}], a lleno, b hueco
+  const max = opts.max || 100;
+  return filas.map(r => {
+    const xa = r.a/max*100, xb = r.b/max*100, lo = Math.min(xa,xb), hi = Math.max(xa,xb);
+    const c = opts.colorDe ? opts.colorDe(r.n) : col(r.n);
+    const t = `<b>${esc(r.n)}</b><br>${esc(opts.la)}: ${f1(r.a)}%<br>${esc(opts.lb)}: ${f1(r.b)}%`;
+    return `<div class="db-row" data-tip="${esc(t)}"><div class="n">${esc(r.n)}</div><div class="db"><span class="ln" style="left:${lo}%;width:${hi-lo}%"></span><span class="pt" style="left:calc(${xa}% - 6px);background:${c};box-shadow:0 0 0 1px ${c}"></span><span class="pt h" style="left:calc(${xb}% - 6px);box-shadow:0 0 0 1.5px ${c}"></span><span class="v" style="left:calc(${hi}% + 10px)">${f1(r.a)} · ${f1(r.b)}</span></div></div>`;
+  }).join('');
+}
+
+function lineChart(el, series, opts){
+  // series: [{nombre, color, puntos:[{x(Date or number), y, label}], dash}], opts: {ymin, ymax, xfmt, w, h, labelEnd}
+  const W = Math.max(260, el.clientWidth || 320), H = opts.h || 170;
+  const m = {t: 14, r: opts.mr || 56, b: 26, l: 30};
+  const xs = series.flatMap(s => s.puntos.map(p => +p.x));
+  const ys = series.flatMap(s => s.puntos.map(p => p.y));
+  const x0 = Math.min(...xs), x1 = Math.max(...xs);
+  const ymin = opts.ymin != null ? opts.ymin : Math.max(0, Math.floor((Math.min(...ys)-5)/10)*10);
+  const ymax = opts.ymax != null ? opts.ymax : Math.ceil((Math.max(...ys)+5)/10)*10;
+  const X = v => m.l + (x1 === x0 ? (W-m.l-m.r)/2 : (v-x0)/(x1-x0)*(W-m.l-m.r));
+  const Y = v => m.t + (ymax-v)/(ymax-ymin)*(H-m.t-m.b);
+  let g = '';
+  const step = opts.ystep || ((ymax-ymin) <= 30 ? 10 : 20);
+  for (let v = ymin; v <= ymax + 1e-9; v += step) g += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E8EC"/><text x="${m.l-6}" y="${Y(v)+4}" font-size="10" fill="#6B7A82" text-anchor="end">${f1(v)}</text>`;
+  // x ticks
+  const ticks = opts.xticks || [...new Set(xs)].sort((a,b)=>a-b);
+  const keep = [];
+  ticks.forEach(t => { if (!keep.length || X(t) - X(keep[keep.length-1]) >= 46) keep.push(t); });
+  const ult = ticks[ticks.length-1];
+  if (keep[keep.length-1] !== ult) { if (X(ult) - X(keep[keep.length-1]) < 46) keep.pop(); keep.push(ult); }
+  keep.forEach(t => { g += `<text x="${X(t)}" y="${H-8}" font-size="10" fill="#6B7A82" text-anchor="middle">${esc(opts.xfmt ? opts.xfmt(t) : t)}</text>`; });
+  let paths = '', pts = '', labels = [];
+  series.forEach(s => {
+    const P = s.puntos.slice().sort((a,b)=>+a.x-+b.x);
+    const d = P.map((p,i) => `${i?'L':'M'}${X(+p.x).toFixed(1)},${Y(p.y).toFixed(1)}`).join('');
+    paths += `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2" ${s.dash?'stroke-dasharray="5 4"':''} stroke-linejoin="round" stroke-linecap="round"/>`;
+    P.forEach(p => { pts += `<circle cx="${X(+p.x)}" cy="${Y(p.y)}" r="4" fill="${s.color}" stroke="#fff" stroke-width="2"/><circle cx="${X(+p.x)}" cy="${Y(p.y)}" r="12" fill="transparent" data-tip="${esc(`<b>${s.nombre}</b><br>${p.label || ''}<br>${f1(p.y)}%`)}"/>`; });
+    const last = P[P.length-1], first = P[0];
+    labels.push({y: Y(last.y), x: X(+last.x), txt: `${f1(last.y)}`, name: s.nombre, color: s.color});
+    if (P.length > 1 && opts.labelFirst !== false) pts += `<text x="${X(+first.x)}" y="${Y(first.y)-9}" font-size="11" fill="#1A1A1A" text-anchor="middle">${f1(first.y)}</text>`;
+  });
+  // resolve label collisions
+  labels.sort((a,b)=>a.y-b.y);
+  for (let i = 1; i < labels.length; i++) if (labels[i].y - labels[i-1].y < 13) labels[i].y = labels[i-1].y + 13;
+  const lab = labels.map(l => `<text x="${l.x+8}" y="${l.y+4}" font-size="11" font-weight="500" fill="#1A1A1A">${l.txt}${opts.labelEnd ? ` <tspan fill="#6B7A82" font-weight="400">${esc(l.name)}</tspan>` : ''}</text>`).join('');
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img">${g}${paths}${pts}${lab}</svg>`;
+}
+
+function groupedBars(el, grupos, opts){
+  // grupos: [{label, items:[{n, v, color}]}]
+  const W = Math.max(260, el.clientWidth || 320), H = opts.h || 190;
+  const m = {t: 16, r: 8, b: 26, l: 30};
+  const ymax = opts.ymax || Math.ceil(Math.max(...grupos.flatMap(g=>g.items.map(i=>i.v)))/10)*10;
+  const gw = (W-m.l-m.r)/grupos.length;
+  const Y = v => m.t + (ymax-v)/ymax*(H-m.t-m.b);
+  let g = '';
+  for (let v = 0; v <= ymax; v += 20) g += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E8EC"/><text x="${m.l-6}" y="${Y(v)+4}" font-size="10" fill="#6B7A82" text-anchor="end">${v}</text>`;
+  let bars = '';
+  grupos.forEach((gr, gi) => {
+    const n = gr.items.length, bw = Math.min(14, (gw - 10)/n - 2);
+    const start = m.l + gi*gw + (gw - (bw+2)*n)/2;
+    gr.items.forEach((it, i) => {
+      const x = start + i*(bw+2), y = Y(it.v), h = Y(0)-y;
+      bars += `<rect x="${x}" y="${y}" width="${bw}" height="${h}" fill="${it.color}" rx="3" data-tip="${esc(`<b>${it.n}</b><br>${gr.label}<br>${f1(it.v)}%`)}"/>`;
+      if (opts.labelTop && i === 0) bars += `<text x="${x+bw/2}" y="${y-4}" font-size="10" fill="#1A1A1A" text-anchor="middle">${f1(it.v)}</text>`;
+    });
+    bars += `<text x="${m.l + gi*gw + gw/2}" y="${H-8}" font-size="10" fill="#6B7A82" text-anchor="middle">${esc(gr.label)}</text>`;
+  });
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img">${g}${bars}</svg>`;
+}
+
+function scatter(el, pts, opts){
+  const W = Math.max(260, el.clientWidth || 320), H = opts.h || 230;
+  const m = {t: 12, r: 14, b: 34, l: 34};
+  const xs = pts.map(p=>p.x), ys = pts.map(p=>p.y);
+  const xmin = Math.floor(Math.min(...xs)/5)*5, xmax = Math.ceil(Math.max(...xs)/5)*5;
+  const ymin = Math.max(0, Math.floor(Math.min(...ys)/5)*5), ymax = Math.ceil(Math.max(...ys)/5)*5;
+  const X = v => m.l + (v-xmin)/(xmax-xmin)*(W-m.l-m.r), Y = v => m.t + (ymax-v)/(ymax-ymin)*(H-m.t-m.b);
+  let g = '';
+  for (let v = ymin; v <= ymax; v += (ymax-ymin > 30 ? 10 : 5)) g += `<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#E3E8EC"/><text x="${m.l-6}" y="${Y(v)+4}" font-size="10" fill="#6B7A82" text-anchor="end">${v}</text>`;
+  for (let v = xmin; v <= xmax; v += 5) g += `<text x="${X(v)}" y="${H-18}" font-size="10" fill="#6B7A82" text-anchor="middle">${v}</text>`;
+  g += `<text x="${(m.l+W-m.r)/2}" y="${H-4}" font-size="10.5" fill="#6B7A82" text-anchor="middle">${esc(opts.xlab)}</text>`;
+  const rmax = Math.max(...pts.map(p=>p.r));
+  let c = '';
+  pts.slice().sort((a,b)=>b.r-a.r).forEach(p => {
+    const r = 4 + Math.sqrt(p.r/rmax)*16;
+    c += `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="${r}" fill="${opts.color}" fill-opacity=".35" stroke="${opts.color}" stroke-width="1.5" data-tip="${esc(`<b>${p.n}</b><br>${opts.xlab}: ${f1(p.x)}<br>${opts.ylab}: ${f1(p.y)}%<br>Población: ${p.r.toLocaleString('es-AR')}`)}"/>`;
+    if (p.lab) c += `<text x="${X(p.x)+r+3}" y="${Y(p.y)+3}" font-size="10" fill="#1A1A1A">${esc(p.n)}</text>`;
+  });
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img">${g}${c}</svg>`;
+}
+
+const leg = items => `<div class="legend">${items.map(([n,c,h]) => `<span><i class="${h?'hollow':''}" style="background:${c};${h?`border-color:${c}`:''}"></i>${esc(n)}</span>`).join('')}</div>`;
+const LEG_ESP = leg([['Peronismo cordobés', C.cordobesismo], ['LLA / aliados', C.lla], ['UCR', C.ucr], ['Kirchnerismo', C.kirchnerismo], ['Otros / indecisos', C.otros]]);
+const fichaDe = id => D.fichas.find(f => f.id === id);
+const srcFicha = id => { const f = fichaDe(id); return f ? `${f.consultora}, ${f.campo}, ${f.casos} casos${f.margen !== 's/d' ? ', ' + f.margen : ''}.` : ''; };
+
+/* ---------- PULSO ---------- */
+function renderPulso(){
+  const el = $('#s-pulso');
+  const S = Object.fromEntries(D.series.map(s => [s.id, s]));
+  const pt = (s, color, dash) => ({nombre: `${s.dirigente} · ${s.consultora} · ${s.medida}${s.ambito ? ' ('+s.ambito+')' : ''}`, color, dash, puntos: s.puntos.map(p => ({x: new Date(p.fecha), y: p.valor, label: p.campo}))});
+  const xf = t => { const d = new Date(t); return MESES[d.getMonth()] + (d.getMonth() === 0 || true ? ' ' + String(d.getFullYear()).slice(2) : ''); };
+  const ultimoGob = ['cb-dic','sicchar-dic','maya-nov','oyt-nov','dial-oct'].map(id => D.gobernador.find(g => g.estudio === id)).filter(Boolean);
+  const hoy = new Date(ULT);
+  const agenda = D.agenda.filter(a => new Date(a.fecha) >= new Date(hoy.getTime() - 86400000*2));
+  const R = D.resumen, E = D.economia, P = D.prensa;
+  const fc = iso => { const [y,m,d] = iso.split('-').map(Number); return `${d} ${MESES[m-1]}`; };
+  const link = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+  const itemRes = it => `<li><div class="t">${esc(it.titulo)}</div><div class="q">${esc(it.que_paso)}</div><div class="p"><b>Por qué importa.</b> ${esc(it.por_que_importa)}</div><div class="src">${link(it.url, it.fuente)}${it.fecha ? ' · ' + fc(it.fecha) : ''}</div></li>`;
+  const resumenHTML = !R ? `
+  <div class="card res">
+    <h2>Resumen del día</h2>
+    <h3>Todavía no hay resumen diario</h3>
+    <p class="sub">Se genera cada mañana a las 7 con Claude a partir de la prensa del día. Falta cargar la clave de la API en GitHub (ver Fuentes).</p>
+  </div>` : `
+  <div class="card res">
+    <h2>Resumen del día · ${fc(R.fecha)}</h2>
+    <h3>${R.hay_novedades ? esc(R.titular) : 'Sin novedades de relevancia'}</h3>
+    <p class="sub">${R.hay_novedades ? 'Hechos de las últimas 24 a 48 horas que cambian el cuadro político. Seleccionados por Claude de la prensa del día; cada uno lleva su fuente.' : 'Se revisó la prensa de las últimas 24 a 48 horas y no hubo hechos que cambien el cuadro político de la provincia.'}</p>
+    ${R.hay_novedades ? `<ol class="res-list">${R.items.map(itemRes).join('')}</ol>` : (R.motivo ? `<p class="res-none">${esc(R.motivo)}</p>` : '')}
+    ${R.historial && R.historial.length ? `<details class="hist"><summary>Días anteriores (${R.historial.length})</summary>${R.historial.map(h => `<div class="dia"><b>${fc(h.fecha)} · ${h.hay_novedades ? esc(h.titular) : 'Sin novedades de relevancia'}</b>${h.hay_novedades ? h.items.map(it => `<span>· ${esc(it.titulo)} (${esc(it.fuente)})</span>`).join('') : ''}</div>`).join('')}</details>` : ''}
+  </div>`;
+  const serieE = clave => E && E.series.find(s => s.clave === clave);
+  const ptE = (s, color, dash) => ({nombre: s.titulo, color, dash, puntos: s.puntos.map(([f, v]) => ({x: new Date(f), y: v, label: etiq(s.frecuencia, f)}))});
+  const etiq = (frec, f) => { const [y, m] = f.split('-').map(Number); const yy = String(y).slice(2); return frec === 'trimestral' ? `T${Math.floor((m-1)/3)+1} ${yy}` : frec === 'semestral' ? `${m <= 6 ? '1' : '2'}S ${yy}` : `${MESES[m-1]} ${yy}`; };
+  const xfE = frec => t => etiq(frec, new Date(t).toISOString().slice(0, 10));
+  const economiaHTML = !E ? '' : `
+  <div class="card">
+    <h2>Economía del Gran Córdoba</h2>
+    <h3>Lo que informa el INDEC</h3>
+    <p class="sub">Series oficiales que se actualizan solas desde datos.gob.ar. Cada gráfico tiene una sola escala; tocá un punto para ver el período.</p>
+    ${serieE('empleo') ? `<h4>Empleo (ocupados sobre la población total, trimestral)</h4><div id="ch-empleo"></div>` : ''}
+    ${serieE('pobreza_hogares') ? `<h4>Hogares bajo la línea de pobreza (semestral)</h4><div id="ch-pobreza"></div>` : ''}
+    ${serieE('ipc_nacional') ? `<h4>Inflación mensual: país y región Pampeana</h4>${leg([['País', '#1A1A1A'], ['Región Pampeana (incluye Córdoba)', C.cordobesismo]])}<div id="ch-ipc"></div>` : ''}
+    <p class="src">Fuente: INDEC (EPH e IPC) vía datos.gob.ar, bajado el ${fmtFecha(E.actualizado)}. El INDEC no publica IPC provincial: la región Pampeana es la desagregación disponible.</p>
+  </div>`;
+  const prensaHTML = !P || !P.items.length ? '' : `
+  <div class="card">
+    <h2>Prensa reciente</h2>
+    <h3>Últimos títulos sobre la política cordobesa</h3>
+    <p class="sub">Titulares de Google Noticias, sin filtrar, al ${fmtFecha(P.actualizado)}. La selección de lo relevante está arriba, en el resumen del día.</p>
+    <ul class="prensa">${P.items.slice(0, 8).map(it => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.titulo)}</a><span class="m">${esc(it.fuente)} · ${fc(it.fecha)}</span></li>`).join('')}</ul>
+    ${P.items.length > 8 ? `<details class="hist"><summary>Ver los otros ${P.items.length - 8} títulos</summary><ul class="prensa">${P.items.slice(8).map(it => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.titulo)}</a><span class="m">${esc(it.fuente)} · ${fc(it.fecha)}</span></li>`).join('')}</ul></details>` : ''}
+  </div>`;
+  el.innerHTML = resumenHTML + `
+  <div class="card">
+    <h2>Imagen y aprobación en Córdoba</h2>
+    <h3>Cómo se mueven Milei, Llaryora y Kicillof</h3>
+    <p class="sub">Cada línea es una consultora y una medida; no se mezclan. Tocá un punto para ver la fecha de campo.</p>
+    <h4>Javier Milei</h4>
+    ${leg([['CB Global Data · imagen positiva', C.lla], ['Sicchar · aprobación de gestión', '#1A1A1A']])}
+    <div id="ch-milei"></div>
+    <h4>Martín Llaryora</h4>
+    ${leg([['CB Global Data · imagen positiva (ranking de gobernadores; dic: medición provincial)', C.cordobesismo], ['Sicchar · aprobación de gestión', '#1A1A1A']])}
+    <div id="ch-llaryora"></div>
+    <h4>Axel Kicillof: Córdoba y país</h4>
+    ${leg([['CB Global Data · imagen positiva en Córdoba', C.kirchnerismo], ['Zuban Córdoba y Delfos · imagen positiva nacional', '#8A94A6']])}
+    <div id="ch-kicillof"></div>
+    <p class="src">Fuentes: ${esc(S.milei_cb.fuente)}; ${esc(S.llaryora_cb.fuente)}; ${esc(S.kicillof_cb_cba.fuente)} Las series de Sicchar y CB usan preguntas distintas y no se comparan entre sí.</p>
+  </div>
+  <div class="card">
+    <h2>Gobernador 2027</h2>
+    <h3>Último registro de cada consultora</h3>
+    <p class="sub">Intención de voto en el escenario principal de cada estudio. Los detalles y los otros escenarios están en la pestaña 2027.</p>
+    ${LEG_ESP}
+    ${ultimoGob.map(g => `<div class="ctitle"><span class="c">${esc(g.consultora)}</span><span class="d">${esc(g.campo)}</span></div><p class="esc">${esc(g.escenario)}</p>${barras(g.filas, {max: 50})}`).join('')}
+  </div>
+  <div class="card">
+    <h2>Presidente 2027, visto desde Córdoba</h2>
+    <h3>Primera vuelta: últimos dos registros</h3>
+    ${LEG_ESP}
+    ${D.presidencial.filter(p => ['expl-dic','sicchar-dic'].includes(p.estudio)).map(g => `<div class="ctitle"><span class="c">${esc(g.consultora)}</span><span class="d">${esc(g.campo)}</span></div><p class="esc">${esc(g.escenario)}${g.nota ? ' · ' + esc(g.nota) : ''}</p>${barras(g.filas, {max: 60})}`).join('')}
+    <p class="src">Explanans es un corte provincial de un estudio nacional online (casos en Córdoba: s/d). Sicchar: 1.000 casos en la provincia.</p>
+  </div>
+  <div class="card">
+    <h2>Agenda</h2>
+    <h3>Fechas que ordenan el calendario</h3>
+    <ul class="ag">${agenda.map(a => { const d = new Date(a.fecha); return `<li><div class="f">${d.getUTCDate()} <small>${MESES[d.getUTCMonth()]} ${d.getUTCFullYear()}</small></div><div><div class="t">${esc(a.titulo)}</div><div class="d">${esc(a.detalle)} <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.fuente)}</a></div></div></li>`; }).join('')}</ul>
+    <p class="src">Las fechas de febrero (Cosquín Rock, Autopista 19) son aproximadas: la nota no da día. La elección presidencial se indica en el último domingo de octubre, como fija la ley; la provincial no tiene fecha.</p>
+  </div>` + economiaHTML + prensaHTML;
+  lineChart($('#ch-milei'), [pt(S.milei_cb, C.lla), pt(S.milei_sicchar, '#1A1A1A', true)], {ymin: 30, ymax: 60, xfmt: xf, h: 150});
+  lineChart($('#ch-llaryora'), [pt(S.llaryora_cb, C.cordobesismo), pt(S.llaryora_sicchar, '#1A1A1A', true)], {ymin: 40, ymax: 70, xfmt: xf, h: 160});
+  lineChart($('#ch-kicillof'), [pt(S.kicillof_cb_cba, C.kirchnerismo), pt(S.kicillof_nac, '#8A94A6', true)], {ymin: 10, ymax: 50, xfmt: xf, h: 170});
+  if (serieE('empleo')) lineChart($('#ch-empleo'), [ptE(serieE('empleo'), '#1A1A1A')], {ymin: 40, ymax: 52, ystep: 4, xfmt: xfE('trimestral'), h: 140, labelFirst: false});
+  if (serieE('pobreza_hogares')) lineChart($('#ch-pobreza'), [ptE(serieE('pobreza_hogares'), '#1A1A1A')], {ymin: 10, ymax: 40, xfmt: xfE('semestral'), h: 150, labelFirst: false});
+  if (serieE('ipc_nacional')) lineChart($('#ch-ipc'), [ptE(serieE('ipc_nacional'), '#1A1A1A'), ...(serieE('ipc_pampeana') ? [ptE(serieE('ipc_pampeana'), C.cordobesismo)] : [])], {ymin: 0, ymax: 4, ystep: 1, xfmt: xfE('mensual'), h: 150, labelFirst: false});
+}
+
+/* ---------- 2027 ---------- */
+function render2027(){
+  const el = $('#s-2027');
+  el.innerHTML = `
+  <div class="seg" id="seg2027"><button data-v="enc" class="on">Encuestas</button><button data-v="mano">Mano a mano</button><button data-v="act">Actores</button></div>
+  <div data-view="enc">
+    <div class="card">
+      <h2>Gobernador 2027</h2>
+      <h3>Intención de voto por consultora y escenario</h3>
+      <p class="sub">Los porcentajes no suman 100: salvo donde se indica, no se muestran indecisos ni voto en blanco. Fechas de campo en la pestaña Fuentes.</p>
+      ${LEG_ESP}
+      ${D.gobernador.map(g => `<div class="ctitle"><span class="c">${esc(g.consultora)}</span><span class="d">${esc(g.campo)}</span></div><p class="esc">${esc(g.escenario)} · ${esc(g.tipo)}</p>${barras(g.filas, {max: 50})}`).join('')}
+    </div>
+    <div class="card">
+      <h2>Potencial y rechazo</h2>
+      <h3>${esc(D.potencial.titulo)}</h3>
+      <p class="sub">Potencial: podría votarlo. Rechazo: no lo votaría nunca. Punto lleno, potencial; punto vacío, rechazo.</p>
+      ${leg([['Potencial de voto', '#1A1A1A'], ['Rechazo', '#1A1A1A', true]])}
+      ${dumbbell(D.potencial.filas.map(r => ({n: r.candidato, a: r.potencial, b: r.rechazo})), {max: 60, la: 'Potencial', lb: 'Rechazo'})}
+      <p class="src">Fuente: ${esc(D.potencial.fuente)}. Conocimiento: el 41,1% no conoce a Bornoroni y el 12,9% no conoce a De Loredo (CB, dic).</p>
+    </div>
+    <div class="card">
+      <h2>Identidad partidaria</h2>
+      <h3>Con qué espacio se identifican los cordobeses</h3>
+      ${LEG_ESP}
+      ${D.identidad.map(g => `<div class="ctitle"><span class="c">${esc(g.consultora)}</span><span class="d">${esc(g.campo)}</span></div>${barras(g.filas, {max: 40})}`).join('')}
+      <p class="src">Insight 21 releva siete ciudades del país, incluida Córdoba, sin desagregar. Sicchar no informa kirchnerismo por separado.</p>
+    </div>
+  </div>
+  <div data-view="mano" hidden>
+    <div class="card">
+      <h2>Mano a mano</h2>
+      <h3>Llaryora contra un solo opositor</h3>
+      <p class="sub">Punto lleno, Llaryora; punto vacío, el rival. Opiniones y Tendencias es la consultora de cabecera de De Loredo, según Letra P.</p>
+      ${leg([['Llaryora', C.cordobesismo], ['Rival', '#1A1A1A', true]])}
+      ${['sicchar-dic','oyt-nov','sicchar-oct'].map(id => { const rows = D.mano_a_mano.filter(m => m.estudio === id); const h = rows[0]; return `<div class="ctitle"><span class="c">${esc(h.consultora)}</span><span class="d">${esc(h.campo)}</span></div>${dumbbell(rows.map(r => ({n: 'vs. ' + r.rival, a: r.llaryora, b: r.rival_valor})), {max: 60, la: 'Llaryora', lb: 'Rival', colorDe: () => C.cordobesismo})}`; }).join('')}
+      <h4>Diferencia en puntos (Llaryora menos rival)</h4>
+      <table><thead><tr><th>Consultora</th><th>Rival</th><th>Llaryora</th><th>Rival</th><th>Dif.</th></tr></thead><tbody>
+      ${D.mano_a_mano.map(m => `<tr><td>${esc(m.consultora)} <span style="color:#6B7A82">${esc(m.campo)}</span></td><td style="text-align:left">${esc(m.rival)}</td><td>${f1(m.llaryora)}</td><td>${f1(m.rival_valor)}</td><td><b>${(m.llaryora - m.rival_valor > 0 ? '+' : '') + f1(m.llaryora - m.rival_valor)}</b></td></tr>`).join('')}
+      </tbody></table>
+    </div>
+  </div>
+  <div data-view="act" hidden>
+    <div class="card">
+      <h2>Actores</h2>
+      <h3>Quiénes juegan la elección de 2027</h3>
+      <p class="sub">Lo que informan las notas de prensa consultadas hasta el ${fmtFecha(D.actualizado)}. Tocá un nombre para abrir la ficha.</p>
+      ${[...new Set(D.actores.map(a => a.espacio))].map(e => `<div class="esp">${esc(e)}</div>` + D.actores.filter(a => a.espacio === e).map(a => `<details><summary><span><span class="nm">${esc(a.nombre)}</span><span class="cg">${esc(a.cargo)}${a.res2023 ? ' · 2023: ' + esc(a.res2023) : ''}</span></span><span class="pm">+</span></summary><p>${esc(a.bio)}</p><p>${esc(a.mov)}</p><p class="src"><a href="${esc(a.u1)}" target="_blank" rel="noopener">${esc(a.f1)}</a>${a.u2 ? ` · <a href="${esc(a.u2)}" target="_blank" rel="noopener">${esc(a.f2)}</a>` : ''}</p></details>`).join('')).join('')}
+    </div>
+  </div>`;
+  segmentos(el);
+}
+
+function segmentos(root){
+  const seg = root.querySelector('.seg');
+  seg.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    seg.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    root.querySelectorAll('[data-view]').forEach(v => v.hidden = v.dataset.view !== b.dataset.v);
+    window.scrollTo({top: 0});
+  });
+}
+
+/* ---------- NACIÓN ---------- */
+function renderNacion(){
+  const el = $('#s-nacion');
+  const bal = amb => D.balotajes.filter(b => b.ambito === amb);
+  const balRows = rows => rows.map(b => {
+    const t = `<b>${esc(b.consultora)}, ${esc(b.campo)}</b><br>${esc(b.a)}: ${f1(b.va)}%<br>${esc(b.b)}: ${f1(b.vb)}%`;
+    return `<div class="hb-row" data-tip="${esc(t)}"><div class="n">${esc(b.consultora)}<br><span style="color:#6B7A82;font-size:11.5px">${esc(b.campo)}</span></div><div class="hb-bar" style="height:30px">
+      <i style="top:1px;width:${b.va}%;background:${col(b.a)};height:11px"></i><b style="top:-2px;left:calc(${b.va}% + 6px);font-size:11.5px">${f1(b.va)} ${esc(b.a.split(' ').pop())}</b>
+      <i style="top:16px;width:${b.vb}%;background:${col(b.b)};height:11px"></i><b style="top:13px;left:calc(${b.vb}% + 6px);font-size:11.5px">${f1(b.vb)} ${esc(b.b.split(' ').pop())}</b></div></div>`;
+  }).join('');
+  const im = D.imagen_ultima;
+  el.innerHTML = `
+  <div class="seg" id="segNac"><button data-v="pres" class="on">Presidencial</button><button data-v="img">Imagen</button></div>
+  <div data-view="pres">
+    <div class="card">
+      <h2>Balotaje Milei–Kicillof</h2>
+      <h3>En Córdoba y en el país</h3>
+      <p class="sub">Mismas escalas. Las nacionales no desagregan Córdoba; las cordobesas son cortes provinciales o estudios locales.</p>
+      ${LEG_ESP}
+      <h4>Córdoba</h4>
+      <div class="hb">${balRows(bal('Córdoba'))}</div>
+      <h4>País</h4>
+      <div class="hb">${balRows(bal('País'))}</div>
+      <p class="src">Explanans dic incluye también Milei–Massa (55,4–25,1) y Bullrich–Kicillof (51,9–29,9) en Córdoba. Los porcentajes incluyen blanco e indecisos.</p>
+    </div>
+    <div class="card">
+      <h2>Primera vuelta y preferencias</h2>
+      <h3>Intención de voto presidencial en Córdoba</h3>
+      ${LEG_ESP}
+      ${D.presidencial.map(g => `<div class="ctitle"><span class="c">${esc(g.consultora)}</span><span class="d">${esc(g.campo)}</span></div><p class="esc">${esc(g.escenario)}${g.nota ? ' · ' + esc(g.nota) : ''}</p>${barras(g.filas, {max: 60})}`).join('')}
+    </div>
+    <div class="card">
+      <h2>Votantes de Schiaretti 2023</h2>
+      <h3>${esc(D.zeta_schiaretti.titulo)}</h3>
+      <div class="row2">
+        <div><p class="esc">A quién prefieren como presidente</p>${barras(D.zeta_schiaretti.preferido, {max: 70})}</div>
+        <div><p class="esc">"Definitivamente no"</p>${barras(D.zeta_schiaretti.rechazo, {max: 70})}</div>
+      </div>
+      <p class="src">${esc(srcFicha('zeta-sep'))}</p>
+    </div>
+  </div>
+  <div data-view="img" hidden>
+    <div class="card">
+      <h2>Imagen</h2>
+      <h3>${esc(im.titulo)}</h3>
+      <p class="sub">Punto lleno, imagen positiva; punto vacío, negativa. El resto es regular, no sabe o no conoce.</p>
+      ${leg([['Imagen positiva', '#1A1A1A'], ['Imagen negativa', '#1A1A1A', true]])}
+      ${dumbbell(im.filas.map(r => ({n: r.dirigente, a: r.positiva, b: r.negativa})), {max: 70, la: 'Positiva', lb: 'Negativa'})}
+      <p class="src">No conoce: De Loredo 12,9%, Bornoroni 41,1%. Fuentes en la ficha de CB Global Data (dic).</p>
+    </div>
+    <div class="card">
+      <h2>Aprobación de gestión</h2>
+      <h3>${esc(im.sicchar.titulo)}</h3>
+      ${leg([['Aprueba', '#1A1A1A'], ['Desaprueba', '#1A1A1A', true]])}
+      ${dumbbell(im.sicchar.aprobacion.map(r => ({n: r.dirigente, a: r.aprueba, b: r.desaprueba})), {max: 70, la: 'Aprueba', lb: 'Desaprueba'})}
+      <h4>Saldo de imagen (positiva menos negativa, en puntos)</h4>
+      ${barras(im.sicchar.saldos.map(r => [r.dirigente, Math.abs(r.saldo), (r.saldo < 0 ? 'Saldo negativo' : 'Saldo positivo') + (r.nota ? ' · ' + r.nota : '')]), {max: 30})}
+      <p class="src">Juez tiene saldo negativo (−13): la barra muestra el valor absoluto. Bornoroni: 22% no lo conoce.</p>
+    </div>
+    <div class="card">
+      <h2>Otras mediciones</h2>
+      <h3>Imagen por consultora</h3>
+      <p class="sub">Escalas y preguntas distintas: se leen dentro de cada estudio, no entre estudios. Punto lleno, positiva o aprueba; vacío, negativa o desaprueba.</p>
+      ${im.otras.map(o => `<div class="ctitle"><span class="c">${esc(o.consultora)}</span><span class="d">${esc(o.campo)}</span></div><p class="esc">${esc(o.casos)} · ${esc(o.filas[0].medida)}</p>${dumbbell(o.filas.map(r => ({n: r.dirigente, a: r.a, b: r.b})), {max: 70, la: 'Positiva', lb: 'Negativa'})}`).join('')}
+    </div>
+  </div>`;
+  segmentos(el);
+}
+
+/* ---------- HISTORIA ---------- */
+function renderHistoria(){
+  const el = $('#s-historia');
+  const H = D.historia;
+  el.innerHTML = `
+  <div class="card">
+    <h2>Presidenciales 1983–2023</h2>
+    <h3>El peronismo nacional en Córdoba y en el país</h3>
+    <p class="sub">Porcentaje del candidato del peronismo nacional (desde 2003, el kirchnerista) sobre votos positivos. Los rombos vacíos son los balotajes de 2015 y 2023.</p>
+    ${leg([['Córdoba', C.kirchnerismo], ['País', '#8A94A6']])}
+    <div id="ch-pres"></div>
+    <h4>Brecha Córdoba menos país, en puntos</h4>
+    <table><thead><tr><th>Año</th><th>Candidato</th><th>Córdoba</th><th>País</th><th>Brecha</th></tr></thead><tbody>
+    ${H.presidenciales.map(p => `<tr><td>${p.anio}${p.eleccion !== 'general' ? ' <span style="color:#6B7A82">' + esc(p.eleccion) + '</span>' : ''}</td><td style="text-align:left">${esc(p.per)}</td><td>${f1(p.cba)}</td><td>${f1(p.pais)}</td><td><b>${(p.cba - p.pais > 0 ? '+' : '') + f1(p.cba - p.pais)}</b></td></tr>`).join('')}
+    </tbody></table>
+    <p class="src">${esc(H.presidenciales_nota)}</p>
+  </div>
+  <div class="card">
+    <h2>Gobernador 1983–2023</h2>
+    <h3>Ganador y segundo en cada elección</h3>
+    ${leg([['Peronismo cordobés', C.cordobesismo], ['UCR', C.ucr], ['JxC / Juntos por Córdoba', C.lla], ['Frente Cívico (Juez)', C.otros]])}
+    <div id="ch-gob"></div>
+    <p class="src">${esc(H.gobernador_nota)}</p>
+  </div>
+  <div class="card">
+    <h2>Diputados nacionales 2005–2025</h2>
+    <h3>Las fuerzas en Córdoba, elección por elección</h3>
+    ${leg([['Peronismo cordobés', C.cordobesismo], ['Kirchnerismo', C.kirchnerismo], ['UCR', C.ucr], ['Cambiemos / JxC', '#4B5563'], ['La Libertad Avanza', C.lla], ['Otros (juecismo, PRO, Defendamos Córdoba)', C.otros]])}
+    <div id="ch-leg"></div>
+    <p class="src">${esc(H.legislativas_nota)}</p>
+  </div>`;
+  const yrs = [...new Set(H.presidenciales.map(p => p.anio))];
+  const xf = t => String(t);
+  const presSerie = (k, color, dash) => ({nombre: k === 'cba' ? 'Córdoba' : 'País', color, dash, puntos: H.presidenciales.filter(p => p.eleccion !== 'balotaje').map(p => ({x: p.anio, y: p[k], label: `${p.anio} · ${p.per}`}))});
+  const balPts = H.presidenciales.filter(p => p.eleccion === 'balotaje');
+  lineChart($('#ch-pres'), [presSerie('cba', C.kirchnerismo), presSerie('pais', '#8A94A6', true)], {ymin: 0, ymax: 60, xfmt: xf, xticks: yrs, h: 200, mr: 40, labelFirst: false});
+  // puntos de balotaje añadidos sobre el svg
+  const svg = $('#ch-pres svg');
+  if (svg) {
+    const W = +svg.getAttribute('width'), Hh = +svg.getAttribute('height');
+    const m = {t: 14, r: 40, b: 26, l: 30}, x0 = 1983, x1 = 2023;
+    const X = v => m.l + (v-x0)/(x1-x0)*(W-m.l-m.r), Y = v => m.t + (60-v)/60*(Hh-m.t-m.b);
+    let extra = '';
+    balPts.forEach(p => {
+      extra += `<rect x="${X(p.anio)-4}" y="${Y(p.cba)-4}" width="8" height="8" fill="#fff" stroke="${C.kirchnerismo}" stroke-width="2" transform="rotate(45 ${X(p.anio)} ${Y(p.cba)})" data-tip="${esc(`<b>Balotaje ${p.anio} · ${p.per}</b><br>Córdoba: ${f1(p.cba)}%<br>País: ${f1(p.pais)}%`)}"/>`;
+      extra += `<rect x="${X(p.anio)-4}" y="${Y(p.pais)-4}" width="8" height="8" fill="#fff" stroke="#8A94A6" stroke-width="2" transform="rotate(45 ${X(p.anio)} ${Y(p.pais)})" data-tip="${esc(`<b>Balotaje ${p.anio} · ${p.per}</b><br>Córdoba: ${f1(p.cba)}%<br>País: ${f1(p.pais)}%`)}"/>`;
+    });
+    svg.insertAdjacentHTML('beforeend', extra);
+  }
+  groupedBars($('#ch-gob'), H.gobernador.map(g => ({label: String(g.anio), items: [{n: g.ganador, v: g.pct, color: C[g.partido]}, {n: g.segundo, v: g.pct2, color: C[g.partido2]}]})), {ymax: 60, h: 190, labelTop: true});
+  const colLeg = n => ({'Peronismo cordobés': C.cordobesismo, 'Kirchnerismo': C.kirchnerismo, 'UCR': C.ucr, 'Cambiemos / JxC': '#4B5563', 'La Libertad Avanza': C.lla}[n] || C.otros);
+  const nombres = ['Peronismo cordobés', 'Kirchnerismo', 'UCR', 'Cambiemos / JxC', 'La Libertad Avanza'];
+  const series = nombres.map(n => ({nombre: n, color: colLeg(n), puntos: H.legislativas.filter(l => l.filas.some(f => f[0] === n)).map(l => ({x: l.anio, y: l.filas.find(f => f[0] === n)[1], label: String(l.anio)}))}));
+  lineChart($('#ch-leg'), series, {ymin: 0, ymax: 60, xfmt: xf, xticks: H.legislativas.map(l => l.anio), h: 210, mr: 40, labelFirst: false});
+  // otros como puntos
+  const svg2 = $('#ch-leg svg');
+  if (svg2) {
+    const W = +svg2.getAttribute('width'), Hh = +svg2.getAttribute('height');
+    const m = {t: 14, r: 40, b: 26, l: 30}, x0 = 2005, x1 = 2025;
+    const X = v => m.l + (v-x0)/(x1-x0)*(W-m.l-m.r), Y = v => m.t + (60-v)/60*(Hh-m.t-m.b);
+    let extra = '';
+    H.legislativas.forEach(l => l.filas.filter(f => !nombres.includes(f[0])).forEach(f => { extra += `<circle cx="${X(l.anio)}" cy="${Y(f[1])}" r="4" fill="${C.otros}" stroke="#fff" stroke-width="2" data-tip="${esc(`<b>${f[0]}</b><br>${l.anio}<br>${f1(f[1])}%`)}"/>`; }));
+    svg2.insertAdjacentHTML('beforeend', extra);
+  }
+}
+
+/* ---------- MAPA / TERRITORIO ---------- */
+let metrica = 'bal2023_uxp';
+function renderMapa(){
+  const el = $('#s-mapa');
+  const T = D.departamentos;
+  const M = T.metricas;
+  const colorM = k => k.includes('lla') ? C.lla : (k.includes('uxp') || k.includes('fpv') || k.includes('fdt') || k.includes('_fp')) ? C.kirchnerismo : (k.includes('hnp') || k.includes('_pu') || k.includes('defcba')) ? C.cordobesismo : '#4B5563';
+  const electoral = k => !k.startsWith('pct_');
+  const rows = T.filas.slice().sort((a,b) => (b[metrica] ?? b[{pct_sin_obra_social_ni_prepaga:'sos', pct_25ymas_univ_completo_o_posgrado:'univ'}[metrica]]) - (a[metrica] ?? a[{pct_sin_obra_social_ni_prepaga:'sos', pct_25ymas_univ_completo_o_posgrado:'univ'}[metrica]]));
+  const val = r => r[metrica] ?? r[{pct_sin_obra_social_ni_prepaga:'sos', pct_25ymas_univ_completo_o_posgrado:'univ'}[metrica]];
+  const prov = T.totales.Provincia[metrica];
+  el.innerHTML = `
+  <div class="card">
+    <h2>Territorio</h2>
+    <h3>Los 26 departamentos, ordenados</h3>
+    <p class="sub">Elegí qué mostrar. La línea vertical marca el total provincial cuando existe.</p>
+    <div class="chips" id="chips">${Object.entries(M).map(([k, n]) => `<button data-m="${k}" class="${k === metrica ? 'on' : ''}">${esc(n)}</button>`).join('')}</div>
+    ${barras(rows.map(r => [r.d, val(r), `Población 2022: ${r.pob.toLocaleString('es-AR')}`]), {max: electoral(metrica) ? 80 : 60, ref: prov, colorDe: () => colorM(metrica)})}
+    <p class="src">${esc(T.nota)}</p>
+  </div>
+  ${electoral(metrica) && T.totales.Provincia[metrica] != null ? `<div class="card">
+    <h2>Capital e interior</h2>
+    <h3>Kirchnerismo, peronismo cordobés y LLA</h3>
+    <table><thead><tr><th>Elección</th><th>Capital</th><th>Interior</th><th>Provincia</th></tr></thead><tbody>
+    ${[['bal2015_fpv','Scioli, balotaje 2015'],['pres2019_fdt','A. Fernández, 2019'],['bal2023_uxp','Massa, balotaje 2023'],['dip2025_fp','Fuerza Patria, dip. 2025'],['dip2025_pu','Provincias Unidas, dip. 2025'],['dip2025_lla','LLA, dip. 2025']].map(([k,n]) => `<tr><td>${esc(n)}</td><td>${f1(T.totales.Capital[k])}</td><td>${f1(T.totales.Interior[k])}</td><td>${f1(T.totales.Provincia[k])}</td></tr>`).join('')}
+    </tbody></table>
+    <p class="src">Interior: los otros 25 departamentos. Porcentaje sobre votos positivos.</p>
+  </div>` : ''}
+  <div class="card">
+    <h2>Voto y cobertura de salud</h2>
+    <h3>${esc(electoral(metrica) ? M[metrica] : 'Massa, balotaje 2023')} según población sin obra social</h3>
+    <p class="sub">Cada círculo es un departamento; el tamaño sigue a la población. Tocá un círculo para ver el nombre.</p>
+    <div id="ch-sc"></div>
+    <p class="src">Hasta 2023 la correlación entre voto kirchnerista y población sin cobertura es de +0,8 entre departamentos (estudio, cap. territorial). Es una relación entre territorios, no entre personas.</p>
+  </div>`;
+  const k = electoral(metrica) ? metrica : 'bal2023_uxp';
+  scatter($('#ch-sc'), T.filas.map(r => ({n: r.d, x: r.sos, y: r[k], r: r.pob, lab: ['Capital','Minas','Cruz del Eje','Sobremonte'].includes(r.d)})), {xlab: 'Sin obra social ni prepaga (%)', ylab: M[k], color: colorM(k), h: 240});
+  $('#chips').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; metrica = b.dataset.m; renderMapa(); });
+}
+
+/* ---------- FUENTES ---------- */
+function renderFuentes(){
+  const el = $('#s-fuentes');
+  el.innerHTML = `
+  <div class="card">
+    <h2>Fichas técnicas</h2>
+    <h3>Cada encuesta que aparece en el termómetro</h3>
+    <p class="sub">Los datos salen de notas de prensa, no de los informes originales. "s/d" es sin dato en la nota.</p>
+    ${D.fichas.map(f => `<div class="ficha"><div class="c">${esc(f.consultora)}</div><div class="m">Campo: ${esc(f.campo)} · Casos: ${esc(f.casos)} · Margen: ${esc(f.margen)} · Modalidad: ${esc(f.modalidad)}${f.nota ? '<br>' + esc(f.nota) : ''}<br>${f.fuentes.map(([n,u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div></div>`).join('')}
+  </div>
+  <div class="card">
+    <h2>Lo que se actualiza solo</h2>
+    <h3>Tres piezas automáticas, cada mañana a las 7</h3>
+    <ul class="lim">
+      <li><b>Resumen del día.</b> Claude (modelo Opus 5.5) lee los titulares de Google Noticias sobre la política cordobesa, busca y verifica en la web las novedades de las últimas 24 a 48 horas y selecciona solo lo que cambia el cuadro político, con fuente y enlace. Si nada supera ese umbral, informa "Sin novedades de relevancia". ${D.resumen ? `Último resumen: ${fmtFecha(D.resumen.fecha)}.` : 'Todavía no se generó: falta cargar la clave de la API de Anthropic como secreto ANTHROPIC_API_KEY en el repositorio de GitHub.'}</li>
+      <li><b>Economía.</b> Series del INDEC (EPH e IPC) desde la API de datos.gob.ar. Las series de desempleo y pobreza en personas del Gran Córdoba figuran en el catálogo pero hoy la API las devuelve vacías; se suman cuando vuelvan a tener datos. ${D.economia ? `Última bajada: ${fmtFecha(D.economia.actualizado)}.` : 'Sin datos todavía.'}</li>
+      <li><b>Prensa.</b> Titulares de Google Noticias para cuatro búsquedas (encuestas Córdoba 2027, Llaryora, candidatos opositores, Kicillof en Córdoba), sin filtrar. ${D.prensa ? `Última bajada: ${fmtFecha(D.prensa.actualizado)}.` : 'Sin datos todavía.'}</li>
+    </ul>
+    <p class="src">Las encuestas, series electorales, departamentos, actores y agenda se cargan a mano en datos/datos.json y se revisan con cada estudio nuevo.</p>
+  </div>
+  <div class="card">
+    <h2>Qué quedó afuera</h2>
+    <h3>Mediciones que no se usan y por qué</h3>
+    <ul class="lim">${D.excluidas.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+  </div>
+  <div class="card">
+    <h2>Series electorales</h2>
+    <h3>De dónde salen los datos históricos y territoriales</h3>
+    <ul class="lim">
+      <li>Presidenciales y legislativas: Dirección Nacional Electoral, resultados por distrito (definitivos y provisorios según el año).</li>
+      <li>Gobernador: actas de la Justicia Electoral de Córdoba (1998–2023) y compilaciones por distrito (1983–1995).</li>
+      <li>Departamentos: bases por mesa de la DINE procesadas en el estudio del voto cordobés (versión auditada del 12/12/2026); población y cobertura de salud del Censo 2022 (INDEC).</li>
+      <li>Actores y agenda: Letra P, Perfil Córdoba, Diario Alfil, La Nación, El Doce, Hoy Día, Infobae, Cadena 3 y otros, con enlace en cada ficha.</li>
+    </ul>
+  </div>`;
+}
+
+/* ---------- navegación ---------- */
+const TABS = ['pulso','2027','nacion','historia','mapa','fuentes'];
+const rendered = {};
+const renderers = {pulso: renderPulso, '2027': render2027, nacion: renderNacion, historia: renderHistoria, mapa: renderMapa, fuentes: renderFuentes};
+function go(tab){
+  if (!TABS.includes(tab)) tab = 'pulso';
+  document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === 's-' + tab));
+  document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
+  if (!rendered[tab]) { renderers[tab](); rendered[tab] = true; }
+  window.scrollTo({top: 0});
+}
+window.addEventListener('hashchange', () => go(location.hash.slice(1)));
+document.querySelector('[data-go]').addEventListener('click', () => { location.hash = 'fuentes'; });
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { Object.keys(rendered).forEach(k => renderers[k]()); }, 200); });
+go(location.hash.slice(1) || 'pulso');
+})();
+</script>
+</body>
+</html>
