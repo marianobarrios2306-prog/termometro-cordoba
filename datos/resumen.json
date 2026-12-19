@@ -1,0 +1,59 @@
+{
+ "fecha": "2026-12-19",
+ "generado": "2026-12-19T20:23-03:00",
+ "modelo": "claude-opus-5-5",
+ "hay_novedades": true,
+ "titular": "La reforma electoral de Llaryora llega a la sesión del 22/12 con la UCR yendo a la Justicia, y Mestre se anota para gobernador",
+ "motivo": "",
+ "items": [
+  {
+   "titulo": "La UCR lanza una ofensiva política y judicial contra la reforma electoral de Llaryora",
+   "que_paso": "El proyecto, que entró a la Legislatura el 16/12 y baja de 90 a 60 días el plazo entre convocatoria y elección, se votaría el 22/12 (podría pasar al 29), y Briner, Austin, Nigro y Juez lo rechazaron. El 19/12 el bloque UCR de Alejandra Ferrero lanzó una ofensiva contra el artículo 14, que según la UCR obligaría a los municipios de la Ley 8.102 sin código electoral propio a votar el mismo día que la provincia o dentro del margen que fija el proyecto.",
+   "por_que_importa": "Define cuándo se vota en la provincia y en los 425 municipios, da al PJ más margen para fijar la fecha, deja menos tiempo a la oposición para armar alianzas y listas, y podría llevar el calendario a un tribunal.",
+   "fuente": "Perfil Córdoba",
+   "url": "https://www.perfil.com/cordoba/la-ucr-de-de-loredo-juega-a-dos-bandas-desafia-a-milei-y-enfrenta-a-llaryora-por-las-reglas-de-2027-abEbR1d9kjPF",
+   "fecha": "2026-12-19"
+  },
+  {
+   "titulo": "Mestre se anota para gobernador y el juez electoral analizará su pedido de internas",
+   "que_paso": "Ramón Mestre hizo pública su intención de competir por la gobernación y, junto con Carlos Briner, pide internas en la UCR; el 18/12 se informó que el juez electoral Guillermo Arias aceptó analizar el pedido de su línea, Confluencia. El 16/12, en El Doce, Mestre no descartó un acuerdo con Bornoroni con condiciones y reclamó: \"No me autoimpongan un candidato\".",
+   "por_que_importa": "Si el juez ordena internas, De Loredo pierde la posibilidad de definir la lista con encuestas, y aparece un segundo radical dispuesto a negociar con el armado de Bornoroni y Karina Milei.",
+   "fuente": "Perfil Córdoba",
+   "url": "https://www.perfil.com/cordoba/interna-ucr-mestre-se-anota-para-la-candidatura-a-gobernador-y-aguarda-el-fallo-del-juez-electoral-akkVa7r7tfmP",
+   "fecha": "2026-12-18"
+  },
+  {
+   "titulo": "El Concejo de Córdoba aprobó su reforma electoral con convocatoria a 60 días",
+   "que_paso": "El 17/12 el Concejo Deliberante de Córdoba modificó el Código Electoral municipal con los 16 votos del oficialismo y el rechazo de la oposición: la convocatoria pasa a 60 días y se regula el uso de inteligencia artificial en campaña. En la misma sesión se prorrogaron los permisos del transporte urbano.",
+   "por_que_importa": "La Capital de Passerini adaptó sus reglas antes que la provincia y deja abierta la opción de votar el mismo día que en la elección provincial.",
+   "fuente": "Página/12",
+   "url": "https://www.pagina12.com.ar/2026/12/17/el-concejo-de-cordoba-aprobo-la-reforma-electoral-acortan-a-60-dias-el-llamado-a-elecciones-y-regulan-la-ia/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "titulo": "Encuesta en La Falda: LLA 29% y Llaryora con menos rechazo que Milei",
+   "que_paso": "Según Maya Comunicación, LLA tiene 29% en la categoría nacional; Milei registra 27,3% de imagen positiva y 41,9% negativa, y Llaryora 34,6% positiva, 11,5% negativa y 36% regular. La Falda abre el calendario electoral cordobés el 14 de marzo de 2027; la nota, del 19/12, no precisa fecha de campo ni muestra.",
+   "por_que_importa": "Será el primer resultado electoral del año y muestra a Llaryora con mucho menos rechazo que Milei, aunque la marca libertaria sigue competitiva.",
+   "fuente": "Letra P",
+   "url": "https://www.letrap.com.ar/politica/encuesta-la-falda-milei-llaryora-y-el-vecinalismo-pican-punta-la-ciudad-que-vota-primero-cordoba-n5429057",
+   "fecha": "2026-12-19"
+  },
+  {
+   "titulo": "El Senado aprobó con cambios el Presupuesto nacional 2027 y vuelve a Diputados",
+   "que_paso": "El 17/12 el Senado lo aprobó con 44 votos a favor, 27 en contra y una abstención, con apoyo de LLA, UCR, PRO, sectores del peronismo no kirchnerista y bloques federales. Entre los cambios se aumentaron las partidas para universidades nacionales.",
+   "por_que_importa": "Define fondos que llegan a Córdoba, entre ellos los de la UNC, y obliga a los diputados cordobeses a votar de nuevo.",
+   "fuente": "El Doce",
+   "url": "https://eldoce.tv/politica/2026/12/17/el-senado-aprobo-el-presupuesto-2027-con-cambios-y-el-proyecto-vuelve-a-diputados/",
+   "fecha": "2026-12-17"
+  },
+  {
+   "titulo": "Unas 200 cooperativas eléctricas se organizan contra el precio de la energía de EPEC",
+   "que_paso": "Según Alfil del 17/12, cerca de 200 cooperativas eléctricas empezaron a organizarse por el costo de la energía que le compran a EPEC y buscan apoyo opositor; De Loredo prepara un proyecto de ley sobre el tema.",
+   "por_que_importa": "Abre un frente de conflicto en el interior con una empresa del Estado provincial que De Loredo usa para ampliar su llegada fuera de la Capital, zona que disputa con Bornoroni.",
+   "fuente": "Alfil",
+   "url": "https://diarioalfil.com.ar/contenido/24496/reforma-electoral-reduccion-de-plazos-y-menos-tiempo-para-alianzas-y-listas-y-pa",
+   "fecha": "2026-12-17"
+  }
+ ],
+ "historial": []
+}
