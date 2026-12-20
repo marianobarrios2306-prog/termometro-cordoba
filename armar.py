@@ -49,6 +49,7 @@ def main():
     d["economia"] = opcional("economia.json")
     d["prensa"] = opcional("prensa.json")
     d["resumen"] = opcional("resumen.json")
+    d["bios"] = opcional("bios.json")
     if errores:
         print("ERRORES en datos.json:")
         for e in errores:
@@ -63,7 +64,7 @@ def main():
     html = plantilla.replace(marca, compacto)
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     SALIDA.write_text(html, encoding="utf-8")
-    extras = ", ".join(k for k in ("economia", "prensa", "resumen") if d[k]) or "ninguno"
+    extras = ", ".join(k for k in ("economia", "prensa", "resumen", "bios") if d[k]) or "ninguno"
     print(f"OK: {SALIDA} ({len(html)//1024} KB), datos al {d['actualizado']}; archivos automáticos: {extras}")
 
 
