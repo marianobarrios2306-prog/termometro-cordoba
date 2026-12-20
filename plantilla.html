@@ -586,7 +586,8 @@ function renderHistorico(){
     });
     svg.insertAdjacentHTML('beforeend', extra);
   };
-  CHARTS.gob = e => groupedBars(e, H.gobernador.map(g => ({label: String(g.anio), items: [{n: g.ganador, v: g.pct, color: C[g.partido]}, {n: g.segundo, v: g.pct2, color: C[g.partido2]}]})), {ymax: 60, h: 190, labelTop: true});
+  const colGob = pt => pt === 'cordobesismo' ? C.kirchnerismo : C[pt];  // en el histórico de gobernador el peronismo va en celeste
+  CHARTS.gob = e => groupedBars(e, H.gobernador.map(g => ({label: String(g.anio), items: [{n: g.ganador, v: g.pct, color: colGob(g.partido)}, {n: g.segundo, v: g.pct2, color: colGob(g.partido2)}]})), {ymax: 60, h: 190, labelTop: true});
   const colLeg = n => ({'Peronismo cordobés': C.cordobesismo, 'Kirchnerismo': C.kirchnerismo, 'UCR': C.ucr, 'Cambiemos / JxC': '#4B5563', 'La Libertad Avanza': C.lla}[n] || C.otros);
   const nombres = ['Peronismo cordobés', 'Kirchnerismo', 'UCR', 'Cambiemos / JxC', 'La Libertad Avanza'];
   CHARTS.legis = e => {
@@ -618,7 +619,7 @@ function renderHistorico(){
     <div class="card">
       <h2>Gobernador 1983–2023</h2>
       <h3>Ganador y segundo en cada elección</h3>
-      ${leg([['Peronismo cordobés', C.cordobesismo], ['UCR', C.ucr], ['JxC / Juntos por Córdoba', C.lla], ['Frente Cívico (Juez)', C.otros]])}
+      ${leg([['Peronismo', C.kirchnerismo], ['UCR', C.ucr], ['JxC / Juntos por Córdoba', C.lla], ['Frente Cívico (Juez)', C.otros]])}
       <div data-chart="gob"></div>
       <p class="src">${esc(H.gobernador_nota)}</p>
     </div>
