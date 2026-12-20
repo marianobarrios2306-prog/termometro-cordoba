@@ -82,6 +82,10 @@ svg text{font-family:Roboto,system-ui,sans-serif}
 .db .v{position:absolute;top:0;font-size:11px;line-height:18px;color:var(--gris);white-space:nowrap}
 /* tabla */
 table{width:100%;border-collapse:collapse;font-size:13px}
+.t2{margin:4px 0 2px}
+.t2 td{font-size:14px;padding:7px 4px}
+.t2 th:not(:first-child),.t2 td:not(:first-child){width:84px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:0}
 th,td{text-align:right;padding:6px 4px;border-bottom:1px solid var(--linea);font-variant-numeric:tabular-nums}
 th{font-weight:500;color:var(--gris);font-size:12px}
 th:first-child,td:first-child{text-align:left}
@@ -256,14 +260,10 @@ function barras(filas, opts = {}){
   return `<div class="hb">${rows}</div>`;
 }
 
-function dumbbell(filas, opts){
-  const max = opts.max || 100;
-  return filas.map(r => {
-    const xa = r.a/max*100, xb = r.b/max*100, lo = Math.min(xa,xb), hi = Math.max(xa,xb);
-    const c = opts.colorDe ? opts.colorDe(r.n) : col(r.n);
-    const t = `<b>${esc(r.n)}</b><br>${esc(opts.la)}: ${f1(r.a)}%<br>${esc(opts.lb)}: ${f1(r.b)}%`;
-    return `<div class="db-row" data-tip="${esc(t)}"><div class="n">${esc(r.n)}</div><div class="db"><span class="ln" style="left:${lo}%;width:${hi-lo}%"></span><span class="pt" style="left:calc(${xa}% - 6px);background:${c};box-shadow:0 0 0 1px ${c}"></span><span class="pt h" style="left:calc(${xb}% - 6px);box-shadow:0 0 0 1.5px ${c}"></span><span class="v" style="left:calc(${hi}% + 10px)">${f1(r.a)} · ${f1(r.b)}</span></div></div>`;
-  }).join('');
+function tabla2(filas, opts){
+  // filas: [{n, a, b}]; dos columnas de datos, con punto de color del espacio junto al nombre
+  const dot = n => `<i class="dot" style="background:${opts.colorDe ? opts.colorDe(n) : col(n)}"></i>`;
+  return `<table class="t2"><thead><tr><th></th><th>${esc(opts.la)}</th><th>${esc(opts.lb)}</th></tr></thead><tbody>${filas.map(r => `<tr><td>${dot(r.n)}${esc(r.n)}</td><td>${f1(r.a)}</td><td>${f1(r.b)}</td></tr>`).join('')}</tbody></table>`;
 }
 
 function lineChart(el, series, opts){
@@ -429,7 +429,6 @@ function renderNovedades(fecha){
       <p class="p"><b>Por qué importa.</b> ${esc(it.por_que_importa)}</p>
       <p class="src">${link(it.url, it.fuente)}${it.fecha ? ' · ' + fc(it.fecha) : ''}</p>
     </div>`).join('') : `<p class="res-none">${esc(dia.motivo || '')}</p>`}
-    <p class="src">Seleccionado por Claude (${esc((R && R.modelo) || 'Opus 5.5')}) a partir de la prensa del día, con búsqueda y verificación en la web. Cada hecho lleva la nota que lo informa.</p>
   </div>`;
 }
 
@@ -473,16 +472,14 @@ function renderEncuestas(){
     <div class="card">
       <h2>Última medición de imagen</h2>
       <h3>${esc(im.titulo)}</h3>
-      <p class="sub">Punto lleno, imagen positiva; punto vacío, negativa. El resto es regular, no sabe o no conoce.</p>
-      ${leg([['Imagen positiva', '#1A1A1A'], ['Imagen negativa', '#1A1A1A', true]])}
-      ${dumbbell(im.filas.map(r => ({n: r.dirigente, a: r.positiva, b: r.negativa})), {max: 70, la: 'Positiva', lb: 'Negativa'})}
+      <p class="sub">Porcentajes de imagen positiva y negativa. El resto es regular, no sabe o no conoce.</p>
+      ${tabla2(im.filas.map(r => ({n: r.dirigente, a: r.positiva, b: r.negativa})), {la: 'Positiva', lb: 'Negativa'})}
       <p class="src">No conoce: De Loredo 12,9%, Bornoroni 41,1%.</p>
     </div>
     <div class="card">
       <h2>Aprobación de gestión</h2>
       <h3>${esc(im.sicchar.titulo)}</h3>
-      ${leg([['Aprueba', '#1A1A1A'], ['Desaprueba', '#1A1A1A', true]])}
-      ${dumbbell(im.sicchar.aprobacion.map(r => ({n: r.dirigente, a: r.aprueba, b: r.desaprueba})), {max: 70, la: 'Aprueba', lb: 'Desaprueba'})}
+      ${tabla2(im.sicchar.aprobacion.map(r => ({n: r.dirigente, a: r.aprueba, b: r.desaprueba})), {la: 'Aprueba', lb: 'Desaprueba'})}
       <h4>Saldo de imagen (positiva menos negativa, en puntos)</h4>
       ${barras(im.sicchar.saldos.map(r => [r.dirigente, Math.abs(r.saldo), (r.saldo < 0 ? 'Saldo negativo' : 'Saldo positivo') + (r.nota ? ' · ' + r.nota : '')]), {max: 30})}
       <p class="src">Juez tiene saldo negativo (−13): la barra muestra el valor absoluto. Bornoroni: 22% no lo conoce.</p>
@@ -490,8 +487,8 @@ function renderEncuestas(){
     <div class="card">
       <h2>Otras mediciones</h2>
       <h3>Imagen por consultora</h3>
-      <p class="sub">Escalas y preguntas distintas: se leen dentro de cada estudio, no entre estudios. Punto lleno, positiva o aprueba; vacío, negativa o desaprueba.</p>
-      ${im.otras.map(o => `<div class="ctitle"><span class="c">${esc(o.consultora)}</span><span class="d">${esc(o.campo)}</span></div><p class="esc">${esc(o.casos)} · ${esc(o.filas[0].medida)}</p>${dumbbell(o.filas.map(r => ({n: r.dirigente, a: r.a, b: r.b})), {max: 70, la: 'Positiva', lb: 'Negativa'})}`).join('')}
+      <p class="sub">Escalas y preguntas distintas: se leen dentro de cada estudio, no entre estudios.</p>
+      ${im.otras.map(o => { const [la, lb] = (o.filas[0].medida.split('(')[0].split('/').map(s => s.trim()).concat(['Negativa'])); return `<div class="ctitle"><span class="c">${esc(o.consultora)}</span><span class="d">${esc(o.campo)}</span></div><p class="esc">${esc(o.casos)}</p>${tabla2(o.filas.map(r => ({n: r.dirigente, a: r.a, b: r.b})), {la: la.charAt(0).toUpperCase() + la.slice(1), lb: lb.charAt(0).toUpperCase() + lb.slice(1)})}`; }).join('')}
       ${pie}
     </div>
   </div>
@@ -507,10 +504,7 @@ function renderEncuestas(){
     <div class="card">
       <h2>Mano a mano</h2>
       <h3>Llaryora contra un solo opositor</h3>
-      <p class="sub">Punto lleno, Llaryora; punto vacío, el rival. Opiniones y Tendencias es la consultora de cabecera de De Loredo, según Letra P.</p>
-      ${leg([['Llaryora', C.cordobesismo], ['Rival', '#1A1A1A', true]])}
-      ${['sicchar-dic','oyt-nov','sicchar-oct'].map(id => { const rows = D.mano_a_mano.filter(m => m.estudio === id); const h = rows[0]; return `<div class="ctitle"><span class="c">${esc(h.consultora)}</span><span class="d">${esc(h.campo)}</span></div>${dumbbell(rows.map(r => ({n: 'vs. ' + r.rival, a: r.llaryora, b: r.rival_valor})), {max: 60, la: 'Llaryora', lb: 'Rival', colorDe: () => C.cordobesismo})}`; }).join('')}
-      <h4>Diferencia en puntos (Llaryora menos rival)</h4>
+      <p class="sub">Intención de voto en cada mano a mano y diferencia en puntos (Llaryora menos rival). Opiniones y Tendencias es la consultora de cabecera de De Loredo, según Letra P.</p>
       <table><thead><tr><th>Consultora</th><th>Rival</th><th>Llaryora</th><th>Rival</th><th>Dif.</th></tr></thead><tbody>
       ${D.mano_a_mano.map(m => `<tr><td>${esc(m.consultora)} <span style="color:#6B7A82">${esc(m.campo)}</span></td><td style="text-align:left">${esc(m.rival)}</td><td>${f1(m.llaryora)}</td><td>${f1(m.rival_valor)}</td><td><b>${(m.llaryora - m.rival_valor > 0 ? '+' : '') + f1(m.llaryora - m.rival_valor)}</b></td></tr>`).join('')}
       </tbody></table>
@@ -518,9 +512,8 @@ function renderEncuestas(){
     <div class="card">
       <h2>Potencial y rechazo</h2>
       <h3>${esc(D.potencial.titulo)}</h3>
-      <p class="sub">Potencial: podría votarlo. Rechazo: no lo votaría nunca. Punto lleno, potencial; punto vacío, rechazo.</p>
-      ${leg([['Potencial de voto', '#1A1A1A'], ['Rechazo', '#1A1A1A', true]])}
-      ${dumbbell(D.potencial.filas.map(r => ({n: r.candidato, a: r.potencial, b: r.rechazo})), {max: 60, la: 'Potencial', lb: 'Rechazo'})}
+      <p class="sub">Potencial: podría votarlo. Rechazo: no lo votaría nunca.</p>
+      ${tabla2(D.potencial.filas.map(r => ({n: r.candidato, a: r.potencial, b: r.rechazo})), {la: 'Potencial', lb: 'Rechazo'})}
       <p class="src">Fuente: ${esc(D.potencial.fuente)}. Conocimiento: el 41,1% no conoce a Bornoroni y el 12,9% no conoce a De Loredo (CB, dic).</p>
       ${pie}
     </div>
