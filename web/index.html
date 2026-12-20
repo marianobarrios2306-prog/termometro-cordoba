@@ -12,7 +12,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icono-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;700&family=Roboto:wght@400;500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{
   --azul:#004DFF; --azul-osc:#0032FF; --tinta:#1A1A1A; --gris:#6B7A82; --gris-claro:#BDCCD4; --fondo:#F2F2F2; --blanco:#fff; --linea:#E3E8EC;
@@ -185,75 +185,6 @@ details p{font-size:13.5px;margin:8px 0 0;line-height:1.45}
 .tabs a svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 .tabs a.on{color:var(--azul-osc)}
 .foot{font-size:12px;color:var(--gris);text-align:center;padding:4px 10px 10px;line-height:1.5}
-.temas{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:0 10px 14px;font-size:12px;color:var(--gris)}
-.temas a{border:1px solid var(--linea);border-radius:999px;padding:4px 10px;text-decoration:none;color:var(--gris);background:#fff}
-.temas a.on{color:#fff;background:var(--azul);border-color:var(--azul)}
-
-/* ===== Variante A: Institucional (azul marino, líneas rectas) ===== */
-body.t-a{--azul:#0B2A5B;--azul-osc:#0B2A5B;--fondo:#FFFFFF;--linea:#D5DCE4}
-body.t-a .top{background:#0B2A5B;border-bottom:3px solid #C9A227}
-body.t-a .top h1{font-weight:700;letter-spacing:.03em;text-transform:uppercase;font-size:16px}
-body.t-a .card{border-radius:2px;border:1px solid var(--linea);border-top:3px solid #0B2A5B;margin-bottom:14px}
-body.t-a .card h2{font-size:11.5px;letter-spacing:.12em;color:#5B6B7C}
-body.t-a .card h3{font-size:19px}
-body.t-a .res{border-left:1px solid var(--linea)}
-body.t-a .seg{background:transparent;border-radius:0;padding:0;gap:0;border-bottom:1px solid var(--linea)}
-body.t-a .seg button{border-radius:0;padding:10px 4px;border-bottom:3px solid transparent;margin-bottom:-1px;text-transform:uppercase;font-size:12px;letter-spacing:.06em;font-weight:700}
-body.t-a .seg button.on{background:transparent;box-shadow:none;border-bottom-color:#0B2A5B;color:#0B2A5B}
-body.t-a .more,body.t-a .act .btn,body.t-a .more.sec,body.t-a .top button{border-radius:2px}
-body.t-a .top button{border-color:rgba(255,255,255,.6)}
-body.t-a .chips button{border-radius:2px}
-body.t-a .tabs{border-top:2px solid #0B2A5B}
-body.t-a .tabs a{text-transform:uppercase;font-size:10px;letter-spacing:.05em}
-body.t-a .av{border-radius:2px}
-body.t-a .esp{color:#0B2A5B;border-bottom:1px solid var(--linea);padding-bottom:4px}
-body.t-a .ag .f,body.t-a .nov li::before,body.t-a .dias .f,body.t-a .hitos b{color:#0B2A5B}
-
-/* ===== Variante B: Informe (fondo blanco, encabezado claro, títulos serif) ===== */
-body.t-b{--fondo:#FFFFFF;--linea:#E1E6EB}
-body.t-b .top{background:#fff;color:var(--tinta);border-bottom:1px solid var(--linea);box-shadow:none}
-body.t-b .top::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--azul)}
-body.t-b .top h1{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:20px;color:var(--azul-osc)}
-body.t-b .top .sub{color:var(--gris)}
-body.t-b .top button{background:#fff;border-color:var(--azul-osc);color:var(--azul-osc)}
-body.t-b main{padding:4px 16px 8px}
-body.t-b .card{border:0;border-radius:0;border-bottom:1px solid var(--linea);padding:18px 0 16px;margin:0}
-body.t-b .card:last-child{border-bottom:0}
-body.t-b .card h2{font-size:11.5px;letter-spacing:.14em;color:var(--gris)}
-body.t-b .card h3,body.t-b .det h3,body.t-b .bio .cab h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:21px;line-height:1.2;letter-spacing:-.005em}
-body.t-b .card h4{font-family:"Source Serif 4",Georgia,serif;font-size:16px}
-body.t-b .res{border-left:0;padding-left:0}
-body.t-b .seg{background:transparent;border-radius:0;padding:0;gap:18px;margin:10px 0 4px;border-bottom:1px solid var(--linea)}
-body.t-b .seg button{flex:0 0 auto;border-radius:0;padding:8px 0;border-bottom:2px solid transparent;margin-bottom:-1px;font-size:14px}
-body.t-b .seg button.on{background:transparent;box-shadow:none;border-bottom-color:var(--azul);color:var(--tinta)}
-body.t-b .more{background:transparent;color:var(--azul-osc);padding:6px 0;border-radius:0;border-bottom:1.5px solid var(--azul-osc)}
-body.t-b .act .btn{border:0;padding:0;text-decoration:underline;text-underline-offset:3px}
-body.t-b .more.sec{border:0;padding:0;text-decoration:underline;text-underline-offset:3px}
-body.t-b .tabs{border-top:1px solid var(--linea)}
-body.t-b .chips button{border-radius:3px}
-body.t-b .bio p,body.t-b .det .it p{font-family:"Source Serif 4",Georgia,serif;font-size:16px;line-height:1.55}
-body.t-b .nov a{font-family:"Source Serif 4",Georgia,serif;font-size:16px}
-body.t-b .nov li::before{font-family:"Source Serif 4",Georgia,serif}
-body.t-b .foot{text-align:left;padding-left:16px}
-
-/* ===== Variante C: Sobria (gris claro, encabezado blanco, azul solo en lo activo) ===== */
-body.t-c{--fondo:#EEF1F4;--linea:#E3E8EC;--tinta:#1F2A37}
-body.t-c .top{background:#fff;color:var(--tinta);box-shadow:0 1px 0 var(--linea)}
-body.t-c .top h1{font-size:17px;color:var(--tinta)}
-body.t-c .top .sub{color:var(--gris)}
-body.t-c .top button{background:#fff;border-color:var(--linea);color:var(--tinta)}
-body.t-c .card{border:0;border-radius:10px;box-shadow:0 1px 2px rgba(16,24,40,.06)}
-body.t-c .card h2{color:var(--gris);font-size:11.5px;letter-spacing:.1em}
-body.t-c .res{border-left:0}
-body.t-c .res h3{padding-left:12px;border-left:3px solid var(--azul)}
-body.t-c .seg{background:#fff;box-shadow:0 1px 2px rgba(16,24,40,.06)}
-body.t-c .seg button.on{background:var(--azul);color:#fff}
-body.t-c .more{background:var(--tinta)}
-body.t-c .act .btn{color:var(--tinta);border-color:#C7CFD8}
-body.t-c .tabs{border-top:0;box-shadow:0 -1px 0 var(--linea)}
-body.t-c .tabs a.on{color:var(--azul)}
-body.t-c .chips button{border-color:#C7CFD8}
-body.t-c .nov li::before,body.t-c .dias .f,body.t-c .ag .f,body.t-c .hitos b{color:var(--gris)}
 </style>
 </head>
 <body>
@@ -272,8 +203,7 @@ body.t-c .nov li::before,body.t-c .dias .f,body.t-c .ag .f,body.t-c .hitos b{col
   <section class="screen" id="s-actores"></section>
   <section class="screen" id="s-mas"></section>
   <section class="screen" id="s-detalle"></section>
-  <p class="foot" id="foot">Uso interno. Las encuestas miden un momento y tienen márgenes de error; cada consultora se muestra por separado y no se promedian. Para tenerlo a mano: menú del navegador → «Agregar a pantalla de inicio».</p>
-  <div class="temas" id="temas"></div>
+  <p class="foot">Uso interno. Las encuestas miden un momento y tienen márgenes de error; cada consultora se muestra por separado y no se promedian. Para tenerlo a mano: menú del navegador → «Agregar a pantalla de inicio».</p>
 </main>
 
 <nav class="tabs" aria-label="Secciones">
@@ -292,14 +222,6 @@ const D = {"actualizado":"2026-12-20","titulo":"Termómetro político | Córdoba
 (function(){
 'use strict';
 const $ = s => document.querySelector(s);
-/* Variantes de diseño para comparar: ?tema=a|b|c (se recuerda en el dispositivo; ?tema=0 vuelve a la base) */
-const TEMAS = {'0': 'Actual', a: 'A · Institucional', b: 'B · Informe', c: 'C · Sobria'};
-const qTema = new URLSearchParams(location.search).get('tema');
-if (qTema !== null) { try { localStorage.setItem('tema', qTema); } catch (e) {} }
-let tema = qTema !== null ? qTema : (() => { try { return localStorage.getItem('tema') || '0'; } catch (e) { return '0'; } })();
-if (!TEMAS[tema]) tema = '0';
-document.body.className = tema === '0' ? '' : 't-' + tema;
-$('#temas').innerHTML = 'Diseño: ' + Object.entries(TEMAS).map(([k, n]) => `<a href="?tema=${k}${location.hash}" class="${k === tema ? 'on' : ''}">${n}</a>`).join('');
 const C = D.colores;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const col = n => C[D.espacio_de[n] || 'otros'] || C.otros;
