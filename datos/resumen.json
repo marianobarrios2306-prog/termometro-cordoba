@@ -1,61 +1,100 @@
 {
- "fecha": "2026-12-20",
- "generado": "2026-12-20T12:39-03:00",
+ "fecha": "2026-12-21",
+ "generado": "2026-12-21T09:03-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "El PJ apunta a votar el martes su reforma electoral y Mestre se anota para gobernador, en contra de la estrategia de De Loredo",
+ "titular": "La Legislatura vota mañana acortar de 90 a 60 días la convocatoria electoral y el MDF Córdoba pidió la candidatura de Kicillof",
  "motivo": "",
  "items": [
   {
-   "titulo": "El PJ busca aprobar el 22/12 la reforma que baja de 90 a 60 días la convocatoria electoral",
-   "que_paso": "El proyecto del Ejecutivo, que entró a la Legislatura el 16 o 17/12, recorta de 90 a 60 días el plazo mínimo entre convocatoria y elección, modifica la Ley Orgánica Municipal y achica los plazos de alianzas y listas, sin tocar la representación legislativa ni el Tribunal de Cuentas. El oficialismo apunta a sancionarlo el 22/12 junto con el Presupuesto 2027, aunque podría pasar al 29/12; la UCR respondió que 'no se pueden cambiar las reglas de juego a meses de votar', y según una columna de Letra P del 20/12 (trascendido, no oficial) Llaryora pidió a los intendentes, vía Gustavo Brandán, hacer coincidir sus elecciones con la provincial.",
-   "por_que_importa": "Con 60 días Llaryora puede fijar la fecha más tarde en la ventana marzo-octubre y la oposición, con LLA y la UCR aún discutiendo si van juntos y quién encabeza, tiene menos tiempo para armarse, mientras que unificar elecciones pondría a los intendentes a trabajar para la boleta del gobernador.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/martin-llaryora-apura-una-reforma-electoral-en-cordoba-y-genera-el-rechazo-de-la-oposicion-nid18122026/",
-   "fecha": "2026-12-18"
+   "titulo": "El PJ busca votar mañana la reforma que baja de 90 a 60 días el plazo de convocatoria",
+   "que_paso": "El 21/12 el bloque Hacemos Unidos por Córdoba buscó sacar despacho para votar el martes 22 (o el 29 de diciembre) una reforma que unifica cuatro proyectos y reduce de 90 a 60 días el plazo mínimo de convocatoria a elecciones provinciales. Según Diario Sumario, quedaron afuera los cambios en el reparto de bancas y en el Tribunal de Cuentas. Una nota del 18/12 informó que Juez anticipó que irá a la Justicia y que el oficialismo quiere votar también el Presupuesto 2027 (49189/L/26).",
+   "por_que_importa": "Da al gobernador más margen para fijar la fecha entre el 7 de marzo y el 10 de octubre de 2027 y, según Letra P, permitiría desdoblar convocatorias para evitar que otros municipios coincidan con la provincial, con una posible disputa judicial posterior.",
+   "fuente": "Comercio y Justicia",
+   "url": "https://comercioyjusticia.info/lo-ultimo/el-oficialismo-votara-en-la-legislatura-acortar-el-llamado-a-elecciones-fogoneado-por-llaryora/",
+   "fecha": "2026-12-21"
   },
   {
-   "titulo": "El Concejo de la Capital aprobó el mismo recorte de plazos para la convocatoria de Passerini",
-   "que_paso": "El jueves 17/12 el Concejo Deliberante de Córdoba aprobó, solo con votos del oficialismo, reducir de 90 a 60 días el plazo de convocatoria electoral. Además, si nadie convoca, la Junta Electoral Municipal debe hacerlo al menos 50 días antes de la elección.",
-   "por_que_importa": "La Capital replica el esquema provincial y le da al peronismo margen para alinear el calendario municipal con el de Llaryora.",
-   "fuente": "Hoy Día Córdoba",
-   "url": "https://hoydia.com.ar/politica/cordoba/el-concejo-deliberante-aprobo-la-reforma-electoral-que-acorta-los-plazos-de-convocatoria/",
-   "fecha": "2026-12-17"
-  },
-  {
-   "titulo": "Mestre hace pública su intención de ser candidato a gobernador y pide internas en la UCR",
-   "que_paso": "El 19/12 Perfil Córdoba informó que Ramón Mestre quiere pelear la candidatura a gobernador y que, junto con Carlos Briner, presiona por internas mientras espera lo que resuelva el juez electoral Guillermo Arias. Propone acordar primero un programa opositor de 20 puntos, documento que ya acercó a Bornoroni y a Juez.",
-   "por_que_importa": "De Loredo pierde la candidatura radical asegurada, hay una causa judicial abierta y el fallo de Arias definirá si la UCR va a internas.",
-   "fuente": "Perfil Córdoba",
-   "url": "https://www.perfil.com/cordoba/interna-ucr-mestre-se-anota-para-la-candidatura-a-gobernador-y-aguarda-el-fallo-del-juez-electoral-akkVa7r7tfmP",
+   "titulo": "El MDF Córdoba pidió formalmente que Kicillof sea candidato a presidente en 2027",
+   "que_paso": "El sábado 19/12, en Casa Compañera de Villa Carlos Paz, el Movimiento Derecho al Futuro de Córdoba leyó una declaración a favor de la candidatura presidencial de Kicillof firmada por más de 350 dirigentes y militantes de 62 localidades, en un encuentro coordinado por Luis Alonso.",
+   "por_que_importa": "Es el primer pedido escrito y territorial del armado kicillofista en Córdoba y obliga a cada sector del peronismo cordobés a definirse frente a la interna nacional del PJ y a Provincias Unidas, mientras Llaryora evita mostrarse cerca del bonaerense.",
+   "fuente": "Alfil",
+   "url": "https://diarioalfil.com.ar/contenido/24525/mdf-cordoba-le-pidio-a-axel-kicillof-que-sea-candidato-a-presidente",
    "fecha": "2026-12-19"
   },
   {
-   "titulo": "Mestre dejó abierto un acuerdo con Bornoroni y reclamó a la conducción radical",
-   "que_paso": "El 16/12, en El Doce, Mestre dejó abierta la puerta a un acuerdo con Bornoroni, con condiciones sobre el programa y la forma de elegir candidatos. Le reclamó a la conducción de la UCR: 'No me autoimpongan un candidato'.",
-   "por_que_importa": "Mestre aparece como posible interlocutor propio con LLA justo cuando Bornoroni ya fue lanzado con el apoyo de Karina Milei.",
-   "fuente": "El Doce",
-   "url": "https://eldoce.tv/politica/2026/12/16/mestre-cuestiono-al-peronismo-abrio-la-puerta-a-un-acuerdo-con-bornoroni-y-apunto-contra-la-conduccion-de-la-ucr/",
-   "fecha": "2026-12-16"
-  },
-  {
-   "titulo": "Encuesta de Maya en La Falda: LLA 29% en lo nacional, Llaryora bien valorado y vecinalismo",
-   "que_paso": "Letra P publicó el 19/12 el informe de diciembre de Maya Comunicación: LLA tiene 29% en la categoría nacional, la gestión de Milei 27,3% positiva y 41,9% negativa, y la de Llaryora 34,6% positiva, 11,5% negativa y 36% regular; para intendente prevalecen los vecinalistas y el candidato de LLA queda lejos. La Falda vota el 14 de marzo de 2027 y la UCR, que la gobierna, evalúa reemplazar a Javier Montes por Daniel Varoli; no se informan muestra ni fechas de campo.",
-   "por_que_importa": "Es la primera elección del año y se leerá como señal, con un voto dividido por categoría: LLA para presidente, Llaryora para gobernador y vecinalismo para intendente.",
+   "titulo": "Encuesta en La Falda: LLA tiene 29% en lo nacional y 5,2% en lo municipal",
+   "que_paso": "Una encuesta de Maya Comunicación publicada el 19/12 por Letra P da a Milei 27,3% de gestión positiva y 41,9% negativa, y a Llaryora 34,6% positiva, 11,5% negativa y 36% regular; Daniel Varoli es el nombre que más suena en la UCR local. No figuran fecha de campo ni tamaño de muestra.",
+   "por_que_importa": "La Falda vota el 14 de marzo y abre el calendario, y la brecha entre el voto nacional y municipal libertario muestra que los candidatos locales de Milei no retienen sus votos, algo relevante para la candidatura de Bornoroni.",
    "fuente": "Letra P",
    "url": "https://www.letrap.com.ar/politica/encuesta-la-falda-milei-llaryora-y-el-vecinalismo-pican-punta-la-ciudad-que-vota-primero-cordoba-n5429057",
    "fecha": "2026-12-19"
   },
   {
-   "titulo": "CB Global Data: Milei sigue arriba de Llaryora en imagen en Córdoba",
-   "que_paso": "El 18/12 Agencia NOVA difundió un sondeo provincial de CB Global Data: Milei tiene 52,5% de imagen positiva y 45,3% negativa, Llaryora 49,3% y 46,4%, y LLA sigue primera en identificación partidaria. La nota no informa fecha de campo ni muestra.",
-   "por_que_importa": "Pese al título de NOVA ('se desploma como un piano'), Milei mantiene saldo positivo (+7,2) y supera a Llaryora (+2,9), y sin medición previa para comparar el dato no confirma una caída.",
-   "fuente": "Agencia NOVA",
-   "url": "https://www.agencianova.com/politica/2026/12/18/176801/ya-no-es-profeta-en-su-tierra-el-presidemente-se-desploma-como-un-piano-en-una-provincia-clave-segun-encuestas/",
-   "fecha": "2026-12-18"
+   "titulo": "La encuesta de Zuban Córdoba difundida el 20/12 es de Buenos Aires, no de Córdoba",
+   "que_paso": "La medición de Zuban Córdoba difundida el 20/12 (1.300 casos, 7 al 10 de diciembre) es de la provincia de Buenos Aires: Kicillof tiene 50% de aprobación y Milei 40,8% de aprobación y 58,9% de desaprobación. En su medición nacional (2.000 casos, 1 al 5 de diciembre), Milei tiene 35,2% de imagen positiva y 63,8% negativa.",
+   "por_que_importa": "No informa sobre el electorado cordobés, pero ayuda a entender por qué el MDF local pide ahora la candidatura de Kicillof.",
+   "fuente": "La Arena",
+   "url": "http://www.laarena.com.ar/el-pais/kicillof-se-consolida-como-el-principal-desafiante-de-milei-para-el-2027-2026122016310",
+   "fecha": "2026-12-20"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-20",
+   "hay_novedades": true,
+   "titular": "El PJ apunta a votar el martes su reforma electoral y Mestre se anota para gobernador, en contra de la estrategia de De Loredo",
+   "items": [
+    {
+     "titulo": "El PJ busca aprobar el 22/12 la reforma que baja de 90 a 60 días la convocatoria electoral",
+     "que_paso": "El proyecto del Ejecutivo, que entró a la Legislatura el 16 o 17/12, recorta de 90 a 60 días el plazo mínimo entre convocatoria y elección, modifica la Ley Orgánica Municipal y achica los plazos de alianzas y listas, sin tocar la representación legislativa ni el Tribunal de Cuentas. El oficialismo apunta a sancionarlo el 22/12 junto con el Presupuesto 2027, aunque podría pasar al 29/12; la UCR respondió que 'no se pueden cambiar las reglas de juego a meses de votar', y según una columna de Letra P del 20/12 (trascendido, no oficial) Llaryora pidió a los intendentes, vía Gustavo Brandán, hacer coincidir sus elecciones con la provincial.",
+     "por_que_importa": "Con 60 días Llaryora puede fijar la fecha más tarde en la ventana marzo-octubre y la oposición, con LLA y la UCR aún discutiendo si van juntos y quién encabeza, tiene menos tiempo para armarse, mientras que unificar elecciones pondría a los intendentes a trabajar para la boleta del gobernador.",
+     "fuente": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/martin-llaryora-apura-una-reforma-electoral-en-cordoba-y-genera-el-rechazo-de-la-oposicion-nid18122026/",
+     "fecha": "2026-12-18"
+    },
+    {
+     "titulo": "El Concejo de la Capital aprobó el mismo recorte de plazos para la convocatoria de Passerini",
+     "que_paso": "El jueves 17/12 el Concejo Deliberante de Córdoba aprobó, solo con votos del oficialismo, reducir de 90 a 60 días el plazo de convocatoria electoral. Además, si nadie convoca, la Junta Electoral Municipal debe hacerlo al menos 50 días antes de la elección.",
+     "por_que_importa": "La Capital replica el esquema provincial y le da al peronismo margen para alinear el calendario municipal con el de Llaryora.",
+     "fuente": "Hoy Día Córdoba",
+     "url": "https://hoydia.com.ar/politica/cordoba/el-concejo-deliberante-aprobo-la-reforma-electoral-que-acorta-los-plazos-de-convocatoria/",
+     "fecha": "2026-12-17"
+    },
+    {
+     "titulo": "Mestre hace pública su intención de ser candidato a gobernador y pide internas en la UCR",
+     "que_paso": "El 19/12 Perfil Córdoba informó que Ramón Mestre quiere pelear la candidatura a gobernador y que, junto con Carlos Briner, presiona por internas mientras espera lo que resuelva el juez electoral Guillermo Arias. Propone acordar primero un programa opositor de 20 puntos, documento que ya acercó a Bornoroni y a Juez.",
+     "por_que_importa": "De Loredo pierde la candidatura radical asegurada, hay una causa judicial abierta y el fallo de Arias definirá si la UCR va a internas.",
+     "fuente": "Perfil Córdoba",
+     "url": "https://www.perfil.com/cordoba/interna-ucr-mestre-se-anota-para-la-candidatura-a-gobernador-y-aguarda-el-fallo-del-juez-electoral-akkVa7r7tfmP",
+     "fecha": "2026-12-19"
+    },
+    {
+     "titulo": "Mestre dejó abierto un acuerdo con Bornoroni y reclamó a la conducción radical",
+     "que_paso": "El 16/12, en El Doce, Mestre dejó abierta la puerta a un acuerdo con Bornoroni, con condiciones sobre el programa y la forma de elegir candidatos. Le reclamó a la conducción de la UCR: 'No me autoimpongan un candidato'.",
+     "por_que_importa": "Mestre aparece como posible interlocutor propio con LLA justo cuando Bornoroni ya fue lanzado con el apoyo de Karina Milei.",
+     "fuente": "El Doce",
+     "url": "https://eldoce.tv/politica/2026/12/16/mestre-cuestiono-al-peronismo-abrio-la-puerta-a-un-acuerdo-con-bornoroni-y-apunto-contra-la-conduccion-de-la-ucr/",
+     "fecha": "2026-12-16"
+    },
+    {
+     "titulo": "Encuesta de Maya en La Falda: LLA 29% en lo nacional, Llaryora bien valorado y vecinalismo",
+     "que_paso": "Letra P publicó el 19/12 el informe de diciembre de Maya Comunicación: LLA tiene 29% en la categoría nacional, la gestión de Milei 27,3% positiva y 41,9% negativa, y la de Llaryora 34,6% positiva, 11,5% negativa y 36% regular; para intendente prevalecen los vecinalistas y el candidato de LLA queda lejos. La Falda vota el 14 de marzo de 2027 y la UCR, que la gobierna, evalúa reemplazar a Javier Montes por Daniel Varoli; no se informan muestra ni fechas de campo.",
+     "por_que_importa": "Es la primera elección del año y se leerá como señal, con un voto dividido por categoría: LLA para presidente, Llaryora para gobernador y vecinalismo para intendente.",
+     "fuente": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/encuesta-la-falda-milei-llaryora-y-el-vecinalismo-pican-punta-la-ciudad-que-vota-primero-cordoba-n5429057",
+     "fecha": "2026-12-19"
+    },
+    {
+     "titulo": "CB Global Data: Milei sigue arriba de Llaryora en imagen en Córdoba",
+     "que_paso": "El 18/12 Agencia NOVA difundió un sondeo provincial de CB Global Data: Milei tiene 52,5% de imagen positiva y 45,3% negativa, Llaryora 49,3% y 46,4%, y LLA sigue primera en identificación partidaria. La nota no informa fecha de campo ni muestra.",
+     "por_que_importa": "Pese al título de NOVA ('se desploma como un piano'), Milei mantiene saldo positivo (+7,2) y supera a Llaryora (+2,9), y sin medición previa para comparar el dato no confirma una caída.",
+     "fuente": "Agencia NOVA",
+     "url": "https://www.agencianova.com/politica/2026/12/18/176801/ya-no-es-profeta-en-su-tierra-el-presidemente-se-desploma-como-un-piano-en-una-provincia-clave-segun-encuestas/",
+     "fecha": "2026-12-18"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-19",
    "hay_novedades": true,
