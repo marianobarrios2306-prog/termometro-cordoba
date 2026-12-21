@@ -3,7 +3,14 @@ name: Actualizar y publicar
 on:
   schedule:
     - cron: "5 10 * * *"   # todos los días, 7:05 de Argentina
+    - cron: "5 12 * * *"   # respaldo 9:05: GitHub suele atrasar las corridas programadas
+    - cron: "5 15 * * *"   # respaldo 12:05; si el resumen del día ya existe, no se vuelve a generar
   workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Rehacer el resumen aunque ya exista el de hoy"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -34,7 +41,7 @@ jobs:
         if: github.event_name != 'push'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python resumen.py
+        run: python resumen.py ${{ inputs.forzar && '--forzar' || '' }}
         continue-on-error: true
       - name: Biografías de actores (solo las que faltan)
         if: github.event_name != 'push'

@@ -171,6 +171,10 @@ def main():
         print("Sin credencial de la API (ANTHROPIC_API_KEY); no se genera el resumen." + ("" if DESTINO.exists() else " Todavía no hay resumen."))
         return 0
     hoy = datetime.now(ARG)
+    anterior = cargar("resumen.json", None)
+    if anterior and anterior.get("fecha") == hoy.strftime("%Y-%m-%d") and "--forzar" not in sys.argv:
+        print(f"El resumen de hoy ya existe ({anterior.get('titular')}); no se rehace. Usar --forzar para rehacerlo.")
+        return 0
     prensa = cargar("prensa.json", {"items": []})
     base = cargar("datos.json", {})
     limite = (hoy - timedelta(days=3)).strftime("%Y-%m-%d")
@@ -200,7 +204,6 @@ def main():
         print(f"No se pudo generar el resumen: {e}")
         return 1
 
-    anterior = cargar("resumen.json", None)
     historial = []
     if anterior:
         previos = [{k: anterior.get(k) for k in ("fecha", "hay_novedades", "titular", "items")}] + anterior.get("historial", [])
