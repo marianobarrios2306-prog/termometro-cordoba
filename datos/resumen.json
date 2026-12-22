@@ -1,45 +1,84 @@
 {
- "fecha": "2026-12-21",
- "generado": "2026-12-21T09:03-03:00",
+ "fecha": "2026-12-22",
+ "generado": "2026-12-22T14:30-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "La Legislatura vota mañana acortar de 90 a 60 días la convocatoria electoral y el MDF Córdoba pidió la candidatura de Kicillof",
+ "titular": "La Legislatura vota hoy la reforma electoral de Llaryora y el Presupuesto 2027; la oposición la rechaza en bloque",
  "motivo": "",
  "items": [
   {
-   "titulo": "El PJ busca votar mañana la reforma que baja de 90 a 60 días el plazo de convocatoria",
-   "que_paso": "El 21/12 el bloque Hacemos Unidos por Córdoba buscó sacar despacho para votar el martes 22 (o el 29 de diciembre) una reforma que unifica cuatro proyectos y reduce de 90 a 60 días el plazo mínimo de convocatoria a elecciones provinciales. Según Diario Sumario, quedaron afuera los cambios en el reparto de bancas y en el Tribunal de Cuentas. Una nota del 18/12 informó que Juez anticipó que irá a la Justicia y que el oficialismo quiere votar también el Presupuesto 2027 (49189/L/26).",
-   "por_que_importa": "Da al gobernador más margen para fijar la fecha entre el 7 de marzo y el 10 de octubre de 2027 y, según Letra P, permitiría desdoblar convocatorias para evitar que otros municipios coincidan con la provincial, con una posible disputa judicial posterior.",
-   "fuente": "Comercio y Justicia",
-   "url": "https://comercioyjusticia.info/lo-ultimo/el-oficialismo-votara-en-la-legislatura-acortar-el-llamado-a-elecciones-fogoneado-por-llaryora/",
+   "titulo": "Reforma electoral: el PJ llega con dictamen de mayoría y la vota hoy en la Legislatura",
+   "que_paso": "El 21/12 las comisiones de Legislación General y de Asuntos Municipales y Comunales emitieron despacho de mayoría a la reforma, que reduce de 90 a 60 días el plazo mínimo de convocatoria, acorta los plazos de alianzas y candidaturas, incorpora el voto joven y la inscripción automática de extranjeros con diez años o más de residencia continua. Se vota el 22/12 sin resultado aún: Puntal dice que Hacemos Unidos por Córdoba tiene los votos propios y Perfil anticipa un margen estrecho.",
+   "por_que_importa": "Fija las reglas de la elección provincial de 2027, deja menos tiempo a una oposición sin candidato definido para cerrar alianzas y listas, y suma jóvenes y extranjeros al padrón.",
+   "fuente": "El Resaltador; Cba24n; Perfil Córdoba",
+   "url": "https://elresaltador.com.ar/llaryora-consiguio-avanzar-con-la-reforma-electoral-en-cordoba/",
+   "fecha": "2026-12-22"
+  },
+  {
+   "titulo": "La oposición, encabezada por De Loredo, rechazó en bloque la reforma electoral",
+   "que_paso": "El 21/12 Rodrigo de Loredo, con legisladores de su espacio y referentes del PRO, Encuentro Vecinal Córdoba y el Partido Libertario, cuestionó la reforma en una conferencia en la Legislatura. La jefa del bloque UCR, Alejandra Ferrero, dudó de que el oficialismo tenga el número sin aliados y dijo que los intendentes acompañan la alianza si De Loredo la encabeza y se pegan las elecciones.",
+   "por_que_importa": "Es la primera foto conjunta de la oposición no peronista desde el lanzamiento de Bornoroni por Karina Milei, sin mención del bloque de LLA, y expone las condiciones del radicalismo: liderazgo de De Loredo y elecciones no desdobladas.",
+   "fuente": "Hoy Día Córdoba; Cba24n",
+   "url": "https://hoydia.com.ar/politica/cordoba/reforma-electoral-de-loredo-y-ferrero-acusan-a-llaryora-de-hacer-trampa-antes-de-la-sesion/",
    "fecha": "2026-12-21"
   },
   {
-   "titulo": "El MDF Córdoba pidió formalmente que Kicillof sea candidato a presidente en 2027",
-   "que_paso": "El sábado 19/12, en Casa Compañera de Villa Carlos Paz, el Movimiento Derecho al Futuro de Córdoba leyó una declaración a favor de la candidatura presidencial de Kicillof firmada por más de 350 dirigentes y militantes de 62 localidades, en un encuentro coordinado por Luis Alonso.",
-   "por_que_importa": "Es el primer pedido escrito y territorial del armado kicillofista en Córdoba y obliga a cada sector del peronismo cordobés a definirse frente a la interna nacional del PJ y a Provincias Unidas, mientras Llaryora evita mostrarse cerca del bonaerense.",
-   "fuente": "Alfil",
+   "titulo": "La Legislatura trata en segunda lectura el Presupuesto 2027 y el endeudamiento",
+   "que_paso": "En la sesión del 22/12 se trata en segunda lectura el Presupuesto provincial 2027, con foco en el endeudamiento, y el oficialismo afirma contar con los respaldos para sancionarlo.",
+   "por_que_importa": "En la última sesión ordinaria del año se definen los recursos de gestión y obra con los que Llaryora llega al año electoral.",
+   "fuente": "Cadena 3",
+   "url": "https://www.cadena3.com/noticia/ahora-pais/presupuesto-y-reforma-electoral-la-legislatura-de-cordoba-se-prepara-para-una-maratonica-sesion_623988",
+   "fecha": "2026-12-22"
+  },
+  {
+   "titulo": "El MDF Córdoba pidió formalmente que Kicillof sea candidato a presidente",
+   "que_paso": "El sábado 19/12 el MDF presentó en Casa Compañera de Villa Carlos Paz una declaración firmada por más de 350 dirigentes y militantes de 62 localidades de la provincia. Anunció que seguirá organizando la fiscalización de cara a una elección interna abierta.",
+   "por_que_importa": "Es la primera expresión orgánica de alcance provincial del armado de Kicillof en Córdoba y anticipa una interna del peronismo nacional en una provincia donde el PJ de Llaryora juega por fuera de esa estructura.",
+   "fuente": "Alfil; La Jornada Web",
    "url": "https://diarioalfil.com.ar/contenido/24525/mdf-cordoba-le-pidio-a-axel-kicillof-que-sea-candidato-a-presidente",
    "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "Encuesta en La Falda: LLA tiene 29% en lo nacional y 5,2% en lo municipal",
-   "que_paso": "Una encuesta de Maya Comunicación publicada el 19/12 por Letra P da a Milei 27,3% de gestión positiva y 41,9% negativa, y a Llaryora 34,6% positiva, 11,5% negativa y 36% regular; Daniel Varoli es el nombre que más suena en la UCR local. No figuran fecha de campo ni tamaño de muestra.",
-   "por_que_importa": "La Falda vota el 14 de marzo y abre el calendario, y la brecha entre el voto nacional y municipal libertario muestra que los candidatos locales de Milei no retienen sus votos, algo relevante para la candidatura de Bornoroni.",
-   "fuente": "Letra P",
-   "url": "https://www.letrap.com.ar/politica/encuesta-la-falda-milei-llaryora-y-el-vecinalismo-pican-punta-la-ciudad-que-vota-primero-cordoba-n5429057",
-   "fecha": "2026-12-19"
-  },
-  {
-   "titulo": "La encuesta de Zuban Córdoba difundida el 20/12 es de Buenos Aires, no de Córdoba",
-   "que_paso": "La medición de Zuban Córdoba difundida el 20/12 (1.300 casos, 7 al 10 de diciembre) es de la provincia de Buenos Aires: Kicillof tiene 50% de aprobación y Milei 40,8% de aprobación y 58,9% de desaprobación. En su medición nacional (2.000 casos, 1 al 5 de diciembre), Milei tiene 35,2% de imagen positiva y 63,8% negativa.",
-   "por_que_importa": "No informa sobre el electorado cordobés, pero ayuda a entender por qué el MDF local pide ahora la candidatura de Kicillof.",
-   "fuente": "La Arena",
-   "url": "http://www.laarena.com.ar/el-pais/kicillof-se-consolida-como-el-principal-desafiante-de-milei-para-el-2027-2026122016310",
-   "fecha": "2026-12-20"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-21",
+   "hay_novedades": true,
+   "titular": "La Legislatura vota mañana acortar de 90 a 60 días la convocatoria electoral y el MDF Córdoba pidió la candidatura de Kicillof",
+   "items": [
+    {
+     "titulo": "El PJ busca votar mañana la reforma que baja de 90 a 60 días el plazo de convocatoria",
+     "que_paso": "El 21/12 el bloque Hacemos Unidos por Córdoba buscó sacar despacho para votar el martes 22 (o el 29 de diciembre) una reforma que unifica cuatro proyectos y reduce de 90 a 60 días el plazo mínimo de convocatoria a elecciones provinciales. Según Diario Sumario, quedaron afuera los cambios en el reparto de bancas y en el Tribunal de Cuentas. Una nota del 18/12 informó que Juez anticipó que irá a la Justicia y que el oficialismo quiere votar también el Presupuesto 2027 (49189/L/26).",
+     "por_que_importa": "Da al gobernador más margen para fijar la fecha entre el 7 de marzo y el 10 de octubre de 2027 y, según Letra P, permitiría desdoblar convocatorias para evitar que otros municipios coincidan con la provincial, con una posible disputa judicial posterior.",
+     "fuente": "Comercio y Justicia",
+     "url": "https://comercioyjusticia.info/lo-ultimo/el-oficialismo-votara-en-la-legislatura-acortar-el-llamado-a-elecciones-fogoneado-por-llaryora/",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "El MDF Córdoba pidió formalmente que Kicillof sea candidato a presidente en 2027",
+     "que_paso": "El sábado 19/12, en Casa Compañera de Villa Carlos Paz, el Movimiento Derecho al Futuro de Córdoba leyó una declaración a favor de la candidatura presidencial de Kicillof firmada por más de 350 dirigentes y militantes de 62 localidades, en un encuentro coordinado por Luis Alonso.",
+     "por_que_importa": "Es el primer pedido escrito y territorial del armado kicillofista en Córdoba y obliga a cada sector del peronismo cordobés a definirse frente a la interna nacional del PJ y a Provincias Unidas, mientras Llaryora evita mostrarse cerca del bonaerense.",
+     "fuente": "Alfil",
+     "url": "https://diarioalfil.com.ar/contenido/24525/mdf-cordoba-le-pidio-a-axel-kicillof-que-sea-candidato-a-presidente",
+     "fecha": "2026-12-19"
+    },
+    {
+     "titulo": "Encuesta en La Falda: LLA tiene 29% en lo nacional y 5,2% en lo municipal",
+     "que_paso": "Una encuesta de Maya Comunicación publicada el 19/12 por Letra P da a Milei 27,3% de gestión positiva y 41,9% negativa, y a Llaryora 34,6% positiva, 11,5% negativa y 36% regular; Daniel Varoli es el nombre que más suena en la UCR local. No figuran fecha de campo ni tamaño de muestra.",
+     "por_que_importa": "La Falda vota el 14 de marzo y abre el calendario, y la brecha entre el voto nacional y municipal libertario muestra que los candidatos locales de Milei no retienen sus votos, algo relevante para la candidatura de Bornoroni.",
+     "fuente": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/encuesta-la-falda-milei-llaryora-y-el-vecinalismo-pican-punta-la-ciudad-que-vota-primero-cordoba-n5429057",
+     "fecha": "2026-12-19"
+    },
+    {
+     "titulo": "La encuesta de Zuban Córdoba difundida el 20/12 es de Buenos Aires, no de Córdoba",
+     "que_paso": "La medición de Zuban Córdoba difundida el 20/12 (1.300 casos, 7 al 10 de diciembre) es de la provincia de Buenos Aires: Kicillof tiene 50% de aprobación y Milei 40,8% de aprobación y 58,9% de desaprobación. En su medición nacional (2.000 casos, 1 al 5 de diciembre), Milei tiene 35,2% de imagen positiva y 63,8% negativa.",
+     "por_que_importa": "No informa sobre el electorado cordobés, pero ayuda a entender por qué el MDF local pide ahora la candidatura de Kicillof.",
+     "fuente": "La Arena",
+     "url": "http://www.laarena.com.ar/el-pais/kicillof-se-consolida-como-el-principal-desafiante-de-milei-para-el-2027-2026122016310",
+     "fecha": "2026-12-20"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-20",
    "hay_novedades": true,
