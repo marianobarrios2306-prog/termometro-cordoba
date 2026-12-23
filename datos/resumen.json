@@ -1,45 +1,76 @@
 {
- "fecha": "2026-12-22",
- "generado": "2026-12-22T14:30-03:00",
+ "fecha": "2026-12-23",
+ "generado": "2026-12-23T14:11-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "La Legislatura vota hoy la reforma electoral de Llaryora y el Presupuesto 2027; la oposición la rechaza en bloque",
+ "titular": "El PJ no logró quórum el martes: hoy a las 19 se vota el Presupuesto 2027 y la reforma electoral pasó al lunes",
  "motivo": "",
  "items": [
   {
-   "titulo": "Reforma electoral: el PJ llega con dictamen de mayoría y la vota hoy en la Legislatura",
-   "que_paso": "El 21/12 las comisiones de Legislación General y de Asuntos Municipales y Comunales emitieron despacho de mayoría a la reforma, que reduce de 90 a 60 días el plazo mínimo de convocatoria, acorta los plazos de alianzas y candidaturas, incorpora el voto joven y la inscripción automática de extranjeros con diez años o más de residencia continua. Se vota el 22/12 sin resultado aún: Puntal dice que Hacemos Unidos por Córdoba tiene los votos propios y Perfil anticipa un margen estrecho.",
-   "por_que_importa": "Fija las reglas de la elección provincial de 2027, deja menos tiempo a una oposición sin candidato definido para cerrar alianzas y listas, y suma jóvenes y extranjeros al padrón.",
-   "fuente": "El Resaltador; Cba24n; Perfil Córdoba",
-   "url": "https://elresaltador.com.ar/llaryora-consiguio-avanzar-con-la-reforma-electoral-en-cordoba/",
+   "titulo": "Sin quórum, se cayó la sesión y la reforma electoral pasó al lunes",
+   "que_paso": "El 22/12, tras más de siete horas de negociación, el oficialismo reunió 35 legisladores pero no los 36 del quórum (Torres Lima atribuyó la falta a la internación de una integrante), y la oposición no ocupó sus bancas, salvo Graciela Bisotto. Según Puntal, Sumario y Hoy Día, el Presupuesto va hoy a las 19 y la reforma electoral el lunes, aunque Cadena 3 informa que ambos temas van hoy.",
+   "por_que_importa": "La reforma reduce de 90 a 60 días el plazo para fijar la fecha electoral, clave si Llaryora convoca a elecciones en marzo, y la oposición, que actuó en bloque, deja al oficialismo dependiendo de un solo voto.",
+   "fuente": "Puntal",
+   "url": "https://www.puntal.com.ar/quorum/sin-quorum-la-legislatura-postergo-el-presupuesto-y-la-reforma-politica-n270413",
    "fecha": "2026-12-22"
   },
   {
-   "titulo": "La oposición, encabezada por De Loredo, rechazó en bloque la reforma electoral",
-   "que_paso": "El 21/12 Rodrigo de Loredo, con legisladores de su espacio y referentes del PRO, Encuentro Vecinal Córdoba y el Partido Libertario, cuestionó la reforma en una conferencia en la Legislatura. La jefa del bloque UCR, Alejandra Ferrero, dudó de que el oficialismo tenga el número sin aliados y dijo que los intendentes acompañan la alianza si De Loredo la encabeza y se pegan las elecciones.",
-   "por_que_importa": "Es la primera foto conjunta de la oposición no peronista desde el lanzamiento de Bornoroni por Karina Milei, sin mención del bloque de LLA, y expone las condiciones del radicalismo: liderazgo de De Loredo y elecciones no desdobladas.",
-   "fuente": "Hoy Día Córdoba; Cba24n",
-   "url": "https://hoydia.com.ar/politica/cordoba/reforma-electoral-de-loredo-y-ferrero-acusan-a-llaryora-de-hacer-trampa-antes-de-la-sesion/",
-   "fecha": "2026-12-21"
+   "titulo": "El Presupuesto 2027 vence el 24/12 y se vota hoy a las 19",
+   "que_paso": "El Presupuesto 2027 tuvo primera lectura el 9/12 y el plazo de 15 días vence el 24/12, por lo que el oficialismo buscará aprobarlo hoy, 23/12, con número propio; incluye una rebaja del 30% del Inmobiliario Urbano para el 97% de las propiedades urbanas.",
+   "por_que_importa": "El gobierno necesita el mismo quórum de 36 que le faltó ayer o Llaryora empezaría el año electoral sin presupuesto ni ley impositiva aprobados.",
+   "fuente": "Canal C",
+   "url": "https://canalc.com.ar/cayo-sesion-legislatura-cordoba-presupuesto-reforma/",
+   "fecha": "2026-12-23"
   },
   {
-   "titulo": "La Legislatura trata en segunda lectura el Presupuesto 2027 y el endeudamiento",
-   "que_paso": "En la sesión del 22/12 se trata en segunda lectura el Presupuesto provincial 2027, con foco en el endeudamiento, y el oficialismo afirma contar con los respaldos para sancionarlo.",
-   "por_que_importa": "En la última sesión ordinaria del año se definen los recursos de gestión y obra con los que Llaryora llega al año electoral.",
-   "fuente": "Cadena 3",
-   "url": "https://www.cadena3.com/noticia/ahora-pais/presupuesto-y-reforma-electoral-la-legislatura-de-cordoba-se-prepara-para-una-maratonica-sesion_623988",
-   "fecha": "2026-12-22"
-  },
-  {
-   "titulo": "El MDF Córdoba pidió formalmente que Kicillof sea candidato a presidente",
-   "que_paso": "El sábado 19/12 el MDF presentó en Casa Compañera de Villa Carlos Paz una declaración firmada por más de 350 dirigentes y militantes de 62 localidades de la provincia. Anunció que seguirá organizando la fiscalización de cara a una elección interna abierta.",
-   "por_que_importa": "Es la primera expresión orgánica de alcance provincial del armado de Kicillof en Córdoba y anticipa una interna del peronismo nacional en una provincia donde el PJ de Llaryora juega por fuera de esa estructura.",
-   "fuente": "Alfil; La Jornada Web",
+   "titulo": "El MDF Córdoba formalizó con firmas su apoyo a Kicillof como candidato presidencial",
+   "que_paso": "El sábado 19/12, en Casa Compañera de Villa Carlos Paz, más de 350 dirigentes y militantes de 62 localidades firmaron una declaración para impulsar la candidatura presidencial de Axel Kicillof, en un encuentro coordinado por Luis Alonso.",
+   "por_que_importa": "Es el primer apoyo con firmas y alcance territorial del armado de Kicillof en Córdoba y plantea la competencia con el kirchnerismo cordobés por el peronismo no cordobesista.",
+   "fuente": "Alfil",
    "url": "https://diarioalfil.com.ar/contenido/24525/mdf-cordoba-le-pidio-a-axel-kicillof-que-sea-candidato-a-presidente",
    "fecha": "2026-12-19"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-22",
+   "hay_novedades": true,
+   "titular": "La Legislatura vota hoy la reforma electoral de Llaryora y el Presupuesto 2027; la oposición la rechaza en bloque",
+   "items": [
+    {
+     "titulo": "Reforma electoral: el PJ llega con dictamen de mayoría y la vota hoy en la Legislatura",
+     "que_paso": "El 21/12 las comisiones de Legislación General y de Asuntos Municipales y Comunales emitieron despacho de mayoría a la reforma, que reduce de 90 a 60 días el plazo mínimo de convocatoria, acorta los plazos de alianzas y candidaturas, incorpora el voto joven y la inscripción automática de extranjeros con diez años o más de residencia continua. Se vota el 22/12 sin resultado aún: Puntal dice que Hacemos Unidos por Córdoba tiene los votos propios y Perfil anticipa un margen estrecho.",
+     "por_que_importa": "Fija las reglas de la elección provincial de 2027, deja menos tiempo a una oposición sin candidato definido para cerrar alianzas y listas, y suma jóvenes y extranjeros al padrón.",
+     "fuente": "El Resaltador; Cba24n; Perfil Córdoba",
+     "url": "https://elresaltador.com.ar/llaryora-consiguio-avanzar-con-la-reforma-electoral-en-cordoba/",
+     "fecha": "2026-12-22"
+    },
+    {
+     "titulo": "La oposición, encabezada por De Loredo, rechazó en bloque la reforma electoral",
+     "que_paso": "El 21/12 Rodrigo de Loredo, con legisladores de su espacio y referentes del PRO, Encuentro Vecinal Córdoba y el Partido Libertario, cuestionó la reforma en una conferencia en la Legislatura. La jefa del bloque UCR, Alejandra Ferrero, dudó de que el oficialismo tenga el número sin aliados y dijo que los intendentes acompañan la alianza si De Loredo la encabeza y se pegan las elecciones.",
+     "por_que_importa": "Es la primera foto conjunta de la oposición no peronista desde el lanzamiento de Bornoroni por Karina Milei, sin mención del bloque de LLA, y expone las condiciones del radicalismo: liderazgo de De Loredo y elecciones no desdobladas.",
+     "fuente": "Hoy Día Córdoba; Cba24n",
+     "url": "https://hoydia.com.ar/politica/cordoba/reforma-electoral-de-loredo-y-ferrero-acusan-a-llaryora-de-hacer-trampa-antes-de-la-sesion/",
+     "fecha": "2026-12-21"
+    },
+    {
+     "titulo": "La Legislatura trata en segunda lectura el Presupuesto 2027 y el endeudamiento",
+     "que_paso": "En la sesión del 22/12 se trata en segunda lectura el Presupuesto provincial 2027, con foco en el endeudamiento, y el oficialismo afirma contar con los respaldos para sancionarlo.",
+     "por_que_importa": "En la última sesión ordinaria del año se definen los recursos de gestión y obra con los que Llaryora llega al año electoral.",
+     "fuente": "Cadena 3",
+     "url": "https://www.cadena3.com/noticia/ahora-pais/presupuesto-y-reforma-electoral-la-legislatura-de-cordoba-se-prepara-para-una-maratonica-sesion_623988",
+     "fecha": "2026-12-22"
+    },
+    {
+     "titulo": "El MDF Córdoba pidió formalmente que Kicillof sea candidato a presidente",
+     "que_paso": "El sábado 19/12 el MDF presentó en Casa Compañera de Villa Carlos Paz una declaración firmada por más de 350 dirigentes y militantes de 62 localidades de la provincia. Anunció que seguirá organizando la fiscalización de cara a una elección interna abierta.",
+     "por_que_importa": "Es la primera expresión orgánica de alcance provincial del armado de Kicillof en Córdoba y anticipa una interna del peronismo nacional en una provincia donde el PJ de Llaryora juega por fuera de esa estructura.",
+     "fuente": "Alfil; La Jornada Web",
+     "url": "https://diarioalfil.com.ar/contenido/24525/mdf-cordoba-le-pidio-a-axel-kicillof-que-sea-candidato-a-presidente",
+     "fecha": "2026-12-19"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-21",
    "hay_novedades": true,
