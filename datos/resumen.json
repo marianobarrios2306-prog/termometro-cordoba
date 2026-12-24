@@ -1,37 +1,60 @@
 {
- "fecha": "2026-12-23",
- "generado": "2026-12-23T14:11-03:00",
+ "fecha": "2026-12-24",
+ "generado": "2026-12-24T14:11-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "El PJ no logró quórum el martes: hoy a las 19 se vota el Presupuesto 2027 y la reforma electoral pasó al lunes",
+ "titular": "Llaryora aprobó el Presupuesto 2027 y la reforma electoral con su bloque y dos aliados; la oposición se retiró del recinto",
  "motivo": "",
  "items": [
   {
-   "titulo": "Sin quórum, se cayó la sesión y la reforma electoral pasó al lunes",
-   "que_paso": "El 22/12, tras más de siete horas de negociación, el oficialismo reunió 35 legisladores pero no los 36 del quórum (Torres Lima atribuyó la falta a la internación de una integrante), y la oposición no ocupó sus bancas, salvo Graciela Bisotto. Según Puntal, Sumario y Hoy Día, el Presupuesto va hoy a las 19 y la reforma electoral el lunes, aunque Cadena 3 informa que ambos temas van hoy.",
-   "por_que_importa": "La reforma reduce de 90 a 60 días el plazo para fijar la fecha electoral, clave si Llaryora convoca a elecciones en marzo, y la oposición, que actuó en bloque, deja al oficialismo dependiendo de un solo voto.",
-   "fuente": "Puntal",
-   "url": "https://www.puntal.com.ar/quorum/sin-quorum-la-legislatura-postergo-el-presupuesto-y-la-reforma-politica-n270413",
-   "fecha": "2026-12-22"
+   "titulo": "Córdoba aprobó la reforma electoral: el plazo para convocar elecciones baja de 90 a 60 días",
+   "que_paso": "En la madrugada del 24/12/2026 la Legislatura aprobó con 35 votos a favor y 2 en contra (Agüero, FIT, y Bisotto) las leyes 11.209, 11.210 y 11.211. Las leyes reducen de 90 a 60 días el plazo de convocatoria y de 60 a 50 días el de presentación de alianzas, devuelven a municipios y comunas la facultad de fijar su propio calendario y cambian reglas de padrones, financiamiento y publicidad.",
+   "por_que_importa": "Llaryora gana un mes para fijar la fecha y una oposición sin candidato ni frente común tiene menos tiempo para cerrar alianzas, algo que esta denuncia como un traje a medida para la reelección.",
+   "fuente": "La Nación",
+   "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
+   "fecha": "2026-12-24"
   },
   {
-   "titulo": "El Presupuesto 2027 vence el 24/12 y se vota hoy a las 19",
-   "que_paso": "El Presupuesto 2027 tuvo primera lectura el 9/12 y el plazo de 15 días vence el 24/12, por lo que el oficialismo buscará aprobarlo hoy, 23/12, con número propio; incluye una rebaja del 30% del Inmobiliario Urbano para el 97% de las propiedades urbanas.",
-   "por_que_importa": "El gobierno necesita el mismo quórum de 36 que le faltó ayer o Llaryora empezaría el año electoral sin presupuesto ni ley impositiva aprobados.",
-   "fuente": "Canal C",
-   "url": "https://canalc.com.ar/cayo-sesion-legislatura-cordoba-presupuesto-reforma/",
+   "titulo": "Presupuesto 2027 aprobado tras una sesión caída por falta de quórum",
+   "que_paso": "El 22/12/2026 la sesión no se abrió por falta de quórum: el PJ tenía 35 legisladores, necesitaba 36, y la oposición, salvo Bisotto, no ocupó sus bancas. El 23/12 el oficialismo aprobó en segunda lectura el Presupuesto 2027, la Ley Impositiva y los cambios al Código Tributario; además negó las licencias de los radicales Bría y Szpanin, y la oposición abandonó el recinto.",
+   "por_que_importa": "El gobierno obtiene su herramienta fiscal para el año electoral, pero queda expuesta su dependencia de aliados y la relación entre el PJ y la UCR queda rota.",
+   "fuente": "Perfil Córdoba",
+   "url": "https://www.perfil.com/cordoba/reforma-electoral-llaryora-impuso-una-mayoria-ajustada-y-profundizo-la-guerra-con-la-oposicion-aMFlo5Y1M4eM",
    "fecha": "2026-12-23"
-  },
-  {
-   "titulo": "El MDF Córdoba formalizó con firmas su apoyo a Kicillof como candidato presidencial",
-   "que_paso": "El sábado 19/12, en Casa Compañera de Villa Carlos Paz, más de 350 dirigentes y militantes de 62 localidades firmaron una declaración para impulsar la candidatura presidencial de Axel Kicillof, en un encuentro coordinado por Luis Alonso.",
-   "por_que_importa": "Es el primer apoyo con firmas y alcance territorial del armado de Kicillof en Córdoba y plantea la competencia con el kirchnerismo cordobés por el peronismo no cordobesista.",
-   "fuente": "Alfil",
-   "url": "https://diarioalfil.com.ar/contenido/24525/mdf-cordoba-le-pidio-a-axel-kicillof-que-sea-candidato-a-presidente",
-   "fecha": "2026-12-19"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-23",
+   "hay_novedades": true,
+   "titular": "El PJ no logró quórum el martes: hoy a las 19 se vota el Presupuesto 2027 y la reforma electoral pasó al lunes",
+   "items": [
+    {
+     "titulo": "Sin quórum, se cayó la sesión y la reforma electoral pasó al lunes",
+     "que_paso": "El 22/12, tras más de siete horas de negociación, el oficialismo reunió 35 legisladores pero no los 36 del quórum (Torres Lima atribuyó la falta a la internación de una integrante), y la oposición no ocupó sus bancas, salvo Graciela Bisotto. Según Puntal, Sumario y Hoy Día, el Presupuesto va hoy a las 19 y la reforma electoral el lunes, aunque Cadena 3 informa que ambos temas van hoy.",
+     "por_que_importa": "La reforma reduce de 90 a 60 días el plazo para fijar la fecha electoral, clave si Llaryora convoca a elecciones en marzo, y la oposición, que actuó en bloque, deja al oficialismo dependiendo de un solo voto.",
+     "fuente": "Puntal",
+     "url": "https://www.puntal.com.ar/quorum/sin-quorum-la-legislatura-postergo-el-presupuesto-y-la-reforma-politica-n270413",
+     "fecha": "2026-12-22"
+    },
+    {
+     "titulo": "El Presupuesto 2027 vence el 24/12 y se vota hoy a las 19",
+     "que_paso": "El Presupuesto 2027 tuvo primera lectura el 9/12 y el plazo de 15 días vence el 24/12, por lo que el oficialismo buscará aprobarlo hoy, 23/12, con número propio; incluye una rebaja del 30% del Inmobiliario Urbano para el 97% de las propiedades urbanas.",
+     "por_que_importa": "El gobierno necesita el mismo quórum de 36 que le faltó ayer o Llaryora empezaría el año electoral sin presupuesto ni ley impositiva aprobados.",
+     "fuente": "Canal C",
+     "url": "https://canalc.com.ar/cayo-sesion-legislatura-cordoba-presupuesto-reforma/",
+     "fecha": "2026-12-23"
+    },
+    {
+     "titulo": "El MDF Córdoba formalizó con firmas su apoyo a Kicillof como candidato presidencial",
+     "que_paso": "El sábado 19/12, en Casa Compañera de Villa Carlos Paz, más de 350 dirigentes y militantes de 62 localidades firmaron una declaración para impulsar la candidatura presidencial de Axel Kicillof, en un encuentro coordinado por Luis Alonso.",
+     "por_que_importa": "Es el primer apoyo con firmas y alcance territorial del armado de Kicillof en Córdoba y plantea la competencia con el kirchnerismo cordobés por el peronismo no cordobesista.",
+     "fuente": "Alfil",
+     "url": "https://diarioalfil.com.ar/contenido/24525/mdf-cordoba-le-pidio-a-axel-kicillof-que-sea-candidato-a-presidente",
+     "fecha": "2026-12-19"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-22",
    "hay_novedades": true,
