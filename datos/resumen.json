@@ -1,29 +1,68 @@
 {
- "fecha": "2026-12-24",
- "generado": "2026-12-24T14:11-03:00",
+ "fecha": "2026-12-25",
+ "generado": "2026-12-25T14:13-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "Llaryora aprobó el Presupuesto 2027 y la reforma electoral con su bloque y dos aliados; la oposición se retiró del recinto",
+ "titular": "La Legislatura aprobó la reforma electoral de Llaryora y el Presupuesto 2027 sin la oposición en el recinto; aún no hay fecha electoral",
  "motivo": "",
  "items": [
   {
-   "titulo": "Córdoba aprobó la reforma electoral: el plazo para convocar elecciones baja de 90 a 60 días",
-   "que_paso": "En la madrugada del 24/12/2026 la Legislatura aprobó con 35 votos a favor y 2 en contra (Agüero, FIT, y Bisotto) las leyes 11.209, 11.210 y 11.211. Las leyes reducen de 90 a 60 días el plazo de convocatoria y de 60 a 50 días el de presentación de alianzas, devuelven a municipios y comunas la facultad de fijar su propio calendario y cambian reglas de padrones, financiamiento y publicidad.",
-   "por_que_importa": "Llaryora gana un mes para fijar la fecha y una oposición sin candidato ni frente común tiene menos tiempo para cerrar alianzas, algo que esta denuncia como un traje a medida para la reelección.",
-   "fuente": "La Nación",
-   "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
-   "fecha": "2026-12-24"
+   "titulo": "Se aprobó la reforma electoral: el plazo para convocar a elecciones baja de 90 a 60 días",
+   "que_paso": "La noche del 23/12/2026 la Legislatura sancionó el paquete electoral en tres leyes: el gobernador podrá convocar con 60 días de anticipación en lugar de 90, las alianzas se presentan hasta 50 días antes (antes 60) y las candidaturas hasta 45 (cinco menos), municipios y comunas vuelven a fijar la fecha de sus elecciones, los extranjeros pueden votar en forma voluntaria y cambian los requisitos para presidir juntas electorales comunales. La reforma de plazos salió 35 a 2 (en contra Graciela Bisotto, radical que se fue del bloque, y Noelia Agüero, FIT), el voto de extranjeros con 37 votos y lo de comunas con 36; Bisotto ayudó a formar quórum, Karina Bruno votó todo a favor y las leyes rigen desde su publicación en el Boletín Oficial.",
+   "por_que_importa": "Llaryora puede definir la fecha más tarde y con menos aviso mientras la oposición aún no eligió candidatos ni resolvió un frente común, y el oficialismo necesitó el voto de una radical disidente, lo que muestra una mayoría justa.",
+   "fuente": "Letra P",
+   "url": "https://www.letrap.com.ar/politica/se-aprobo-la-reforma-electoral-cordoba-que-dice-la-nueva-ley-que-impulso-martin-llaryora-n5429262",
+   "fecha": "2026-12-23"
   },
   {
-   "titulo": "Presupuesto 2027 aprobado tras una sesión caída por falta de quórum",
-   "que_paso": "El 22/12/2026 la sesión no se abrió por falta de quórum: el PJ tenía 35 legisladores, necesitaba 36, y la oposición, salvo Bisotto, no ocupó sus bancas. El 23/12 el oficialismo aprobó en segunda lectura el Presupuesto 2027, la Ley Impositiva y los cambios al Código Tributario; además negó las licencias de los radicales Bría y Szpanin, y la oposición abandonó el recinto.",
-   "por_que_importa": "El gobierno obtiene su herramienta fiscal para el año electoral, pero queda expuesta su dependencia de aliados y la relación entre el PJ y la UCR queda rota.",
-   "fuente": "Perfil Córdoba",
-   "url": "https://www.perfil.com/cordoba/reforma-electoral-llaryora-impuso-una-mayoria-ajustada-y-profundizo-la-guerra-con-la-oposicion-aMFlo5Y1M4eM",
+   "titulo": "Presupuesto 2027 aprobado con casi toda la oposición fuera del recinto",
+   "que_paso": "Tras caerse por falta de quórum la sesión del 22/12, el 23/12/2026 la Legislatura aprobó en segunda lectura, poco después de las 23 y con la vicegobernadora Prunotto presidiendo, el Presupuesto 2027, la Ley Impositiva y cambios al Código Tributario. Casi toda la oposición se retiró luego de que el oficialismo rechazara las licencias de dos legisladores radicales.",
+   "por_que_importa": "Llaryora llega al año electoral con presupuesto y reglas aprobados, pero a costa de cortar puentes con la UCR en la Legislatura.",
+   "fuente": "El Doce",
+   "url": "https://eldoce.tv/politica/2026/12/23/en-una-sesion-caliente-la-legislatura-aprobo-el-presupuesto-2027-y-avanza-con-la-reforma-electoral/",
+   "fecha": "2026-12-23"
+  },
+  {
+   "titulo": "Bornoroni rechazó la reforma electoral y la llamó \"la última picardía electoral\"",
+   "que_paso": "El 24 y el 25/12/2026 Bornoroni salió a rechazar la reforma electoral aprobada y pidió \"una fecha de elección ya fijada y plazos razonables\".",
+   "por_que_importa": "La fecha electoral pasa a ser tema de campaña de Bornoroni frente a un oficialismo que gana margen para definirla.",
+   "fuente": "Cba24n",
+   "url": "https://www.cba24n.com.ar/cordoba/bornoroni-hablo-de--feudo-patrimonialista--y-cuestiono-la-reforma-electoral-en-cordoba_a6b2e8cccdfedaf15ab1f4da8",
+   "fecha": "2026-12-25"
+  },
+  {
+   "titulo": "Massa le propone a Llaryora unir al peronismo cordobés contra Milei, según LPO",
+   "que_paso": "Según La Política Online del 23/12/2026, Massa le planteó a Llaryora unir a todo el peronismo de Córdoba contra LLA (lo que implica un acuerdo con Natalia de la Sota), alejarse del Gobierno nacional y armar él las listas nacionales para octubre, con Tania Kyshakevych siguiendo la negociación en el territorio. La información proviene de fuentes del medio, sin confirmación pública de ninguna de las partes.",
+   "por_que_importa": "Un acuerdo con De la Sota cambiaría la oferta peronista para 2027 en la provincia y en la elección nacional, mientras Kicillof suma apoyos en Córdoba.",
+   "fuente": "La Política Online",
+   "url": "https://www.lapoliticaonline.com/cordoba/massa-le-aconseja-a-llaryora-que-una-a-todo-el-peronismo-contra-milei/",
    "fecha": "2026-12-23"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-24",
+   "hay_novedades": true,
+   "titular": "Llaryora aprobó el Presupuesto 2027 y la reforma electoral con su bloque y dos aliados; la oposición se retiró del recinto",
+   "items": [
+    {
+     "titulo": "Córdoba aprobó la reforma electoral: el plazo para convocar elecciones baja de 90 a 60 días",
+     "que_paso": "En la madrugada del 24/12/2026 la Legislatura aprobó con 35 votos a favor y 2 en contra (Agüero, FIT, y Bisotto) las leyes 11.209, 11.210 y 11.211. Las leyes reducen de 90 a 60 días el plazo de convocatoria y de 60 a 50 días el de presentación de alianzas, devuelven a municipios y comunas la facultad de fijar su propio calendario y cambian reglas de padrones, financiamiento y publicidad.",
+     "por_que_importa": "Llaryora gana un mes para fijar la fecha y una oposición sin candidato ni frente común tiene menos tiempo para cerrar alianzas, algo que esta denuncia como un traje a medida para la reelección.",
+     "fuente": "La Nación",
+     "url": "https://www.lanacion.com.ar/politica/cordoba-el-gobernador-llaryora-logro-una-reforma-electoral-y-tendra-mas-margen-para-definir-cuando-nid24122026/",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Presupuesto 2027 aprobado tras una sesión caída por falta de quórum",
+     "que_paso": "El 22/12/2026 la sesión no se abrió por falta de quórum: el PJ tenía 35 legisladores, necesitaba 36, y la oposición, salvo Bisotto, no ocupó sus bancas. El 23/12 el oficialismo aprobó en segunda lectura el Presupuesto 2027, la Ley Impositiva y los cambios al Código Tributario; además negó las licencias de los radicales Bría y Szpanin, y la oposición abandonó el recinto.",
+     "por_que_importa": "El gobierno obtiene su herramienta fiscal para el año electoral, pero queda expuesta su dependencia de aliados y la relación entre el PJ y la UCR queda rota.",
+     "fuente": "Perfil Córdoba",
+     "url": "https://www.perfil.com/cordoba/reforma-electoral-llaryora-impuso-una-mayoria-ajustada-y-profundizo-la-guerra-con-la-oposicion-aMFlo5Y1M4eM",
+     "fecha": "2026-12-23"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-23",
    "hay_novedades": true,
