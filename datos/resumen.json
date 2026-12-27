@@ -1,29 +1,52 @@
 {
- "fecha": "2026-12-26",
- "generado": "2026-12-26T13:15-03:00",
+ "fecha": "2026-12-27",
+ "generado": "2026-12-27T13:55-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "Llaryora se queda con la llave del calendario 2027: la reforma electoral, aprobada solo por el PJ, reabre la opción de votar en marzo",
+ "titular": "Tras la reforma electoral, Llaryora decide solo cuándo se vota y vuelve a sonar marzo; LLA endurece su rechazo y pide fecha fija",
  "motivo": "",
  "items": [
   {
-   "titulo": "La Legislatura aprobó la reforma electoral y el Presupuesto 2027 solo con votos del PJ",
-   "que_paso": "Tras la caída de la sesión del 22 por falta de quórum, el miércoles 23 de diciembre de 2026 Hacemos Unidos por Córdoba aprobó con números propios el Presupuesto 2027 y tres leyes electorales; la reforma principal salió 35 a 2 (en contra Noelia Agüero y Graciela Bisotto), mientras el resto de la oposición se retiró, salvo Karina Bruno, que votó a favor. La reforma baja de 90 a 60 días el plazo mínimo para convocar a elecciones y de 60 a 50 días el pedido de reconocimiento de alianzas, y también se aprobaron el voto de migrantes y cambios al régimen de comunas.",
-   "por_que_importa": "La fecha sigue en manos de Llaryora, la oposición tendrá menos tiempo para cerrar alianzas y listas, la relación con la UCR quedó rota y, según un cálculo del analista, el gobernador podría convocar hasta el 6 de enero para votar el 7 de marzo, algo imposible con los 90 días anteriores.",
-   "fuente": "Cba24n",
-   "url": "https://www.cba24n.com.ar/cordoba/la-legislatura-de-cordoba-aprobo-el-presupuesto-2027-y-la-reforma-electoral--cruces-y-retiro-de-la-oposicion_a6b2c2b5f5cdb473d16eb7e40",
-   "fecha": "2026-12-23"
+   "titulo": "Llaryora conserva la decisión sobre la fecha electoral y vuelve a circular marzo",
+   "que_paso": "El 26/12 Perfil Córdoba informó que ganó fuerza la posibilidad de adelantar las elecciones provinciales a marzo, tras una reforma aprobada solo con votos del PJ cerca de la medianoche del 24/12 que no fija fecha y deja la convocatoria en manos del gobernador. El plazo mínimo para convocar baja de 90 a 60 días, las alianzas se presentan 50 días antes y las candidaturas hasta 45 días antes.",
+   "por_que_importa": "Con el piso de 60 días, una elección el 7/03/2027 obligaría a convocar alrededor del 6 de enero (cálculo del analista, no de la nota), lo que acorta el plazo de una oposición dividida entre Bornoroni, De Loredo y Juez para cerrar alianzas y listas.",
+   "fuente": "Perfil Córdoba",
+   "url": "https://www.perfil.com/cordoba/reforma-electoral-llaryora-conserva-la-llave-del-calendario-2027-awUsW4C5hrrr",
+   "fecha": "2026-12-26"
   },
   {
-   "titulo": "Bornoroni rechazó la reforma electoral y pidió una fecha de elección fija",
-   "que_paso": "El 25 de diciembre de 2026, Gabriel Bornoroni, candidato a gobernador de La Libertad Avanza, calificó la reforma como \"la última picardía electoral\" y dijo que Córdoba \"no merece funcionar como un feudo patrimonialista\". Pidió una fecha ya fijada y plazos razonables, y advirtió que \"jugar a la sorpresa electoral\" pone en riesgo la integridad electoral.",
-   "por_que_importa": "Es la primera reacción del candidato libertario tras la sanción e instala la fecha fija como tema común de la oposición mientras la unidad con De Loredo y Juez sigue sin cerrarse.",
+   "titulo": "Bornoroni y LLA Córdoba rechazan la reforma electoral y piden una fecha fija",
+   "que_paso": "El 25/12 Gabriel Bornoroni, candidato de LLA a gobernador, rechazó la ley y pidió \"reglas electorales claras, una fecha de elección ya fijada y plazos razonables\", y LLA Córdoba difundió un repudio formal. El 27/12 Puntal informó que LLA mantiene firme su candidatura, en línea con Karina Milei.",
+   "por_que_importa": "El principal candidato opositor convierte la fecha en eje de campaña mientras LLA confirma que no se baja a favor de un frente con la UCR.",
    "fuente": "Cba24n",
    "url": "https://www.cba24n.com.ar/cordoba/bornoroni-hablo-de--feudo-patrimonialista--y-cuestiono-la-reforma-electoral-en-cordoba_a6b2e8cccdfedaf15ab1f4da8",
    "fecha": "2026-12-25"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-26",
+   "hay_novedades": true,
+   "titular": "Llaryora se queda con la llave del calendario 2027: la reforma electoral, aprobada solo por el PJ, reabre la opción de votar en marzo",
+   "items": [
+    {
+     "titulo": "La Legislatura aprobó la reforma electoral y el Presupuesto 2027 solo con votos del PJ",
+     "que_paso": "Tras la caída de la sesión del 22 por falta de quórum, el miércoles 23 de diciembre de 2026 Hacemos Unidos por Córdoba aprobó con números propios el Presupuesto 2027 y tres leyes electorales; la reforma principal salió 35 a 2 (en contra Noelia Agüero y Graciela Bisotto), mientras el resto de la oposición se retiró, salvo Karina Bruno, que votó a favor. La reforma baja de 90 a 60 días el plazo mínimo para convocar a elecciones y de 60 a 50 días el pedido de reconocimiento de alianzas, y también se aprobaron el voto de migrantes y cambios al régimen de comunas.",
+     "por_que_importa": "La fecha sigue en manos de Llaryora, la oposición tendrá menos tiempo para cerrar alianzas y listas, la relación con la UCR quedó rota y, según un cálculo del analista, el gobernador podría convocar hasta el 6 de enero para votar el 7 de marzo, algo imposible con los 90 días anteriores.",
+     "fuente": "Cba24n",
+     "url": "https://www.cba24n.com.ar/cordoba/la-legislatura-de-cordoba-aprobo-el-presupuesto-2027-y-la-reforma-electoral--cruces-y-retiro-de-la-oposicion_a6b2c2b5f5cdb473d16eb7e40",
+     "fecha": "2026-12-23"
+    },
+    {
+     "titulo": "Bornoroni rechazó la reforma electoral y pidió una fecha de elección fija",
+     "que_paso": "El 25 de diciembre de 2026, Gabriel Bornoroni, candidato a gobernador de La Libertad Avanza, calificó la reforma como \"la última picardía electoral\" y dijo que Córdoba \"no merece funcionar como un feudo patrimonialista\". Pidió una fecha ya fijada y plazos razonables, y advirtió que \"jugar a la sorpresa electoral\" pone en riesgo la integridad electoral.",
+     "por_que_importa": "Es la primera reacción del candidato libertario tras la sanción e instala la fecha fija como tema común de la oposición mientras la unidad con De Loredo y Juez sigue sin cerrarse.",
+     "fuente": "Cba24n",
+     "url": "https://www.cba24n.com.ar/cordoba/bornoroni-hablo-de--feudo-patrimonialista--y-cuestiono-la-reforma-electoral-en-cordoba_a6b2e8cccdfedaf15ab1f4da8",
+     "fecha": "2026-12-25"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-25",
    "hay_novedades": true,
