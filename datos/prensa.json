@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "items": [
+  {
+   "titulo": "Milei frente a Kicillof: qué dice la última encuesta de Zuban Córdoba en la provincia de Buenos Aires",
+   "fuente": "HOY ROJAS",
+   "fecha": "2026-12-28",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SbVc0RTlJeTVWWFMxSjM2a1ZoUVpFc3NPQmJJSHRxUEgzQjVvRzdfc0tCVTBGODJfNU9Sc1g2U2d1ZUFGMDRGRmJnem9zOG9yRXg1ZF9Xd3lMbUhGRkNtVEpjMDBaaTg?oc=5",
+   "busqueda": "Kicillof Córdoba"
+  },
   {
    "titulo": "Bornoroni rechazó la reforma electoral de Córdoba y reclamó una fecha fija para 2027",
    "fuente": "eccos multimedios",
@@ -17,7 +24,7 @@
   },
   {
    "titulo": "Una nueva encuesta en Provincia midió 5 escenarios para gobernador y 5 para presidente: resultados sorpresivos",
-   "fuente": "Clarín",
+   "fuente": "Clarin.com",
    "fecha": "2026-12-25",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTWVHbDM5YTVPMUg5WG1XZnNrZzdNYWd3d01fRFlteEp3NFVPNGV1SUNEeUdQejNScUt5ZFd6aVZ6S01uRy10bDFEWTRSZ3ljYkFteVpwNzUwMmRVcFBvRVNyMUtVbmJFcnFkVGpoTHJSOHU3TjlhaGh2aGlzZ1lHbkNzaDZ6RndTUU5ETUZYcjNnTzlLWFlqQ1VNb2ZKOEExbk4tOThGcEhCZFZuX3RkMURWa2FnZG1CVUEzc3g2YU1rVjNRTExoNDNIcUpXN1BPajRCelp2VQ?oc=5",
    "busqueda": "encuesta Córdoba gobernador 2027"
@@ -37,17 +44,17 @@
    "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
   },
   {
-   "titulo": "Se aprobó la reforma electoral en Córdoba: qué dice la nueva ley que impulsó Martín Llaryora",
-   "fuente": "Letra P",
-   "fecha": "2026-12-24",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ1doUWs0X0txTWZfWlQtY1VnWm11ejF4eUdKV2FjWjUyckstLXh1MW50UkVDMlNBMVhqNTlJWWI2cERYS3RxR0Y0VWp3c2Q3UGd4aDFKV29zMnNweDNpUW8zOFR1eWhkVUxqc2dwdTYtOFV6THlxbklqSTRIRFlLVnlTYXRyNnlNZ1c4QTBuN2RpZXRaV3F2Vl9WdFotT3ZKdDc5UDJZUkFOdVJ0a3FMZTRMT0F3NXJiMjVMbEFpZm9ZRnNpUUJwaVJjZ2rSAdIBQVVfeXFMT3Q5TEN0QmVueGtXUDVUZml1YXRMVjdPQkFoUkx3ZzctZW5uaEcwN1MtbVNFcFdJcDlFM0tNODloN2QzX1pncUtOZmd2SGpJMzl5alRlQ3IycDZqMVJhYVFBT2h3Mmo1eWctRzFYaXdFZFN6a2I1elJkcG1pR0hFZlJSLTBkaWhnSE05Q21STDhNX3NnTHAxOEEtVXRFeUZqc2FJVVpFQTRFR3Z5YlFSRVltblE3bjJxS1ItV1VhaExfakxPMWstS2xYOXFJZEZsaktn?oc=5",
-   "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
-  },
-  {
    "titulo": "Reforma electoral. En detalle: qué cambiará en las elecciones 2027 en Córdoba",
    "fuente": "La Voz del Interior",
    "fecha": "2026-12-24",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS05FODdQUTI0bk80MDRpLVRELXJRSzVhWjUtUEJ2T0JjSWtqemN6cGZ6MFUxRHU1Skd1a0VDSzVWSG83MVMxVUZxU2ZSVUVwQnJYWGk4VTJvTFNHLW9zTTVhbDZmS004OE1PVkRRbDA4YmV3Rmg2WEZyZmpoelA0WWtfLWdTWWw3WjZKallvUmVoSmpYV2pr?oc=5",
+   "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
+  },
+  {
+   "titulo": "Se aprobó la reforma electoral en Córdoba: qué dice la nueva ley que impulsó Martín Llaryora",
+   "fuente": "Letra P",
+   "fecha": "2026-12-24",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ1doUWs0X0txTWZfWlQtY1VnWm11ejF4eUdKV2FjWjUyckstLXh1MW50UkVDMlNBMVhqNTlJWWI2cERYS3RxR0Y0VWp3c2Q3UGd4aDFKV29zMnNweDNpUW8zOFR1eWhkVUxqc2dwdTYtOFV6THlxbklqSTRIRFlLVnlTYXRyNnlNZ1c4QTBuN2RpZXRaV3F2Vl9WdFotT3ZKdDc5UDJZUkFOdVJ0a3FMZTRMT0F3NXJiMjVMbEFpZm9ZRnNpUUJwaVJjZ2rSAdIBQVVfeXFMT3Q5TEN0QmVueGtXUDVUZml1YXRMVjdPQkFoUkx3ZzctZW5uaEcwN1MtbVNFcFdJcDlFM0tNODloN2QzX1pncUtOZmd2SGpJMzl5alRlQ3IycDZqMVJhYVFBT2h3Mmo1eWctRzFYaXdFZFN6a2I1elJkcG1pR0hFZlJSLTBkaWhnSE05Q21STDhNX3NnTHAxOEEtVXRFeUZqc2FJVVpFQTRFR3Z5YlFSRVltblE3bjJxS1ItV1VhaExfakxPMWstS2xYOXFJZEZsaktn?oc=5",
    "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
   },
   {
@@ -65,6 +72,13 @@
    "busqueda": "Kicillof Córdoba"
   },
   {
+   "titulo": "Encuesta de Grupo Feedback: el desgaste del cordobesismo, en el centro de la escena",
+   "fuente": "Perfil",
+   "fecha": "2026-12-22",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSE5uQmRqMklQZkhiNWoxRGJoWENmVFFTSEpKRmNRQU9DMWVnSlkxUGZJOE9TQ2V5XzlRVU8wM0xNV252d1V1ODlmUVVRMWxQemJRR2MwVkZQN195LXFVdy1sU3hSNk51TEtlcGVYUFpXb0UyN00wOG1vRTRXTFdEWG83WU9yMGtZcWI3Nk9rbkZsM0NFeW1XRlY3WFdWdnZQTmk0TzVxTDRxZmlDNTNZal92T0RvU0dTU25OSzI1cUFqSHc?oc=5",
+   "busqueda": "Llaryora encuesta"
+  },
+  {
    "titulo": "Rumbo a 2027. Quiénes son los candidatos que ya lanzó La Libertad Avanza en Córdoba",
    "fuente": "La Voz del Interior",
    "fecha": "2026-12-22",
@@ -77,6 +91,13 @@
    "fecha": "2026-12-22",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVU0tTTBKWjB0VmV4TkM2NHRLcG9RNzVVMDhadFBpN3BYdmZmTTd3bHl0MnJlaERwMHRzd3p2amVIVkxSbU9uNVlHWHNGaDNJZmJSWXNYMTdqeV9FVmwxTFNmUjRUSU9VcHFTMWotQ0pwQmxqRTlhVkRILU5rQ3VrQlRXRlNybHBiMDd2OFRwblAteDVjaTFMaVBoQlpmNVNGZmVfeFRTOC1aSEY0UmZ5THdmbGNabU10ZDlJRlY2ajBnWTVxTXBXNS1DRlZjdXJiUWc1c0pILWNaUFJXenRJZ3dodlVDaGtURU9iNjV1X2JUVGd0Ql9idjhVVnRjYXc2TFE?oc=5",
    "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
+  },
+  {
+   "titulo": "Encuesta bonaerense: el peronismo lidera en intención de voto y Kicillof supera a Milei",
+   "fuente": "ImpulsoBaires",
+   "fecha": "2026-12-21",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdkVDNE1MLVJrZVdZUWVHVC0yalNINmdRS0JrVDFERHRMdnhEU19kem9kSDM0S2YtdFlRb2xaREZ1S3Q3TmhORWh2bHJwdVROb0l0aF8tREoyYkFLdlBLazI3Y3NJZXVRUjVBbEZUb0pTV0lxU0RwcEVLTDdTVG1tWTRHRm5iUERFQ2RGODJZOG5KMGZBZVNreWFUV0U2Ym9uWHJkN1hweUtOcmdiWmVCYmY1TGE0WEh1d1VLTVlKYnpEb1hhakZOeWY1WnE?oc=5",
+   "busqueda": "encuesta Córdoba gobernador 2027"
   },
   {
    "titulo": "Milei frente a Kicillof: qué dice la última encuesta del año en el principal distrito electoral del país",
@@ -93,11 +114,11 @@
    "busqueda": "encuesta Córdoba gobernador 2027"
   },
   {
-   "titulo": "Ya no es profeta en su tierra: el presidemente se desploma como un piano en una provincia clave, según encuestas",
-   "fuente": "Agencia NOVA",
+   "titulo": "Encuesta de Zuban Córdoba: Kicillof cierra un 2026 con aprobación del 50% y el peronisno hoy lidera en la Provincia",
+   "fuente": "El Suburbano Digital",
    "fecha": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HWTZkNWtqek9YRDFJcnJkSk56T0lRd2Y5d0VWaFhUZzRlYmliaUhuX1ZNZU9yalU4R1RpRTdEcWtNWDdUSG9FRjEtemJZNkstYVNYVnlsNmF6cU1nRk5yb2dHejkzUlpHVDRBLWJRZHlfTkRLLTZBbndHSGJMQQ?oc=5",
-   "busqueda": "encuesta Córdoba gobernador 2027"
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmZMaE92SEFOOXRwQ2pmbktUSFVQMmNkU3FuREItQm9QQkVQQl93TnNWbHBHaG12UF9EWmdaQUtmTi1RM0RBdmpCQWIzc2NDWmpPNF9xaF9UTWhyWFBOb2tnMlVuYnR6WDk5UmZoR09FQkszMzNjTGdobGVENnpjbXZOcDAwSUZGMFBsSDdNd1Z3aTJKTVE2V2FIMjV5Y1ZoRE1YUlVGbklHMjl3c0oxdGlOZUpnWk9aazF3VHhUbS1aWFdFNzJSbDdraGVaVmxIdTdwQ3BnSHBPUVZadzV1YU5B?oc=5",
+   "busqueda": "Kicillof Córdoba"
   },
   {
    "titulo": "El MDF Córdoba pidió a Kicillof que sea candidato a presidente, con el respaldo de dirigentes de Villa Carlos Paz",
@@ -107,24 +128,10 @@
    "busqueda": "Kicillof Córdoba"
   },
   {
-   "titulo": "Encuesta de Zuban Córdoba: Kicillof cierra un 2026 con aprobación del 50% y el peronisno hoy lidera en la Provincia",
-   "fuente": "El Suburbano Digital",
-   "fecha": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMmZMaE92SEFOOXRwQ2pmbktUSFVQMmNkU3FuREItQm9QQkVQQl93TnNWbHBHaG12UF9EWmdaQUtmTi1RM0RBdmpCQWIzc2NDWmpPNF9xaF9UTWhyWFBOb2tnMlVuYnR6WDk5UmZoR09FQkszMzNjTGdobGVENnpjbXZOcDAwSUZGMFBsSDdNd1Z3aTJKTVE2V2FIMjV5Y1ZoRE1YUlVGbklHMjl3c0oxdGlOZUpnWk9aazF3VHhUbS1aWFdFNzJSbDdraGVaVmxIdTdwQ3BnSHBPUVZadzV1YU5B?oc=5",
-   "busqueda": "Kicillof Córdoba"
-  },
-  {
    "titulo": "MDF Córdoba le pidió a Axel Kicillof que sea candidato a presidente",
    "fuente": "Alfil",
    "fecha": "2026-12-21",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHAtcDgzcGhIYk5PMnpJUm5KeERaMDYwRm13QUFuR3hVZ1BSamdrdG0xU0lqV1ZUTzdrV1pwdE41NEplb1BpYmp3ZUp6RG9nNkRlLVdNNXU0R3N1UUNaVy1YWGljM0o1UjNOQ2NhY0hPN2ZfamVHeV9abXZHaWQ2UFJVdWk5V2ZmMnE0RGl6YXR3WVMwY0dqczh6YklEdE9hZzI2Vllod1R6enc4ZUow0gGnAUFVX3lxTE1aRGhlTHpwb1hVLVRlWTdKTlZXUXpmWk16dllPVWVRWXEzUVB4V3kwTGgzbXpxREFWMmI2TG9tdzZEeFFTTmVvYjRSSEZXSnRXaHFQeE1INzJRU3lGcEZqeWtINnI2MVFSUExMX1RaQjZoRDF0MEJ3WE1PQzdrdVJJMFUwRVBxcGs3MUpTM1lZNUVHOG5ZU0Npd3dySXUzSjlkZ1h2TGQw?oc=5",
-   "busqueda": "Kicillof Córdoba"
-  },
-  {
-   "titulo": "Encuesta: la ventaja del peronismo y los números que desafían a Milei",
-   "fuente": "Grupo La Provincia",
-   "fecha": "2026-12-21",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONHdSVGU4WERnT2x6UU9TNlJfRTFrbDRPMVVORFJzZC1rQ3NDdGhIMW1tVVI0anhjeWZqSmIyWkxVVXRVbGw1ZmdEYml2ZVJ3aFhWZDdHcDF6SFlkdHcwV1JMcHVNcnR6eDJVQnBrUWlDSkRZMVJrXy1uaEYxZ2JNaDZGeWFybjd6blVabGRnb21zNTZ5emtwOVJDaE53Y2pFcFNnZ29aaWptd9IBogFBVV95cUxQMzE5dWREVWp5SVUycFYwT1dueGJ1UVNxVmxpUmRuNXdTT01CV0tUNGlWTHNZQmhWNTFNOFZHMUJZYnE4LTFzcHBRVXJzX3hOYTBXQ2JSVHE3SEsyT0VFRVR6NmpRZXlkSkdnZ1d3enpCZ0lRSmlyY25CdGNhRnowdV9WWlowdHFVT1JEWVVsTklTQk1KeXpPRVBsQTA0WlBaT0E?oc=5",
    "busqueda": "Kicillof Córdoba"
   },
   {
@@ -136,9 +143,16 @@
   },
   {
    "titulo": "Zuban Córdoba a CFK: Axel Kicillof sigue siendo más competitivo",
-   "fuente": "Urgente24",
+   "fuente": "examedia.com.ar",
    "fecha": "2026-12-20",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdjgycW94QnRRZm9IZ0l6WG9FVDIwXzJQNEJvbGNDTkw3cURMTmtzalZKdDk5bExsV1FKWDN2S0R3WUEtS3RvUF9iaXc3Vk9wQm9ocnEzNGxvZE9Ha3ZzR0J0bUxsem4zSUtNMkRLSXJmZmVKbmpfcVhNUHlQNDBPQndfcUFlQXYzUC1aZDl0aklOVXZ5UHNtNmpMTjl0ZzdHV3I40gGoAUFVX3lxTFBwVHBxQk1aX2FnQUEzWDB4bzdSa0xSU2x5Mk4wb3V6RjV0SC1tQzh6eXhsdHA1Skk3cC1oQ1M1SWNHa2tFZFlKY21PcHkwUGU4NC1YbzBUVVdyT3JWVlJGdXUxaE1PYVJDM0loQV9WclhzUUlsSWlnUDNsTzRlcjBNc19EVThsR3JKRFJGX1FielJSekFIZEpndTYxNy1reno1bHlkZE56aQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wWUQ2VEhqcmVwczB5WXBnaHVyUl9vVjI1cmdhZHBmb2V3S3dEczBvcEFJYjhLSEIzV3BvT0NvR0drSHRmbWRHMUwzdHBwVmplWTBlTnJzZXNQaWdjRGc?oc=5",
+   "busqueda": "Kicillof Córdoba"
+  },
+  {
+   "titulo": "Encuestas electorales diciembre 2026: qué dicen Proyección, Explanans, Haime, Giacobbe, Zuban Córdoba, AtlasIntel y CB Global Data sobre Milei rumbo a 2027",
+   "fuente": "El Destape",
+   "fecha": "2026-12-20",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVnEydmZBMGRLa3ZDa1pORGNybV9xcVNMV0RvTU9KeDktN3JvN0hVVFBRNDIxQnlMZjM3LXN4R0hHM3RqN3N0d2JkeFBsM2R1ckw2MWlZUXFFeDdQZzRfT2ExX0FibTA2NGNmd0hqdGhfTC1OcmQ2NzlpMjhHRERsTmhWUlgtYjVKajRhQklaYjlkMDNxZkN1NlhadFVXNDNsdGRTaVAtaTdBalBtY2lBM1lUOVJXaTIwa1QwUjRuNjM5blBuS2xLNXFhZkJIc1R2WTV2T3J4aHVBOG5ZeTNLS19pQTFVR3FwN1B4N3lxSWN5Vm5GUy05T1VYY3BWbUVaS080S25YR0NSZUpMZWRlYXVwM2h5U0XSAasCQVVfeXFMT0RRNkhpU2FGN3dKdnFzc09nZXY2dnJETzRQU0ZfME9PUzByZmpXUmw0a0xzVElTRV80WTI3d3FMMkthZWRyN05tWnc5YnRMNGhVTlBtTWtXMzVoSExRalpfODhzYlhTYkNVX1NfVnF5b2dfYWhNbFlPVnhvblQzclNsWjhlSW9FZU1idE1YMmstVkszTnZQNFhINGxJcm8yd3pPd1JjSGJsbURXYlVxQmduOGl2MDJuc3BJLTdZRnh6VlUzMnJueGxEMUlDOW9fUC1ObkhuUmFtTlByU3NJSmEtYTJBUmNxdEJTS044VEtwZTZPaFE3cGd4dEJweWdxQi1KNTJGM0FTdTNjSE9CZEZxSWt5VFhqOTNoZm93OGRPTzFZV0lReXZVWjg?oc=5",
    "busqueda": "Kicillof Córdoba"
   },
   {
@@ -170,17 +184,17 @@
    "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
   },
   {
-   "titulo": "Diferencias internas en la UCR Córdoba de cara a las elecciones de 2027",
-   "fuente": "Cba24n",
-   "fecha": "2026-12-15",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNRR09scmFPWWVRTHdkOW1WUmlMXzdTaWktNUhkT3NNaXB0ejBmY2xTWjZiRDYyM1FGeUxXN080LTVuRU5hMnZxLW1yMEJFdFFJMmdxdUtvZTBWYnh3RVMtVW42M21PQ1Zjbm5oN1laTWtXajZLSnMwZWtYdjEzN3NBVER1T3RNNXRyaldaaEp6dEpmTW02aWNMRy02ZDRlSk10aVBGblpNcm5JbmZhRU12Tm9mTlhuUGZfeW5EX0t1bTBnNGtlaVBIVQ?oc=5",
-   "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
-  },
-  {
    "titulo": "Juez cruzó a Karina: \"las decisiones las vamos a tomar en Córdoba\"",
    "fuente": "La Política Online",
    "fecha": "2026-12-15",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNamt1RE51ZHZfNlF0emxDbmpwUXgwcDU2Nk9hc2xIVDhLTnVKbGZ4WmJ2cE5GX1Z5SlFtN2huLVVzVDdMTndsTHhaclJ4T1ZWV1dyZkVCZ0lpbWxQMFo4Sm80NUtrS3F4WGs2UUNnblI4TlZmWkhvUHY2ZDlfVkJEd0M3em93aWYtaU9OVGRFWE12SnZaVjM1bGpFZlJxQ011Qm4tQzlORXUxb0F4Tld6UURpeGRzVS1wQjdlMm5SMHBYSlFibmdULTNLMFc0bHhaREHSAawBQVVfeXFMUGhWMU5pUXhvdXZ5WDk1V3JWcEZJY182UllvRk5OYkNfYVl6VndIT2FQcWFtSU5URlVtU2dMaHVfbGNlTEFvVjB5UmEtcVpTbXFydmU3a2ZnNnNfZnd0VFF5Y2pEbFdCZldFbUlXUWJQSkE1Y2xoNW5YdXRpTHBLNlRncjZGRUx1QUZxcjNSME16a3A0X0VESGE3RHNWWnl2MHI3dmpiN3FiRlNxWg?oc=5",
+   "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
+  },
+  {
+   "titulo": "Diferencias internas en la UCR Córdoba de cara a las elecciones de 2027",
+   "fuente": "Cba24n",
+   "fecha": "2026-12-15",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNRR09scmFPWWVRTHdkOW1WUmlMXzdTaWktNUhkT3NNaXB0ejBmY2xTWjZiRDYyM1FGeUxXN080LTVuRU5hMnZxLW1yMEJFdFFJMmdxdUtvZTBWYnh3RVMtVW42M21PQ1Zjbm5oN1laTWtXajZLSnMwZWtYdjEzN3NBVER1T3RNNXRyaldaaEp6dEpmTW02aWNMRy02ZDRlSk10aVBGblpNcm5JbmZhRU12Tm9mTlhuUGZfeW5EX0t1bTBnNGtlaVBIVQ?oc=5",
    "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
   },
   {
@@ -210,6 +224,13 @@
    "fecha": "2026-12-13",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN2NDeFM1VkNMQXBXc3pVRk05X3NyaWoyRF9SREg5TGRQdmh5NGJhQmRienc0Qmo4ZUZOWVd6WHJYcVBIWDRsUDJKWTNaenFVSkMyVkluMXc5THJpYkNXaUpQZ010ampkd0Noel9Lci1JWFQzNjFlc0F5SElaSTg3YWtyMi1rX05ZMklNRtIBkgFBVV95cUxQcmxvSFdqSl9JZ2lTRDM1MVJqd1lJeHpXbkEteHR4Rk1CUERPdzdkQjhxeGRxN01ZdDFuQXliRWdpLWpJZ251eHV3QUZkV1Nmd0dZSGxzWExzdFloOEhkaFJpZ2pvS3BmV3RTWC1tUGpmcUdONjQ2S2k5OGdySTJMQ1VqNkZaYkJaRmxsNnI3UzAwQQ?oc=5",
    "busqueda": "encuesta Córdoba gobernador 2027"
+  },
+  {
+   "titulo": "Karina Milei confirmó a Gabriel Bornoroni como candidato a gobernador de Córdoba para 2027",
+   "fuente": "El Destape",
+   "fecha": "2026-12-13",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeE9WNHBGSVhMUHoxemYxWjhJWlRhOXpGLXRpNjhUdHRUaXc3aGdZUklWZW01aktYbWJ5Sm1CeXd2cl94ajBTWEQzZEY2TGFJYmNaWGJ6V1duV1ZBVWJya3owZWNhaHNZNW1vdXNYY1cxOWpsOFN5eG1XOEpkRWhHT1BuN3lSQmk1MDlLSFF4ODdQcGc1TUFNQ3NsdGNTQmVVNWJ0eHhsSmg0QmF4ai1QT3FXT3FVWjdEUXhyUmNxUmhpa2lV0gHYAUFVX3lxTE9FOFhYS2YyNThkQVB6UG1aRmRVbGRHTENxWVB0bk9wVGcwTmVJMmlyR2NmUkppcUhWdHN3TUd3X3ptQW8xX0wxanBlZDd2UXRmUkZJWklhMHoxcDVDaTZ1LWMxX0NOOEZOSTBVV3lubndtSE9qTWdkVmk3WThubUc2Z1l3dGk2MmNvdjFEeGNHVHpJV2QybGEwdWdBM1Rxb0RLYXNwNml0TmxkVWRUQUNJb2dpOWdxQVVQTWIyekJBTUlEaVlBTUdCdnJxTFZSYjF0bUtWNldRZg?oc=5",
+   "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
   },
   {
    "titulo": "En el equipo de Llaryora festejan el destrato de Karina a Luis Juez: \"Que venga a Córdoba todos los días\"",
@@ -259,27 +280,6 @@
    "fecha": "2026-12-13",
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPc0dpSmJkZ1J1QllpclBqOE5VU01XMHg1VXYzT29Bc0V2dXlqMkI4cm12bFV6bEpyNS11TGpLRS02QnRGSk5jdXJMUlpVSlBTZVE0ZkZwbFpGa3RQcUpCdXVoRFV2cFh0Rmp5U1Q4X29lTUlzTGlCNFlGMjZLUWlrUjVXZmU3UDV2TWp1SUlILUV4c0JYSkh4S3YybzlZRnA0bVdSNGxGdDdlZnpfVXNBYVp5bVhqZGFIallqUWZpdm1LdTYwSzdNY0xkMjgzREJmV2pQQ2lERnRBaF90Yl9UeGJMN2c4NEhWemhLbFlmMno5NkYyY3d6Rjh1enRSTWFB0gGAAkFVX3lxTE9zR2lKYmRnUnVCWWlyUGo4TlVTTVcweDVVdjNPb0FzRXZ1eWoyQjhybXZsVXpsSnI1LXVMaktFLTZCdEZKTmN1ckxSWlVKUFNlUTRmRnBsWkZrdFBxSkJ1dWhEVXZwWHRGanlTVDhfb2VNSXNMaUI0WUYyNktRaWtSNVdmZTdQNXZNanVJSUgtRXhzQlhKSHhLdjJvOVlGcDRtV1I0bEZ0N2Vmel9Vc0FhWnltWGpkYUhqWWpRZml2bUt1NjBLN01jTGQyODNEQmZXalBDaURGdEFoX3RiX1R4Ykw3Zzg0SFZ6aEtsWWYyejk2RjJjd3pGOHV6dFJNYUE?oc=5",
    "busqueda": "Kicillof Córdoba"
-  },
-  {
-   "titulo": "Córdoba y Mendoza: qué muestran las encuestas para gobernador",
-   "fuente": "Impacto Castex",
-   "fecha": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM2w3TEVqWXlIR2YwMWVBU0JtRzRsVk1nRlloWWtfX3dXZU0wN2FiZDNxUkFLNWtFeWQ3MktUX3hvcWpZSk5fTWZGVFd3Z3FKcHQzeFZxTHVlRzlmejA5aS13YUJPdWxZUFczdE1Tdnh6SG5kbU0wQXM0RVpFekFXaDNoLVdtQnNGZlJIZ1AwVEw0T1gyQkpYNUNJWTloMTVGTkxFSGVfbw?oc=5",
-   "busqueda": "encuesta Córdoba gobernador 2027"
-  },
-  {
-   "titulo": "Nuevas encuestas: cómo está la pelea para gobernador en las dos provincias más anti K del país",
-   "fuente": "Clarin.com",
-   "fecha": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMElUaXpzQWxqVTIwWmdGYkNKeWRzbkI2NkVMbVFQalNVX014RUZYd2hibURVdmZwM193RVpXQW9nWDFObFUxQ2t6RE5BUTZmMU96WEltR2dJVUhDdHlLY3BPRUVEd3lLaThPQ1RfRlV3U2trS3hKX2tWR2Y0eEZXdFl0UkE4SWxORDctVlRnVEJzV3pTdXM5RnBJTTdkRDhEanBxRWI4ZGJudw?oc=5",
-   "busqueda": "Llaryora encuesta"
-  },
-  {
-   "titulo": "Elecciones 2027: Karina Milei lanzó a Gabriel Bornoroni como candidato a gobernador de La Libertad Avanza en Córdoba",
-   "fuente": "La Nación",
-   "fecha": "2026-12-12",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd1dDS0ZONEc1NXdwNnFMeUVqTDdOX2hOajQxejlLc1E3aGRiYllBeXdvTnZDeEUyUWlzV0RFN05EbGxCRmtOeGM4RHFqNTVxQ3M1UGxxNktRUU5YS1l1M01nWmd1Sm1FNnlhdW5DMnItNEdVMS1WdXFMbE8wUERDSmxWZW5LeGJGbVBmdHBBbi1CWnZKbHp1clRRVUQ5d1JwUlN0UGVYQUZhTHpSR1lDdFVqZ0h6NC1iaTdLMkhWTG9qdllQd1NreVQxMGh2c3l2eVFuWEs0a25Ua2w3YS1aYQ?oc=5",
-   "busqueda": "Córdoba elecciones 2027 Bornoroni OR \"De Loredo\" OR Juez"
   }
  ]
 }
