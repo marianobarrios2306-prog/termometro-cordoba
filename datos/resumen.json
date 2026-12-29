@@ -1,45 +1,68 @@
 {
- "fecha": "2026-12-28",
- "generado": "2026-12-28T17:44-03:00",
+ "fecha": "2026-12-29",
+ "generado": "2026-12-29T14:53-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "Sin hechos nuevos en 48 h: la reforma electoral deja la fecha en manos de Llaryora y marzo vuelve a sonar",
+ "titular": "Llaryora pone a Siciliano en la Municipalidad para coordinar la gestión de Passerini; LLA sigue rechazando la reforma electoral",
  "motivo": "",
  "items": [
   {
-   "titulo": "La reforma electoral baja de 90 a 60 días el plazo mínimo para convocar a elecciones",
-   "que_paso": "La Legislatura aprobó la reforma junto con el Presupuesto 2027 en una sesión que empezó el 23 de diciembre y terminó en la madrugada del 24. Si el Ejecutivo no convoca, la Legislatura puede hacerlo con 50 días de anticipación; el reconocimiento de alianzas pasa a pedirse 50 días antes de la elección (antes 60), y otras dos leyes tratan el voto de extranjeros residentes y las comunas.",
-   "por_que_importa": "Acorta el plazo de LLA, Juez y la UCR para formalizar una alianza, mientras Juez sigue sin aceptar la candidatura de Bornoroni que lanzó Karina Milei.",
-   "fuente": "Letra P",
-   "url": "https://www.letrap.com.ar/politica/se-aprobo-la-reforma-electoral-cordoba-que-dice-la-nueva-ley-que-impulso-martin-llaryora-n5429262",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "La ley central de la reforma salió con 35 votos a favor y 2 en contra",
-   "que_paso": "En la sesión del 23 al 24 de diciembre, con la oposición retirada del recinto salvo excepciones, votaron en contra Noelia Agüero (FIT) y Graciela Bisotto, radical que dejó el bloque, quien igual ayudó a formar el quórum y votó las otras dos leyes. Karina Bruno votó todo a favor.",
-   "por_que_importa": "El PJ aprobó la reforma con la oposición fuera del recinto, salvo excepciones que ayudaron al quórum.",
-   "fuente": "El Diario de Villa María",
-   "url": "https://www.eldiariocba.com.ar/provinciales/2026/12/26/aprobaron-presupuesto-y-reforma-electoral-145156.html",
-   "fecha": "2026-12-24"
-  },
-  {
-   "titulo": "Bornoroni dijo que La Libertad Avanza Córdoba repudia la reforma electoral",
-   "que_paso": "El 25 de diciembre, Bornoroni dijo en nombre de La Libertad Avanza Córdoba que el partido \"repudia\" la reforma, pidió \"una fecha de elección ya fijada\" y habló de \"feudo patrimonialista\".",
-   "por_que_importa": "LLA reclama una fecha fija de elección, que la reforma deja en manos de Llaryora.",
+   "titulo": "Siciliano deja el gabinete provincial y pasa a coordinar la gestión de Passerini",
+   "que_paso": "El 29/12/2026 Passerini cambió cinco cargos: Miguel Siciliano, ministro provincial de Vinculación Comunitaria, asume la nueva Secretaría General de Coordinación y Gestión Operativa con funciones de jefe de Gabinete, fruto de un acuerdo Llaryora-Passerini según Cba24n; también asumen Lucas Torrice (Salud), Martín Simonián (Comunicaciones) y Natalia Quiñonez (Promoción Comunitaria, en lugar de Juan Domingo Viola), y juran ese día a las 18 en el Palacio 6 de Julio. La UCR lo llamó 'intervención política' (Perfil Córdoba) y Letra P sostiene que Passerini retiene las áreas centrales, citando a una fuente del PJ: 'Al candidato lo elegirá Llaryora'.",
+   "por_que_importa": "Llaryora toma control directo de la gestión capitalina, que según La Política Online le preocupa en las encuestas para 2027, y deja a Siciliano como posible sucesor de Passerini en plena reorganización de la interna del PJ.",
    "fuente": "Cba24n",
-   "url": "https://www.cba24n.com.ar/cordoba/bornoroni-hablo-de--feudo-patrimonialista--y-cuestiono-la-reforma-electoral-en-cordoba_a6b2e8cccdfedaf15ab1f4da8",
-   "fecha": "2026-12-25"
+   "url": "https://www.cba24n.com.ar/cordoba/uno-por-uno--los-cambios-en-el-gabinete-de-daniel-passerini-en-la-municipalidad-de-cordoba_a6b33a915cd83240d506e0df2",
+   "fecha": "2026-12-29"
   },
   {
-   "titulo": "Perfil Córdoba: Llaryora conserva la llave del calendario y marzo de 2027 vuelve a sonar",
-   "que_paso": "El 26 de diciembre, Perfil Córdoba publicó un análisis según el cual la oposición no consiguió fijar la fecha de la elección y marzo de 2027 \"volvió al centro de la escena\".",
-   "por_que_importa": "Según un cálculo del analista que no figura en la nota, votar el 7 de marzo (apertura de la ventana legal) obligaría a convocar alrededor del 6 de enero, por lo que las próximas dos semanas son el período en que es posible un llamado temprano.",
-   "fuente": "Perfil Córdoba",
-   "url": "https://www.perfil.com/cordoba/reforma-electoral-llaryora-conserva-la-llave-del-calendario-2027-awUsW4C5hrrr",
-   "fecha": "2026-12-26"
+   "titulo": "Bornoroni rechaza la reforma electoral y pide fecha fija; en el PJ se habla de votar en marzo",
+   "que_paso": "El 27/12/2026 Gabriel Bornoroni (LLA) calificó de 'retroceso institucional' la reforma aprobada solo con votos oficialistas, que baja de 90 a 60 días el plazo mínimo de convocatoria, habilita a la Legislatura a convocar con 50 días si el Ejecutivo no lo hace y libera a los municipios de la restricción de 30 días, y pidió fijar por adelantado la fecha de 2027. Perfil Córdoba (26/12) citó a un dirigente del PJ que admitió que votar en marzo 'es una posibilidad' si Llaryora convoca en enero, y Puntal (27/12) informó que LLA mantiene la candidatura de Bornoroni en línea con Karina Milei.",
+   "por_que_importa": "La fecha queda en manos de Llaryora, y con plazos más cortos y una eventual elección desde el 7/3 la oposición tendría menos tiempo para cerrar alianzas y la provincial se separaría de la negociación nacional.",
+   "fuente": "eccos",
+   "url": "https://infoeccos.com/bornoroni-rechazo-reforma-electoral-cordoba-fecha-fija-elecciones-2027/",
+   "fecha": "2026-12-27"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-28",
+   "hay_novedades": true,
+   "titular": "Sin hechos nuevos en 48 h: la reforma electoral deja la fecha en manos de Llaryora y marzo vuelve a sonar",
+   "items": [
+    {
+     "titulo": "La reforma electoral baja de 90 a 60 días el plazo mínimo para convocar a elecciones",
+     "que_paso": "La Legislatura aprobó la reforma junto con el Presupuesto 2027 en una sesión que empezó el 23 de diciembre y terminó en la madrugada del 24. Si el Ejecutivo no convoca, la Legislatura puede hacerlo con 50 días de anticipación; el reconocimiento de alianzas pasa a pedirse 50 días antes de la elección (antes 60), y otras dos leyes tratan el voto de extranjeros residentes y las comunas.",
+     "por_que_importa": "Acorta el plazo de LLA, Juez y la UCR para formalizar una alianza, mientras Juez sigue sin aceptar la candidatura de Bornoroni que lanzó Karina Milei.",
+     "fuente": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/se-aprobo-la-reforma-electoral-cordoba-que-dice-la-nueva-ley-que-impulso-martin-llaryora-n5429262",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "La ley central de la reforma salió con 35 votos a favor y 2 en contra",
+     "que_paso": "En la sesión del 23 al 24 de diciembre, con la oposición retirada del recinto salvo excepciones, votaron en contra Noelia Agüero (FIT) y Graciela Bisotto, radical que dejó el bloque, quien igual ayudó a formar el quórum y votó las otras dos leyes. Karina Bruno votó todo a favor.",
+     "por_que_importa": "El PJ aprobó la reforma con la oposición fuera del recinto, salvo excepciones que ayudaron al quórum.",
+     "fuente": "El Diario de Villa María",
+     "url": "https://www.eldiariocba.com.ar/provinciales/2026/12/26/aprobaron-presupuesto-y-reforma-electoral-145156.html",
+     "fecha": "2026-12-24"
+    },
+    {
+     "titulo": "Bornoroni dijo que La Libertad Avanza Córdoba repudia la reforma electoral",
+     "que_paso": "El 25 de diciembre, Bornoroni dijo en nombre de La Libertad Avanza Córdoba que el partido \"repudia\" la reforma, pidió \"una fecha de elección ya fijada\" y habló de \"feudo patrimonialista\".",
+     "por_que_importa": "LLA reclama una fecha fija de elección, que la reforma deja en manos de Llaryora.",
+     "fuente": "Cba24n",
+     "url": "https://www.cba24n.com.ar/cordoba/bornoroni-hablo-de--feudo-patrimonialista--y-cuestiono-la-reforma-electoral-en-cordoba_a6b2e8cccdfedaf15ab1f4da8",
+     "fecha": "2026-12-25"
+    },
+    {
+     "titulo": "Perfil Córdoba: Llaryora conserva la llave del calendario y marzo de 2027 vuelve a sonar",
+     "que_paso": "El 26 de diciembre, Perfil Córdoba publicó un análisis según el cual la oposición no consiguió fijar la fecha de la elección y marzo de 2027 \"volvió al centro de la escena\".",
+     "por_que_importa": "Según un cálculo del analista que no figura en la nota, votar el 7 de marzo (apertura de la ventana legal) obligaría a convocar alrededor del 6 de enero, por lo que las próximas dos semanas son el período en que es posible un llamado temprano.",
+     "fuente": "Perfil Córdoba",
+     "url": "https://www.perfil.com/cordoba/reforma-electoral-llaryora-conserva-la-llave-del-calendario-2027-awUsW4C5hrrr",
+     "fecha": "2026-12-26"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-27",
    "hay_novedades": true,
