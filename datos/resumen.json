@@ -1,29 +1,68 @@
 {
- "fecha": "2026-12-29",
- "generado": "2026-12-29T14:53-03:00",
+ "fecha": "2026-12-30",
+ "generado": "2026-12-30T14:37-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "Llaryora pone a Siciliano en la Municipalidad para coordinar la gestión de Passerini; LLA sigue rechazando la reforma electoral",
+ "titular": "Llaryora mete a Siciliano en la Municipalidad de Córdoba y Bornoroni suma al intendente PRO de Villa Allende con el aval de Macri.",
  "motivo": "",
  "items": [
   {
-   "titulo": "Siciliano deja el gabinete provincial y pasa a coordinar la gestión de Passerini",
-   "que_paso": "El 29/12/2026 Passerini cambió cinco cargos: Miguel Siciliano, ministro provincial de Vinculación Comunitaria, asume la nueva Secretaría General de Coordinación y Gestión Operativa con funciones de jefe de Gabinete, fruto de un acuerdo Llaryora-Passerini según Cba24n; también asumen Lucas Torrice (Salud), Martín Simonián (Comunicaciones) y Natalia Quiñonez (Promoción Comunitaria, en lugar de Juan Domingo Viola), y juran ese día a las 18 en el Palacio 6 de Julio. La UCR lo llamó 'intervención política' (Perfil Córdoba) y Letra P sostiene que Passerini retiene las áreas centrales, citando a una fuente del PJ: 'Al candidato lo elegirá Llaryora'.",
-   "por_que_importa": "Llaryora toma control directo de la gestión capitalina, que según La Política Online le preocupa en las encuestas para 2027, y deja a Siciliano como posible sucesor de Passerini en plena reorganización de la interna del PJ.",
-   "fuente": "Cba24n",
-   "url": "https://www.cba24n.com.ar/cordoba/uno-por-uno--los-cambios-en-el-gabinete-de-daniel-passerini-en-la-municipalidad-de-cordoba_a6b33a915cd83240d506e0df2",
+   "titulo": "Siciliano entra al gabinete de Passerini como coordinador general",
+   "que_paso": "El 29/12/2026 asumió Miguel Siciliano, colaborador de confianza de Llaryora, como secretario General de Coordinación y Gestión Operativa de la Municipalidad de Córdoba, junto con otra incorporación del entorno del gobernador; Passerini dijo que él pidió a Llaryora dos personas de su equipo por la situación económica. Siciliano negó una intervención, mientras la UCR (Elisa Caffaratti) afirmó que 'Passerini quedó intervenido por Llaryora'.",
+   "por_que_importa": "Con el PJ definiendo en el primer bimestre de 2027 su candidato en la Capital, Siciliano queda como posible sucesor de Passerini y Llaryora gana control directo sobre la gestión de la ciudad antes de la elección.",
+   "fuente": "El Doce",
+   "url": "https://eldoce.tv/politica/2026/12/29/siciliano-nego-una-intervencion-de-llaryora-en-la-gestion-de-passerini-y-advirtio-por-la-crisis-decidimos-hacernos-cargo/",
    "fecha": "2026-12-29"
   },
   {
-   "titulo": "Bornoroni rechaza la reforma electoral y pide fecha fija; en el PJ se habla de votar en marzo",
-   "que_paso": "El 27/12/2026 Gabriel Bornoroni (LLA) calificó de 'retroceso institucional' la reforma aprobada solo con votos oficialistas, que baja de 90 a 60 días el plazo mínimo de convocatoria, habilita a la Legislatura a convocar con 50 días si el Ejecutivo no lo hace y libera a los municipios de la restricción de 30 días, y pidió fijar por adelantado la fecha de 2027. Perfil Córdoba (26/12) citó a un dirigente del PJ que admitió que votar en marzo 'es una posibilidad' si Llaryora convoca en enero, y Puntal (27/12) informó que LLA mantiene la candidatura de Bornoroni en línea con Karina Milei.",
-   "por_que_importa": "La fecha queda en manos de Llaryora, y con plazos más cortos y una eventual elección desde el 7/3 la oposición tendría menos tiempo para cerrar alianzas y la provincial se separaría de la negociación nacional.",
-   "fuente": "eccos",
-   "url": "https://infoeccos.com/bornoroni-rechazo-reforma-electoral-cordoba-fecha-fija-elecciones-2027/",
-   "fecha": "2026-12-27"
+   "titulo": "El intendente PRO de Villa Allende se suma a La Libertad Avanza con el aval de Macri",
+   "que_paso": "Según Letra P (30/12/2026), Pablo Cornet, intendente de Villa Allende, oficializó su ingreso a la alianza de La Libertad Avanza que lidera Bornoroni en Córdoba, con el aval de Mauricio Macri, en un movimiento en el que Macri deja en libertad a sus intendentes.",
+   "por_que_importa": "El pase suma territorio a Bornoroni en el Gran Córdoba y resta terreno a la negociación de Llaryora con Macri, a quien ofreció un lugar para el PRO en el Consejo de la Magistratura.",
+   "fuente": "Letra P",
+   "url": "https://www.letrap.com.ar/politica/mauricio-macri-libera-sus-intendentes-y-gabriel-bornoroni-avanza-el-pro-cordoba-n5429367",
+   "fecha": "2026-12-30"
+  },
+  {
+   "titulo": "Intendentes opositores preparan elecciones municipales para el 14 de marzo",
+   "que_paso": "Perfil Córdoba informó el 30/12/2026 que un grupo de intendentes opositores del interior busca convocar elecciones municipales para el 14 de marzo de 2027, usando la facultad que les devolvió la reforma electoral, para no quedar atados a la pelea por la gobernación. La nota no da nombres ni cantidad de municipios y por ahora es un plan en preparación, no una convocatoria.",
+   "por_que_importa": "Es la primera reacción territorial a la reforma aprobada el 24/12 y, si se concreta, el año electoral arrancaría en marzo con resultados municipales leídos como anticipo de la provincial, mientras vuelve a circular la posibilidad de una elección provincial en marzo.",
+   "fuente": "Perfil Córdoba",
+   "url": "https://www.perfil.com/cordoba/rebelion-de-intendentes-opositores-preparan-sus-elecciones-para-el-14-de-marzo-aNhut0E0HAMd",
+   "fecha": "2026-12-30"
+  },
+  {
+   "titulo": "Sánchez Freytes vuelve a la Justicia electoral nacional en Córdoba para 2027",
+   "que_paso": "La Cámara Nacional Electoral decidió que Alejandro Sánchez Freytes, titular del Juzgado Federal N° 2, asuma de forma provisoria la competencia electoral en Córdoba durante 2027, en reemplazo de Miguel Hugo Vaca Narvaja (Juzgado Federal N° 3), según Perfil Córdoba del 30/12/2026. El cargo seguirá con un subrogante hasta que se designe juez titular en el Juzgado Federal N° 1; Sánchez Freytes ya cumplió esa función en 2023.",
+   "por_que_importa": "El juez decidirá sobre padrones, situación legal de los partidos y listas para el 24/10/2027 en el segundo distrito electoral del país, lo que pesa en la disputa por sellos y alianzas entre LLA, PRO y UCR.",
+   "fuente": "Perfil Córdoba",
+   "url": "https://www.perfil.com/cordoba/sanchez-freytes-vuelve-a-quedar-al-frente-de-la-justicia-electoral-en-cordoba-aCqGf4e7hqpt",
+   "fecha": "2026-12-30"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-29",
+   "hay_novedades": true,
+   "titular": "Llaryora pone a Siciliano en la Municipalidad para coordinar la gestión de Passerini; LLA sigue rechazando la reforma electoral",
+   "items": [
+    {
+     "titulo": "Siciliano deja el gabinete provincial y pasa a coordinar la gestión de Passerini",
+     "que_paso": "El 29/12/2026 Passerini cambió cinco cargos: Miguel Siciliano, ministro provincial de Vinculación Comunitaria, asume la nueva Secretaría General de Coordinación y Gestión Operativa con funciones de jefe de Gabinete, fruto de un acuerdo Llaryora-Passerini según Cba24n; también asumen Lucas Torrice (Salud), Martín Simonián (Comunicaciones) y Natalia Quiñonez (Promoción Comunitaria, en lugar de Juan Domingo Viola), y juran ese día a las 18 en el Palacio 6 de Julio. La UCR lo llamó 'intervención política' (Perfil Córdoba) y Letra P sostiene que Passerini retiene las áreas centrales, citando a una fuente del PJ: 'Al candidato lo elegirá Llaryora'.",
+     "por_que_importa": "Llaryora toma control directo de la gestión capitalina, que según La Política Online le preocupa en las encuestas para 2027, y deja a Siciliano como posible sucesor de Passerini en plena reorganización de la interna del PJ.",
+     "fuente": "Cba24n",
+     "url": "https://www.cba24n.com.ar/cordoba/uno-por-uno--los-cambios-en-el-gabinete-de-daniel-passerini-en-la-municipalidad-de-cordoba_a6b33a915cd83240d506e0df2",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Bornoroni rechaza la reforma electoral y pide fecha fija; en el PJ se habla de votar en marzo",
+     "que_paso": "El 27/12/2026 Gabriel Bornoroni (LLA) calificó de 'retroceso institucional' la reforma aprobada solo con votos oficialistas, que baja de 90 a 60 días el plazo mínimo de convocatoria, habilita a la Legislatura a convocar con 50 días si el Ejecutivo no lo hace y libera a los municipios de la restricción de 30 días, y pidió fijar por adelantado la fecha de 2027. Perfil Córdoba (26/12) citó a un dirigente del PJ que admitió que votar en marzo 'es una posibilidad' si Llaryora convoca en enero, y Puntal (27/12) informó que LLA mantiene la candidatura de Bornoroni en línea con Karina Milei.",
+     "por_que_importa": "La fecha queda en manos de Llaryora, y con plazos más cortos y una eventual elección desde el 7/3 la oposición tendría menos tiempo para cerrar alianzas y la provincial se separaría de la negociación nacional.",
+     "fuente": "eccos",
+     "url": "https://infoeccos.com/bornoroni-rechazo-reforma-electoral-cordoba-fecha-fija-elecciones-2027/",
+     "fecha": "2026-12-27"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-28",
    "hay_novedades": true,
