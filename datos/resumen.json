@@ -1,61 +1,108 @@
 {
- "fecha": "2026-12-31",
- "generado": "2026-12-31T14:50-03:00",
+ "fecha": "2027-01-01",
+ "generado": "2027-01-01T15:06-03:00",
  "modelo": "claude-opus-5-5",
  "hay_novedades": true,
- "titular": "Bornoroni y Juez le ofrecieron a De Loredo la vicegobernación, y Llaryora ya puede convocar a elecciones con 60 días de aviso.",
+ "titular": "Reforma electoral promulgada: Llaryora puede llamar a elecciones para el 7 de marzo y LLA ofreció a De Loredo la vicegobernación",
  "motivo": "",
  "items": [
   {
-   "titulo": "LLA le ofreció a De Loredo ser vice de Bornoroni; él no respondió",
-   "que_paso": "El domingo 27/12 Bornoroni, Juez y De Loredo se reunieron más de cuatro horas, y LLA le ofreció ser vice de Bornoroni (Juez le cedería el lugar), candidato a intendente de la Capital o jefe de Gabinete, con la gobernación reservada para Bornoroni con respaldo de Karina Milei. De Loredo no contestó, según LPO insistió en ser candidato a gobernador apoyado en los intendentes radicales, y Juez le advirtió que 'no se repetirá' la demora de 2023.",
-   "por_que_importa": "Es la primera oferta formal de lugares en la oposición y, si De Loredo no acepta, crece la posibilidad de que la oposición vaya dividida contra Llaryora.",
+   "titulo": "Reforma electoral vigente: Llaryora puede convocar con 60 días de anticipación",
+   "que_paso": "El 31/12/2026 se publicaron en el Boletín Oficial las tres leyes de la reforma aprobada el 23/12, que bajan de 90 a 60 días el plazo entre convocatoria y elección (10 días para alianzas y 15 para listas), por lo que la primera fecha posible es el domingo 7 de marzo si convoca la primera semana de enero, según Vía País. Según Perfil, gana fuerza votar a fines de marzo, algunos radicales hablan de abril y la oposición dejó en pausa la idea de ir a la Justicia contra la reforma.",
+   "por_que_importa": "El gobernador decide solo el calendario con plazos cortos, y un llamado temprano obligaría a la oposición a cerrar alianzas y candidaturas en pocos días sin haber resuelto su unidad.",
    "fuente": "Perfil Córdoba",
-   "url": "https://www.perfil.com/cordoba/luis-juez-blanqueo-la-propuesta-de-lla-a-de-loredo-ser-el-vice-de-bornoroni-para-unificar-el-frente-opositor-av0ov4L7veEj",
-   "fecha": "2026-12-27"
-  },
-  {
-   "titulo": "Se publicó la reforma electoral: el plazo para convocar baja de 90 a 60 días",
-   "que_paso": "El jueves 31/12 se publicó en el Boletín Oficial la nueva ley que permite al gobernador convocar a elecciones con 60 días de anticipación en lugar de 90. La primera fecha posible sigue siendo el domingo 7 de marzo de 2027.",
-   "por_que_importa": "La fecha depende solo de Llaryora y, según cálculo del analista, votar el 7 de marzo exigiría convocar cerca del 6 de enero, dejando a la oposición muy poco tiempo para cerrar alianzas.",
-   "fuente": "Vía País",
-   "url": "https://viapais.com.ar/cordoba/elecciones-2027-cordoba-llaryora-podria-convocar-proxima-semana-fecha-posible-votar_0_GL6bTUjLlb.html",
+   "url": "https://www.perfil.com/cordoba/llaryora-ya-tiene-las-nuevas-reglas-electorales-y-la-oposicion-mira-marzo-como-fecha-de-los-comicios-a8JwW1d6FfTr",
    "fecha": "2026-12-31"
   },
   {
-   "titulo": "Siciliano entra al gabinete de Passerini como coordinador del gobierno municipal",
-   "que_paso": "El martes 29/12 juraron en la Municipalidad entre cuatro y cinco funcionarios provinciales encabezados por Miguel Siciliano, ministro saliente de Llaryora; LPO lo presenta como una intervención de Llaryora preocupado por las encuestas, Siciliano lo negó y la UCR lo denunció como tal. Passerini dijo que espera definir con el gobernador las fechas de las elecciones provincial y municipal en los primeros meses de 2027.",
-   "por_que_importa": "La Capital es el punto débil del PJ en las encuestas y Siciliano queda ubicado como posible sucesor en la intendencia, lo que incomoda a otros aspirantes peronistas.",
+   "titulo": "LLA ofreció a De Loredo ser vicegobernador de Bornoroni; él sostiene su candidatura",
+   "que_paso": "El 27/12/2026 Bornoroni, Juez y De Loredo se reunieron más de cuatro horas y LLA ofreció a De Loredo ser vice en una fórmula encabezada por Bornoroni (La Política Online agrega que también se le ofreció la intendencia de la Capital y que no hubo acuerdo); el 31/12 Juez confirmó la oferta y dijo que la candidatura de Bornoroni 'es una discusión que ya está zanjada'. El 30/12, según Perfil, De Loredo sostuvo su candidatura a gobernador, reunió a sus socios de seis partidos y sumó a la libertaria Verónica Sikora.",
+   "por_que_importa": "Es la primera oferta concreta para unificar a la oposición contra Llaryora, y si De Loredo la rechaza la oposición llegaría dividida con poco tiempo para decidir.",
    "fuente": "Perfil Córdoba",
-   "url": "https://www.perfil.com/cordoba/passerini-rearmo-el-gabinete-ratifico-el-equipo-con-llaryora-y-siciliano-nego-una-intervencion-del-panal-aFCmH1x9MrbB",
-   "fecha": "2026-12-29"
+   "url": "https://www.perfil.com/cordoba/luis-juez-blanqueo-la-propuesta-de-lla-a-de-loredo-ser-el-vice-de-bornoroni-para-unificar-el-frente-opositor-av0ov4L7veEj",
+   "fecha": "2026-12-31"
   },
   {
-   "titulo": "Cornet, intendente PRO de Villa Allende, se suma al armado de Bornoroni",
-   "que_paso": "Pablo Cornet, intendente de Villa Allende (PRO), oficializó su ingreso al armado de LLA con el aval de Mauricio Macri, según Letra P el 30/12.",
-   "por_que_importa": "Mientras le hace la oferta a De Loredo, LLA le quita apoyos en el PRO y lo deja con menos margen para negociar.",
+   "titulo": "Pablo Cornet, intendente PRO de Villa Allende, se suma a la alianza de Bornoroni",
+   "que_paso": "Según Letra P del 30/12/2026, Pablo Cornet, intendente de Villa Allende, oficializó su paso a la alianza de LLA que conduce Bornoroni, con el aval de Mauricio Macri.",
+   "por_que_importa": "Bornoroni suma territorio dentro del PRO sin pasar por De Loredo, lo que le resta peso a este mientras negocia la oferta de LLA.",
    "fuente": "Letra P",
    "url": "https://www.letrap.com.ar/politica/mauricio-macri-libera-sus-intendentes-y-gabriel-bornoroni-avanza-el-pro-cordoba-n5429367",
    "fecha": "2026-12-30"
   },
   {
-   "titulo": "LLA suma al sector radical de Soledad Carrizo y al presidente de la UCR Punilla",
-   "que_paso": "El martes 29/12 Bornoroni, Juez y Soledad Carrizo acordaron sumar al sector radical de Carrizo, que se aleja de la conducción deloredista, y también se incorpora el presidente de la UCR Punilla, Gustavo Pereyra. El sector de De Loredo no participó.",
-   "por_que_importa": "LLA le resta apoyos a De Loredo dentro del propio radicalismo y reduce su margen de negociación.",
-   "fuente": "Diario Alfil",
+   "titulo": "LLA suma al sector radical de Soledad Carrizo y a la UCR de Punilla",
+   "que_paso": "El martes 29/12/2026 Bornoroni, Juez y Soledad Carrizo acordaron sumar al frente al sector radical de Carrizo, que se aleja de la conducción de De Loredo, y también se incorporó Gustavo Pereyra, presidente de la UCR de Punilla, quedando afuera el sector de De Loredo (Alfil, 30/12).",
+   "por_que_importa": "Bornoroni gana apoyos dentro del radicalismo sin pasar por De Loredo, debilitándolo en plena negociación por la unidad opositora.",
+   "fuente": "Alfil",
    "url": "https://diarioalfil.com.ar/contenido/24645/lla-sumo-radicales-a-su-armado-en-punilla",
    "fecha": "2026-12-29"
   },
   {
-   "titulo": "Kicillof evalúa ir al Festival Nacional de Folklore de Cosquín el 30 de enero",
-   "que_paso": "Kicillof, que aún no define su candidatura, empieza el año en la asunción de Lula (5 y 6 de enero) y evalúa ir a la 67.ª edición del Festival Nacional de Folklore de Cosquín, en la Plaza Próspero Molina el 30 de enero. Corrección para la agenda: se trata del Festival de Folklore, no del Cosquín Rock, y la fecha probable es el 30/01, no el 01/02.",
-   "por_que_importa": "Sería su primer acto público en Córdoba en el año electoral, con el armado de Caserio, Ruiz y Bruno buscando lugar.",
+   "titulo": "Kicillof evalúa visitar el Festival Nacional de Folklore de Cosquín",
+   "que_paso": "Según Infobae del 31/12/2026, Kicillof viajará a Brasilia para la asunción de Lula, prevista para el 5 de enero, y después evalúa visitar el Festival Nacional de Folklore de Cosquín (no el Cosquín Rock del 1/2), visita que no está confirmada.",
+   "por_que_importa": "Sería el primer gesto de Kicillof en territorio cordobés este año, con efecto sobre el armado del MDF (Caserio, Ruiz, Bruno, Olivero).",
    "fuente": "Infobae",
    "url": "https://www.infobae.com/politica/2026/12/31/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/",
    "fecha": "2026-12-31"
   }
  ],
  "historial": [
+  {
+   "fecha": "2026-12-31",
+   "hay_novedades": true,
+   "titular": "Bornoroni y Juez le ofrecieron a De Loredo la vicegobernación, y Llaryora ya puede convocar a elecciones con 60 días de aviso.",
+   "items": [
+    {
+     "titulo": "LLA le ofreció a De Loredo ser vice de Bornoroni; él no respondió",
+     "que_paso": "El domingo 27/12 Bornoroni, Juez y De Loredo se reunieron más de cuatro horas, y LLA le ofreció ser vice de Bornoroni (Juez le cedería el lugar), candidato a intendente de la Capital o jefe de Gabinete, con la gobernación reservada para Bornoroni con respaldo de Karina Milei. De Loredo no contestó, según LPO insistió en ser candidato a gobernador apoyado en los intendentes radicales, y Juez le advirtió que 'no se repetirá' la demora de 2023.",
+     "por_que_importa": "Es la primera oferta formal de lugares en la oposición y, si De Loredo no acepta, crece la posibilidad de que la oposición vaya dividida contra Llaryora.",
+     "fuente": "Perfil Córdoba",
+     "url": "https://www.perfil.com/cordoba/luis-juez-blanqueo-la-propuesta-de-lla-a-de-loredo-ser-el-vice-de-bornoroni-para-unificar-el-frente-opositor-av0ov4L7veEj",
+     "fecha": "2026-12-27"
+    },
+    {
+     "titulo": "Se publicó la reforma electoral: el plazo para convocar baja de 90 a 60 días",
+     "que_paso": "El jueves 31/12 se publicó en el Boletín Oficial la nueva ley que permite al gobernador convocar a elecciones con 60 días de anticipación en lugar de 90. La primera fecha posible sigue siendo el domingo 7 de marzo de 2027.",
+     "por_que_importa": "La fecha depende solo de Llaryora y, según cálculo del analista, votar el 7 de marzo exigiría convocar cerca del 6 de enero, dejando a la oposición muy poco tiempo para cerrar alianzas.",
+     "fuente": "Vía País",
+     "url": "https://viapais.com.ar/cordoba/elecciones-2027-cordoba-llaryora-podria-convocar-proxima-semana-fecha-posible-votar_0_GL6bTUjLlb.html",
+     "fecha": "2026-12-31"
+    },
+    {
+     "titulo": "Siciliano entra al gabinete de Passerini como coordinador del gobierno municipal",
+     "que_paso": "El martes 29/12 juraron en la Municipalidad entre cuatro y cinco funcionarios provinciales encabezados por Miguel Siciliano, ministro saliente de Llaryora; LPO lo presenta como una intervención de Llaryora preocupado por las encuestas, Siciliano lo negó y la UCR lo denunció como tal. Passerini dijo que espera definir con el gobernador las fechas de las elecciones provincial y municipal en los primeros meses de 2027.",
+     "por_que_importa": "La Capital es el punto débil del PJ en las encuestas y Siciliano queda ubicado como posible sucesor en la intendencia, lo que incomoda a otros aspirantes peronistas.",
+     "fuente": "Perfil Córdoba",
+     "url": "https://www.perfil.com/cordoba/passerini-rearmo-el-gabinete-ratifico-el-equipo-con-llaryora-y-siciliano-nego-una-intervencion-del-panal-aFCmH1x9MrbB",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Cornet, intendente PRO de Villa Allende, se suma al armado de Bornoroni",
+     "que_paso": "Pablo Cornet, intendente de Villa Allende (PRO), oficializó su ingreso al armado de LLA con el aval de Mauricio Macri, según Letra P el 30/12.",
+     "por_que_importa": "Mientras le hace la oferta a De Loredo, LLA le quita apoyos en el PRO y lo deja con menos margen para negociar.",
+     "fuente": "Letra P",
+     "url": "https://www.letrap.com.ar/politica/mauricio-macri-libera-sus-intendentes-y-gabriel-bornoroni-avanza-el-pro-cordoba-n5429367",
+     "fecha": "2026-12-30"
+    },
+    {
+     "titulo": "LLA suma al sector radical de Soledad Carrizo y al presidente de la UCR Punilla",
+     "que_paso": "El martes 29/12 Bornoroni, Juez y Soledad Carrizo acordaron sumar al sector radical de Carrizo, que se aleja de la conducción deloredista, y también se incorpora el presidente de la UCR Punilla, Gustavo Pereyra. El sector de De Loredo no participó.",
+     "por_que_importa": "LLA le resta apoyos a De Loredo dentro del propio radicalismo y reduce su margen de negociación.",
+     "fuente": "Diario Alfil",
+     "url": "https://diarioalfil.com.ar/contenido/24645/lla-sumo-radicales-a-su-armado-en-punilla",
+     "fecha": "2026-12-29"
+    },
+    {
+     "titulo": "Kicillof evalúa ir al Festival Nacional de Folklore de Cosquín el 30 de enero",
+     "que_paso": "Kicillof, que aún no define su candidatura, empieza el año en la asunción de Lula (5 y 6 de enero) y evalúa ir a la 67.ª edición del Festival Nacional de Folklore de Cosquín, en la Plaza Próspero Molina el 30 de enero. Corrección para la agenda: se trata del Festival de Folklore, no del Cosquín Rock, y la fecha probable es el 30/01, no el 01/02.",
+     "por_que_importa": "Sería su primer acto público en Córdoba en el año electoral, con el armado de Caserio, Ruiz y Bruno buscando lugar.",
+     "fuente": "Infobae",
+     "url": "https://www.infobae.com/politica/2026/12/31/antes-de-definir-su-candidatura-kicillof-viajara-a-la-asuncion-de-lula-y-planea-ir-al-festival-de-folklore-de-cosquin/",
+     "fecha": "2026-12-31"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-30",
    "hay_novedades": true,
